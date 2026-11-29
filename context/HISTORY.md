@@ -7,6 +7,18 @@
 
 ---
 
+## 2026-11-29
+
+### Calendly remis en service après la fin de Google Workspace
+- **Problème détecté** : les pages « Report gratuito » et « Audit gratuito » ne permettaient plus de réserver. Calendly était lié au compte Google `hatem@automa-ia.net`, supprimé avec le Workspace
+- **Contrainte confirmée par la documentation Calendly** : seuls Google Calendar, Office 365/Outlook.com et Exchange sont supportés, **pas le CalDAV**. L'agenda d'Infomaniak ne peut donc pas être branché sur Calendly. La messagerie reste chez Infomaniak, l'agenda reste chez Google
+- **Solution appliquée** : agenda Google dédié **AutomaIA** créé dans `hatemchebbi527@gmail.com` (plutôt que de mélanger avec le perso), connecté à Calendly avec création des rendez-vous dans AutomaIA et vérification des conflits sur les deux agendas
+- **Accès au compte Calendly sécurisé** : le compte était en connexion Google pure sur une adresse morte, donc à un clic de déconnexion d'un blocage définitif. Pas de mot de passe possible sans délier Google ; la voie sûre a été Profile > Login > **Change email** vers `hatemchebbi527@gmail.com`, sans jamais créer de fenêtre sans moyen de connexion. Reconnexion testée et validée
+- **Tests de bout en bout** : deux réservations de test vérifiées directement dans l'agenda (événement dans AutomaIA, lien Google Meet, champs du formulaire bien transmis), puis supprimées
+- **À savoir pour plus tard** : les notifications d'organisateur arrivent maintenant sur le Gmail perso. Pour les centraliser sur `info@automa-ia.net`, préférer une règle de transfert depuis `notifications@calendly.com` plutôt qu'un invité supplémentaire, qui apparaîtrait comme participant aux yeux du client. Pour tout rapatrier chez Infomaniak un jour : **Cal.com** supporte le CalDAV
+
+---
+
 ## 2026-11-27
 
 ### Nettoyage DNS final : sortie de Google Workspace achevée
