@@ -7,6 +7,17 @@
 
 ---
 
+## 2026-12-01
+
+### Instagram : pack de skills installé et format des Reels décidé
+- Installation du pack open source `instagram-agent-skill` (13 skills `/ig-*` : reel, viral, caption, carousel, story, dm, human...), en local au projet dans `.claude/skills/`. Code vérifié : scripts Python sans aucun appel réseau.
+- Les skills lisent et écrivent désormais dans `agence-ia/marque/instagram/` (au lieu de `~/.claude/instagram/`, effacé avec le conteneur cloud).
+- Création de `agence-ia/marque/instagram/voice.md` : voix de marque AutomaIA (italien, « Lei », zéro jargon, 5 positions, hors limites employeur et P.IVA), tirée des fichiers de marque existants.
+- **Décision : Reels @automa_ia.it en voix off, sans visage**, sur enregistrements d'écran et visuels de marque, sous-titres incrustés.
+- **Mot-clé CTA : REPORT** en commentaire, lien du report gratuit envoyé en DM (à la main pour l'instant).
+- Limite connue : le score d'accroche (`hookscore.py`) est calibré pour l'anglais, il reste indicatif sur de l'italien.
+- Premier Reel en cours : adaptation voix off du script « Ho chiesto a ChatGPT dove dormire a Rimini ».
+
 ## 2026-11-27
 
 ### Fiche Google : une fiche validée existait déjà
