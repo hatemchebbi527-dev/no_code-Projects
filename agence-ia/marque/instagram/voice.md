@@ -34,8 +34,8 @@
 - **Gros mots :** non.
 - **Emoji en légende :** rarement, uniquement comme puces (⭐ 📱 🔍 👉).
 - **Typographie :** jamais de tiret long (em dash). Virgules ou points.
-- **Visage à l'écran :** {{à compléter : sans visage (voix off + écran), ou visage de temps en temps ?}}
-- **Voix off ou face caméra :** {{à compléter}}
+- **Visage à l'écran :** jamais. Compte sans visage (faceless).
+- **Voix off ou face caméra :** voix off de Hatem, sur enregistrements d'écran (Google Maps, ChatGPT, fiches d'avis) et visuels de marque. Le cadre change à chaque séquence, puisqu'il n'y a pas de visage pour retenir l'attention. Textes à l'écran et sous-titres incrustés toujours présents.
 - **Débit :** non mesuré. Valeur par défaut 165 mots/min.
 
 ## Nos positions
@@ -68,6 +68,6 @@ Faits vérifiables qu'on peut citer. Les skills n'en inventent jamais : si cette
 ## L'appel à l'action
 
 - **CTA principal :** « Richieda il Suo report di visibilità gratuito. »
-- **Mot-clé en commentaire :** {{à compléter : ex. REPORT}}
-- **Ce que le mot-clé envoie :** le lien vers le report de visibilité gratuit.
+- **Mot-clé en commentaire :** REPORT. Formule type : « Scriva REPORT nei commenti e Le mando il link. »
+- **Ce que le mot-clé envoie :** un DM avec le lien vers le report de visibilité gratuit (envoyé à la main pour l'instant).
 - **Lien en bio :** automa-ia.net/report
