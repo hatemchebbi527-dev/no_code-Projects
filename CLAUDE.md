@@ -77,7 +77,8 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 │   │   ├── update.md            # /update pour mettre à jour le contexte
 │   │   └── morning.md           # /morning pour démarrer la journée
 │   └── skills/
-│       └── recherche-actualites/ # Skill veille personnalisée
+│       ├── recherche-actualites/ # Skill veille personnalisée
+│       └── audit-seo/            # Skill audit SEO (méthode claude-seo)
 └── module-installs/
     └── jarvis-install/          # Module d'installation initial
 ```
@@ -124,6 +125,10 @@ Claude va effectuer une veille des actualités du jour, filtrée selon mon conte
 Skill de veille intelligente qui filtre les actualités selon mon contexte personnel. Activée automatiquement quand je demande "fais-moi un point sur les actualités", "donne-moi les news du jour", ou via la commande `/morning`.
 
 L'avantage : pas de bruit. Seulement ce qui me concerne vraiment, vu mes objectifs et projets actuels.
+
+### audit-seo
+
+Audit SEO complet avec la méthode du plugin claude-seo, adaptée au conteneur cloud : technique, on-page, données structurées, visibilité IA, SEO local, score sur 100, rapport et plan d'action. Deux modes : **site AutomaIA** (audit ou recontrôle d'automa-ia.net, avec corrections du code) et **prospect** (report di visibilità en italien pour un hôtel ou un restaurant, sans toucher au code). Activée quand je parle d'audit SEO, de référencement, de Search Console ou de report de visibilité.
 
 ---
 
