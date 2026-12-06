@@ -103,7 +103,7 @@
   },
   "servizi": {
     "intro": {
-      "title": "Les services d'AutomaIA",
+      "title": "Services pour hôtels et restaurants à Rimini",
       "text": "Pour les hôtels et restaurants de Rimini et de la Riviera. On commence par la réputation en ligne, puis on automatise le reste."
     },
     "offerte": [
@@ -289,6 +289,39 @@
       "text": "Trois formules : Bronze (149 €), Silver (299 €) et Gold (499 €) par mois et par établissement. Les trois assistants IA sont inclus dès la formule Silver. Je vous présente le détail avec votre rapport gratuit, pour que vous choisissiez chiffres en main.",
       "giaCliente": "Déjà client ?",
       "areaClienti": "Accédez à votre espace client →"
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Combien ça coûte ?",
+          "a": "Trois formules par établissement : Bronze à 149 €, Silver à 299 € et Gold à 499 € par mois. Les trois assistants IA sont inclus dès la formule Silver."
+        },
+        {
+          "q": "Y a-t-il un engagement ?",
+          "a": "Non. L'abonnement est mensuel, sans aucune durée d'engagement."
+        },
+        {
+          "q": "En combien de temps démarre-t-on ?",
+          "a": "Tout de suite : dès votre feu vert, je connecte votre fiche Google et vos réseaux, je règle les assistants et je vous remets votre QR code d'avis."
+        },
+        {
+          "q": "Dois-je m'occuper de la technique ?",
+          "a": "Non. Je configure tout, dans le ton de votre établissement. Vous suivez les résultats dans votre espace client : nouveaux avis, réponses, position sur Google Maps."
+        },
+        {
+          "q": "Qui répond aux avis négatifs ?",
+          "a": "Les avis négatifs passent toujours par vous. Automa Risposte répond aux autres avec une réponse soignée, dans la langue du client."
+        },
+        {
+          "q": "Sur quelles plateformes travaillez-vous ?",
+          "a": "Google, TripAdvisor et Booking. Les avis se collectent par QR, NFC, lien, email et SMS."
+        },
+        {
+          "q": "Mon établissement n'a pas de site web : ça fonctionne quand même ?",
+          "a": "Oui. Sans site, les contenus d'Automa Ricerca sont publiés sur vos réseaux sociaux."
+        }
+      ]
     },
     "ctaFinale": {
       "title": "Découvrez comment vos clients vous voient aujourd'hui",

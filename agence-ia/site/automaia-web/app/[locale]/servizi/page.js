@@ -55,7 +55,7 @@ export default async function ServiziPage({ params }) {
                   style={{ height: "100%" }}
                 >
                   {o.badge && <span className={styles.badge}>{o.badge}</span>}
-                  <h3>{o.nome}</h3>
+                  <h2 className={styles.nomeOfferta}>{o.nome}</h2>
                   <p className={styles.perche}>{o.perche}</p>
                   <ul className={styles.lista}>
                     {o.include.map((v, j) => (

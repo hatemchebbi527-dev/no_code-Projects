@@ -4,24 +4,23 @@ Une tâche à la fois, dans cet ordre. Cocher au fur et à mesure.
 
 ## Semaine 1 · Corrections critiques
 
-- [ ] **1. Vercel : `automa-ia.net` en domaine principal** · Hébergement · 5 min
+- [x] **1. Vercel : `automa-ia.net` en domaine principal** · Hébergement · 5 min
   Vercel → projet du site → Settings → Domains → sur `automa-ia.net`, choisir « Primary » (ou éditer `www.automa-ia.net` pour qu'il redirige vers `automa-ia.net` en 308).
   Vérifier : `https://automa-ia.net/` s'affiche sans redirection.
-- [ ] **2. Mettre en ligne les corrections du code** · Code · 5 min
+- [x] **2. Mettre en ligne les corrections du code** · Code · 5 min
   Fusionner la branche `claude/serene-wozniak-0a60vr` dans `main`.
   Vérifier : `https://automa-ia.net/llms.txt` répond, le titre de `/audit` ne contient plus « AutomaIA | AutomaIA ».
-- [ ] **3. Google Search Console** · Hors site · 15 min
-  Ajouter la propriété de domaine `automa-ia.net` (vérification DNS chez Wix), soumettre `https://automa-ia.net/sitemap.xml`, demander l'indexation de l'accueil et de `/hotel-ristoranti`.
-- [ ] **4. Tester les données structurées** · 5 min
-  https://search.google.com/test/rich-results sur l'accueil : 0 erreur attendue.
+- [x] **3. Google Search Console** · Hors site · 15 min
+  Ajouter la propriété de domaine `automa-ia.net` (TXT ajouté à la main dans Cloudflare, ne jamais le supprimer), soumettre `https://automa-ia.net/sitemap.xml`, demander l'indexation de l'accueil et de `/hotel-ristoranti`.
+- [x] **4. Tester les données structurées** · JSON-LD contrôlé en ligne le 6 déc. (ProfessionalService + WebSite). Optionnel : validator.schema.org.
 
 ## Semaines 2 à 3 · Impact fort
 
-- [ ] **5. Premiers avis Google réels** · Hors site
-  Objectif : 5 avis authentiques sur la fiche AutomaIA (client 7sport, contacts pro). Répondre à chacun.
-- [ ] **6. FAQ sur `/hotel-ristoranti`** · Code
+- [ ] **5. Premiers avis Google réels** · Hors site · **reporté après le lancement de janvier 2027**
+  L'activité n'est pas encore lancée : pas de clients, donc pas d'avis à demander avant l'ouverture de la P.IVA. Dès les premiers clients, demander un avis à chacun et répondre sous 24 h.
+- [x] **6. FAQ sur `/hotel-ristoranti`** · Code
   5 questions réelles d'hôteliers, réponses courtes et factuelles (prix, délai, données, avis négatifs).
-- [ ] **7. H1 de `/servizi`** · Code
+- [x] **7. H1 de `/servizi`** · Code
   « Servizi per hotel e ristoranti a Rimini », avec un H2 avant les cartes.
 
 ## Mois 2 · Contenu et autorité

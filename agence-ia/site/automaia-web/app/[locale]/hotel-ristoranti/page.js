@@ -36,6 +36,17 @@ export default async function HotelRistorantiPage({ params }) {
   const problemaItems = t.raw("problema.items");
   const soluzioneItems = t.raw("soluzione.items");
   const passi = t.raw("passi.items");
+  const faqItems = t.raw("faq.items");
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    inLanguage: locale,
+    mainEntity: faqItems.map((it) => ({
+      "@type": "Question",
+      name: it.q,
+      acceptedAnswer: { "@type": "Answer", text: it.a },
+    })),
+  };
 
   return (
     <>
@@ -161,6 +172,30 @@ export default async function HotelRistorantiPage({ params }) {
             </div>
           </Reveal>
         </div>
+      </section>
+
+      {/* FAQ : texte visible dans le HTML (lu par Google et les IA) + JSON-LD
+          FAQPage qui reprend exactement les mêmes questions et réponses. */}
+      <section className="section">
+        <div className="container" style={{ maxWidth: 900 }}>
+          <div className="title-block center">
+            <h2>{t("faq.title")}</h2>
+          </div>
+          <div className={styles.faq}>
+            {faqItems.map((it, i) => (
+              <details key={i} className={styles.faqItem}>
+                <summary>
+                  <h3 className={styles.faqDomanda}>{it.q}</h3>
+                </summary>
+                <p>{it.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
       </section>
 
       {/* CTA FINALE */}
