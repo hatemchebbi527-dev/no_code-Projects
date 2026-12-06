@@ -1,0 +1,133 @@
+{
+  "url": "https://www.automa-ia.net/contatti",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Contatti \u2014 AutomaIA | AutomaIA",
+    "title_length": 30,
+    "title_count": 1,
+    "meta_description": "Ha una domanda su AutomaIA? Scriva direttamente o richieda il report di visibilit\u00e0 gratuito per il Suo hotel o ristorante.",
+    "meta_description_length": 122,
+    "h1": [
+      "Ha una domanda?"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://automa-ia.net/contatti",
+    "canonical_status": "other",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 4,
+    "lang": "it",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 20,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 34,
+      "query_params": []
+    },
+    "html_bytes": 40199,
+    "dom": {
+      "nodes": 140,
+      "max_depth": 9,
+      "max_children": 44,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Contatti \u2014 AutomaIA",
+      "og:description": "Ha una domanda su AutomaIA? Scriva direttamente o richieda il report di visibilit\u00e0 gratuito per il Suo hotel o ristorante.",
+      "og:url": "https://automa-ia.net/contatti",
+      "og:site_name": "AutomaIA",
+      "og:locale": "it_IT",
+      "og:image": "https://automa-ia.net/og-image.jpg",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Contatti \u2014 AutomaIA",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 94,
+    "words_measured": true,
+    "title_relevance": 0.0,
+    "description_relevance": 0.58
+  },
+  "findings": [
+    {
+      "id": "canonical-points-elsewhere",
+      "severity": "High",
+      "message": "The canonical names a different URL, so this page asks search engines to index that URL instead. Confirm this is intended.",
+      "evidence": "canonical https://automa-ia.net/contatti vs page https://www.automa-ia.net/contatti (a trailing slash difference alone is tolerated)"
+    },
+    {
+      "id": "hreflang-missing-self",
+      "severity": "Medium",
+      "message": "The page has hreflang links but none of them points to the page itself. Hreflang sets should include a self reference.",
+      "evidence": "4 hreflang link(s) (it, fr, en, x-default), none points to https://www.automa-ia.net/contatti"
+    },
+    {
+      "id": "thin-content",
+      "severity": "Medium",
+      "message": "The page has fewer than 200 words of visible body text. Google has no minimum word count, so this is not a ranking rule. Check that the page fully answers what a visitor came for.",
+      "evidence": "94 words of visible body text"
+    },
+    {
+      "id": "title-not-reflected-in-content",
+      "severity": "Medium",
+      "message": "Most significant words of the title do not appear in the visible page text.",
+      "evidence": "0% of title terms found in the body; missing: automaia, contatti"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 1,
+    "Medium": 3,
+    "Low": 0,
+    "total": 4,
+    "checks_run": 45
+  }
+}

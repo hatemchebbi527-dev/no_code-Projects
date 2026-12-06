@@ -1,0 +1,133 @@
+{
+  "url": "https://www.automa-ia.net/audit",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Audit gratuito \u00b7 AutomaIA | AutomaIA",
+    "title_length": 36,
+    "title_count": 1,
+    "meta_description": "Prenoti un audit gratuito di 20 minuti per scoprire quali attivit\u00e0 ripetitive del Suo hotel o ristorante pu\u00f2 automatizzare: prenotazioni, domande frequenti, promemoria.",
+    "meta_description_length": 168,
+    "h1": [
+      "Scopra quali attivit\u00e0 pu\u00f2 automatizzare"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://automa-ia.net/audit",
+    "canonical_status": "other",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 4,
+    "lang": "it",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 1,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 20,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 31,
+      "query_params": []
+    },
+    "html_bytes": 42885,
+    "dom": {
+      "nodes": 145,
+      "max_depth": 9,
+      "max_children": 44,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Audit gratuito \u00b7 AutomaIA",
+      "og:description": "Prenoti un audit gratuito di 20 minuti per scoprire quali attivit\u00e0 ripetitive del Suo hotel o ristorante pu\u00f2 automatizzare: prenotazioni, domande frequenti, promemoria.",
+      "og:url": "https://automa-ia.net/audit",
+      "og:site_name": "AutomaIA",
+      "og:locale": "it_IT",
+      "og:image": "https://automa-ia.net/og-image.jpg",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Audit gratuito \u00b7 AutomaIA",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 131,
+    "words_measured": true,
+    "title_relevance": 0.67,
+    "description_relevance": 0.67
+  },
+  "findings": [
+    {
+      "id": "canonical-points-elsewhere",
+      "severity": "High",
+      "message": "The canonical names a different URL, so this page asks search engines to index that URL instead. Confirm this is intended.",
+      "evidence": "canonical https://automa-ia.net/audit vs page https://www.automa-ia.net/audit (a trailing slash difference alone is tolerated)"
+    },
+    {
+      "id": "meta-description-too-long",
+      "severity": "Medium",
+      "message": "The meta description is longer than 160 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "168 characters: Prenoti un audit gratuito di 20 minuti per scoprire quali attivit\u00e0 ripetitive del Suo hotel o ristorante pu\u00f2 automatizzare: prenotazioni, domande frequenti, promemoria."
+    },
+    {
+      "id": "hreflang-missing-self",
+      "severity": "Medium",
+      "message": "The page has hreflang links but none of them points to the page itself. Hreflang sets should include a self reference.",
+      "evidence": "4 hreflang link(s) (it, fr, en, x-default), none points to https://www.automa-ia.net/audit"
+    },
+    {
+      "id": "thin-content",
+      "severity": "Medium",
+      "message": "The page has fewer than 200 words of visible body text. Google has no minimum word count, so this is not a ranking rule. Check that the page fully answers what a visitor came for.",
+      "evidence": "131 words of visible body text"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 1,
+    "Medium": 3,
+    "Low": 0,
+    "total": 4,
+    "checks_run": 45
+  }
+}

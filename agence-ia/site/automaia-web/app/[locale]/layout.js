@@ -73,16 +73,47 @@ export default async function LocaleLayout({ children, params }) {
 
   const t = await getTranslations({ locale, namespace: "brand" });
 
-  // JSON-LD ProfessionalService : améliore l'éligibilité aux résultats enrichis.
+  // JSON-LD : entreprise locale (zone desservie, comme la fiche Google) + site.
+  // Uniquement des faits vérifiés : pas de téléphone, pas d'adresse précise
+  // (masquée sur la fiche Google), pas de note ni d'avis.
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    name: brand.name,
-    description: t("tagline"),
-    url: localizedUrl("", locale),
-    email: brand.email,
-    areaServed: "IT",
-    inLanguage: locale,
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": `${SITE_URL}/#business`,
+        name: brand.name,
+        description: t("tagline"),
+        url: localizedUrl("", locale),
+        email: brand.email,
+        logo: `${SITE_URL}/logo.png`,
+        image: `${SITE_URL}/og-image.jpg`,
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Rimini",
+          addressRegion: "Emilia-Romagna",
+          addressCountry: "IT",
+        },
+        areaServed: ["Rimini", "Riccione", "Bellaria-Igea Marina", "Cattolica"].map(
+          (name) => ({ "@type": "City", name })
+        ),
+        knowsAbout: [
+          "Recensioni online",
+          "Google Business Profile",
+          "SEO locale",
+          "Automazione dei processi",
+        ],
+        sameAs: brand.sameAs,
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: brand.name,
+        url: SITE_URL,
+        inLanguage: locale,
+        publisher: { "@id": `${SITE_URL}/#business` },
+      },
+    ],
   };
 
   return (

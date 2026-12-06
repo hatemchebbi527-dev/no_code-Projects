@@ -41,6 +41,7 @@ export default async function ChiSonoPage({ params }) {
               src="/fondatore.jpg"
               alt={t("title")}
               fill
+              priority
               sizes="(max-width: 960px) 100vw, 40vw"
             />
           </Reveal>

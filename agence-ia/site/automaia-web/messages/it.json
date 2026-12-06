@@ -301,13 +301,13 @@
   },
   "metadata": {
     "home": {
-      "title": "AutomaIA — Recensioni e visibilità per hotel e ristoranti a Rimini",
-      "description": "Più recensioni a 5 stelle, una risposta a ogni recensione e più visibilità su Google e ChatGPT per hotel e ristoranti di Rimini e della Riviera. Report di visibilità gratuito.",
+      "title": "AutomaIA · Più recensioni per hotel e ristoranti a Rimini",
+      "description": "Più recensioni a 5 stelle, una risposta a ognuna e più visibilità su Google e ChatGPT per hotel e ristoranti di Rimini. Report gratuito.",
       "ogTitle": "AutomaIA — Recensioni e visibilità per hotel e ristoranti",
       "ogDescription": "Tre assistenti curano la reputazione online della Sua struttura. Report di visibilità gratuito in 20 minuti."
     },
     "servizi": {
-      "title": "Servizi per hotel e ristoranti: recensioni, visibilità, prenotazioni",
+      "title": "Servizi per hotel e ristoranti a Rimini",
       "description": "Reputazione & Visibilità da 149 €/mese, Assistente Prenotazioni 24/7 e supporto NFC per hotel e ristoranti della Riviera romagnola.",
       "ogDescription": "Recensioni, visibilità su Google e ChatGPT e prenotazioni automatiche per hotel e ristoranti."
     },
@@ -322,16 +322,16 @@
       "ogDescription": "Il metodo AutomaIA in 3 passi: report gratuito, configurazione, Lei resta al comando."
     },
     "contatti": {
-      "title": "Contatti — AutomaIA",
+      "title": "Contatti",
       "description": "Ha una domanda su AutomaIA? Scriva direttamente o richieda il report di visibilità gratuito per il Suo hotel o ristorante."
     },
     "report": {
-      "title": "Report di visibilità gratuito · AutomaIA",
+      "title": "Report di visibilità gratuito",
       "description": "Prenoti 20 minuti gratuiti: Le presento come La vedono oggi i clienti su Google Maps e ChatGPT, rispetto ai concorrenti della zona."
     },
     "audit": {
-      "title": "Audit gratuito · AutomaIA",
-      "description": "Prenoti un audit gratuito di 20 minuti per scoprire quali attività ripetitive del Suo hotel o ristorante può automatizzare: prenotazioni, domande frequenti, promemoria."
+      "title": "Audit gratuito delle automazioni",
+      "description": "Audit gratuito di 20 minuti: scopra quali attività ripetitive del Suo hotel o ristorante può automatizzare, da prenotazioni a promemoria."
     }
   },
   "report": {

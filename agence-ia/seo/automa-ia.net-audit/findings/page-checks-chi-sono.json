@@ -1,0 +1,134 @@
+{
+  "url": "https://www.automa-ia.net/chi-sono",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Chi sono e come lavoro | AutomaIA",
+    "title_length": 33,
+    "title_count": 1,
+    "meta_description": "Il metodo AutomaIA in 3 passi: report di visibilit\u00e0 gratuito, configurazione completa, controllo sempre nelle Sue mani. Basato a Rimini.",
+    "meta_description_length": 136,
+    "h1": [
+      "Chi sono e come lavoro"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://automa-ia.net/chi-sono",
+    "canonical_status": "other",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 4,
+    "lang": "it",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 1,
+      "first_image_lazy": true
+    },
+    "links": {
+      "total": 21,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 34,
+      "query_params": []
+    },
+    "html_bytes": 46579,
+    "dom": {
+      "nodes": 171,
+      "max_depth": 9,
+      "max_children": 43,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:title": "Chi sono e come lavoro",
+      "og:description": "Il metodo AutomaIA in 3 passi: report gratuito, configurazione, Lei resta al comando.",
+      "og:url": "https://automa-ia.net/chi-sono",
+      "og:site_name": "AutomaIA",
+      "og:locale": "it_IT",
+      "og:image": "https://automa-ia.net/og-image.jpg",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Chi sono e come lavoro",
+      "og:type": "website"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 219,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.53
+  },
+  "findings": [
+    {
+      "id": "canonical-points-elsewhere",
+      "severity": "High",
+      "message": "The canonical names a different URL, so this page asks search engines to index that URL instead. Confirm this is intended.",
+      "evidence": "canonical https://automa-ia.net/chi-sono vs page https://www.automa-ia.net/chi-sono (a trailing slash difference alone is tolerated)"
+    },
+    {
+      "id": "hreflang-missing-self",
+      "severity": "Medium",
+      "message": "The page has hreflang links but none of them points to the page itself. Hreflang sets should include a self reference.",
+      "evidence": "4 hreflang link(s) (it, fr, en, x-default), none points to https://www.automa-ia.net/chi-sono"
+    },
+    {
+      "id": "images-missing-dimensions",
+      "severity": "Medium",
+      "message": "Some images have no width and height attributes, which lets the layout shift while they load.",
+      "evidence": "1 of 2 images: /fondatore.jpg",
+      "count": 1
+    },
+    {
+      "id": "first-image-lazy-loaded",
+      "severity": "Medium",
+      "message": "The first image in the main content is lazy loaded. It is often the largest paint, and lazy loading delays it.",
+      "evidence": "loading=\"lazy\" on /fondatore.jpg"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 1,
+    "Medium": 3,
+    "Low": 0,
+    "total": 4,
+    "checks_run": 45
+  }
+}

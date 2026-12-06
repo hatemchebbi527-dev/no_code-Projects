@@ -48,12 +48,15 @@ export function buildAlternates(path, locale) {
 // LinkedIn ou Facebook vont alors piocher une image au hasard dans la page.
 // Passer par ce helper évite de réintroduire le problème.
 export function buildOpenGraph({ path, locale, title, description, imageAlt, image }) {
+  // Le gabarit "%s | AutomaIA" ne s'applique qu'à la balise <title>, pas à
+  // og:title : on ajoute la marque ici pour garder des aperçus sociaux signés.
+  const ogTitle = title.includes("AutomaIA") ? title : `${title} · AutomaIA`;
   return {
     type: "website",
     locale: ogLocale(locale),
     siteName: "AutomaIA",
     url: localizedUrl(path, locale),
-    title,
+    title: ogTitle,
     description,
     images: [
       { url: image || "/og-image.jpg", width: 1200, height: 630, alt: imageAlt || title },
