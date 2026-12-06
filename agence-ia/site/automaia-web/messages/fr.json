@@ -301,19 +301,19 @@
   },
   "metadata": {
     "home": {
-      "title": "AutomaIA — Avis et visibilité pour hôtels et restaurants à Rimini",
-      "description": "Plus d'avis 5 étoiles, une réponse à chaque avis et plus de visibilité sur Google et ChatGPT pour les hôtels et restaurants de Rimini et de la Riviera. Rapport de visibilité gratuit.",
+      "title": "AutomaIA · Plus d'avis pour hôtels et restaurants à Rimini",
+      "description": "Plus d'avis 5 étoiles, une réponse à chacun et plus de visibilité sur Google et ChatGPT pour les hôtels et restaurants de Rimini. Rapport gratuit.",
       "ogTitle": "AutomaIA — Avis et visibilité pour hôtels et restaurants",
       "ogDescription": "Trois assistants s'occupent de la réputation en ligne de votre établissement. Rapport de visibilité gratuit en 20 minutes."
     },
     "servizi": {
-      "title": "Services pour hôtels et restaurants : avis, visibilité, réservations",
+      "title": "Services pour hôtels et restaurants à Rimini",
       "description": "Réputation & Visibilité dès 149 €/mois, Assistant Réservations 24/7 et présentoir NFC pour les hôtels et restaurants de la Riviera romagnole.",
       "ogDescription": "Avis, visibilité sur Google et ChatGPT et réservations automatisées pour hôtels et restaurants."
     },
     "hotel": {
       "title": "Avis et visibilité pour hôtels et restaurants à Rimini",
-      "description": "Collecte d'avis, réponses dans la langue du client, posts sur les réseaux et visibilité sur Google et ChatGPT. Dès 149 € par mois et par établissement. Rapport gratuit.",
+      "description": "Collecte d'avis, réponses dans la langue du client, posts sociaux et visibilité sur Google et ChatGPT. Dès 149 € par mois. Rapport gratuit.",
       "ogDescription": "Trois assistants s'occupent de la réputation en ligne de votre hôtel ou restaurant. Formules dès 149 € par mois."
     },
     "chiSono": {
@@ -322,16 +322,16 @@
       "ogDescription": "La méthode AutomaIA en 3 étapes : rapport gratuit, configuration, vous gardez la main."
     },
     "contatti": {
-      "title": "Contact — AutomaIA",
+      "title": "Contact",
       "description": "Une question sur AutomaIA ? Écrivez directement ou demandez le rapport de visibilité gratuit pour votre hôtel ou restaurant."
     },
     "report": {
-      "title": "Rapport de visibilité gratuit · AutomaIA",
+      "title": "Rapport de visibilité gratuit",
       "description": "Réservez 20 minutes gratuites : je vous montre comment les clients vous voient aujourd'hui sur Google Maps et ChatGPT, face aux concurrents du quartier."
     },
     "audit": {
-      "title": "Audit gratuit · AutomaIA",
-      "description": "Réservez un audit gratuit de 20 minutes pour découvrir quelles tâches répétitives de votre hôtel ou restaurant vous pouvez automatiser : réservations, questions fréquentes, rappels."
+      "title": "Audit gratuit des automatisations",
+      "description": "Audit gratuit de 20 minutes : découvrez quelles tâches répétitives de votre hôtel ou restaurant automatiser, des réservations aux rappels."
     }
   },
   "report": {

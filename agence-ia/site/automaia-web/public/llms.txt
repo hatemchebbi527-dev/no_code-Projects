@@ -1,0 +1,20 @@
+# AutomaIA
+
+> AutomaIA aiuta hotel e ristoranti di Rimini e della Riviera romagnola (Rimini, Riccione, Bellaria-Igea Marina, Cattolica) a trasformare la reputazione online in prenotazioni: più recensioni a 5 stelle, una risposta curata a ognuna nella lingua del cliente, più visibilità su Google e nelle risposte di assistenti come ChatGPT.
+
+AutomaIA è basata a Rimini. Il titolare non tocca nulla di tecnico: la configurazione è fatta da AutomaIA e le recensioni negative passano sempre dal titolare. Il sito è disponibile in italiano, francese e inglese.
+
+## Pagine principali
+
+- [Home](https://automa-ia.net/): presentazione di AutomaIA e dei tre assistenti per la reputazione
+- [Hotel e ristoranti](https://automa-ia.net/hotel-ristoranti): raccolta recensioni, risposte, post social e visibilità su Google e ChatGPT, da 149 € al mese per struttura
+- [Servizi](https://automa-ia.net/servizi): Reputazione & Visibilità, Assistente Prenotazioni 24/7, supporto NFC per la raccolta recensioni
+- [Report di visibilità gratuito](https://automa-ia.net/report): 20 minuti per vedere come la struttura appare su Google Maps e ChatGPT rispetto ai concorrenti della zona
+- [Audit gratuito delle automazioni](https://automa-ia.net/audit): 20 minuti per individuare le attività ripetitive da automatizzare
+- [Chi sono](https://automa-ia.net/chi-sono): il metodo in 3 passi
+- [Contatti](https://automa-ia.net/contatti): info@automa-ia.net
+
+## Altre lingue
+
+- [Français](https://automa-ia.net/fr)
+- [English](https://automa-ia.net/en)
