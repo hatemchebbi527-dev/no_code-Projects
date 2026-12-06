@@ -103,7 +103,7 @@
   },
   "servizi": {
     "intro": {
-      "title": "I servizi di AutomaIA",
+      "title": "Servizi per hotel e ristoranti a Rimini",
       "text": "Per hotel e ristoranti di Rimini e della Riviera. Si parte dalla reputazione online, poi si automatizza il resto."
     },
     "offerte": [
@@ -289,6 +289,39 @@
       "text": "Tre formule: Bronze (149 €), Silver (299 €) e Gold (499 €) al mese per struttura. I tre assistenti AI sono inclusi dalla formula Silver. Il dettaglio Le viene presentato insieme al report gratuito, così sceglie con i dati alla mano.",
       "giaCliente": "È già cliente?",
       "areaClienti": "Acceda alla Sua Area clienti →"
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "items": [
+        {
+          "q": "Quanto costa?",
+          "a": "Tre formule per struttura: Bronze a 149 €, Silver a 299 € e Gold a 499 € al mese. I tre assistenti AI sono inclusi dalla formula Silver."
+        },
+        {
+          "q": "C'è un vincolo di durata?",
+          "a": "No. L'abbonamento è mensile, senza alcun vincolo di durata."
+        },
+        {
+          "q": "Quanto tempo serve per partire?",
+          "a": "Si parte subito: appena mi dà il via, collego la Sua scheda Google e i Suoi social, imposto gli assistenti e Le consegno il Suo QR code per le recensioni."
+        },
+        {
+          "q": "Devo occuparmi di qualcosa di tecnico?",
+          "a": "No. Configuro tutto io, nel tono della Sua struttura. Lei segue i risultati nella Sua Area clienti: nuove recensioni, risposte, posizione su Google Maps."
+        },
+        {
+          "q": "Chi risponde alle recensioni negative?",
+          "a": "Le recensioni negative passano sempre da Lei. Alle altre risponde Automa Risposte, con una risposta curata nella lingua del cliente."
+        },
+        {
+          "q": "Su quali piattaforme lavora?",
+          "a": "Google, TripAdvisor e Booking. Le recensioni si raccolgono con QR, NFC, link, email e SMS."
+        },
+        {
+          "q": "La mia struttura non ha un sito web: funziona lo stesso?",
+          "a": "Sì. Senza sito, i contenuti di Automa Ricerca vengono pubblicati sui Suoi social."
+        }
+      ]
     },
     "ctaFinale": {
       "title": "Scopra come La vedono oggi i Suoi clienti",

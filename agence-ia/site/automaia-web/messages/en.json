@@ -103,7 +103,7 @@
   },
   "servizi": {
     "intro": {
-      "title": "AutomaIA services",
+      "title": "Services for hotels and restaurants in Rimini",
       "text": "For hotels and restaurants in Rimini and on the Riviera. We start with your online reputation, then automate the rest."
     },
     "offerte": [
@@ -289,6 +289,39 @@
       "text": "Three plans: Bronze (€149), Silver (€299) and Gold (€499) per month per property. The three AI assistants are included from the Silver plan. I present the details together with your free report, so you choose with the data in hand.",
       "giaCliente": "Already a client?",
       "areaClienti": "Go to your client area →"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "How much does it cost?",
+          "a": "Three plans per property: Bronze at €149, Silver at €299 and Gold at €499 per month. The three AI assistants are included from the Silver plan."
+        },
+        {
+          "q": "Is there a minimum commitment?",
+          "a": "No. The subscription is monthly, with no minimum term."
+        },
+        {
+          "q": "How long does it take to get started?",
+          "a": "You start right away: as soon as you give the go-ahead, I connect your Google profile and social accounts, set up the assistants and hand you your review QR code."
+        },
+        {
+          "q": "Do I have to handle anything technical?",
+          "a": "No. I set everything up, in your property's tone. You follow the results in your client area: new reviews, replies, Google Maps ranking."
+        },
+        {
+          "q": "Who replies to negative reviews?",
+          "a": "Negative reviews always go through you. Automa Risposte replies to the others with a thoughtful answer, in the guest's language."
+        },
+        {
+          "q": "Which platforms do you cover?",
+          "a": "Google, TripAdvisor and Booking. Reviews are collected through QR, NFC, link, email and SMS."
+        },
+        {
+          "q": "My property has no website: does it still work?",
+          "a": "Yes. Without a website, Automa Ricerca's content is published on your social accounts."
+        }
+      ]
     },
     "ctaFinale": {
       "title": "See how your guests see you today",

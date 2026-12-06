@@ -18,9 +18,9 @@ Une tâche à la fois, dans cet ordre. Cocher au fur et à mesure.
 
 - [ ] **5. Premiers avis Google réels** · Hors site · **reporté après le lancement de janvier 2027**
   L'activité n'est pas encore lancée : pas de clients, donc pas d'avis à demander avant l'ouverture de la P.IVA. Dès les premiers clients, demander un avis à chacun et répondre sous 24 h.
-- [ ] **6. FAQ sur `/hotel-ristoranti`** · Code
+- [x] **6. FAQ sur `/hotel-ristoranti`** · Code
   5 questions réelles d'hôteliers, réponses courtes et factuelles (prix, délai, données, avis négatifs).
-- [ ] **7. H1 de `/servizi`** · Code
+- [x] **7. H1 de `/servizi`** · Code
   « Servizi per hotel e ristoranti a Rimini », avec un H2 avant les cartes.
 
 ## Mois 2 · Contenu et autorité
