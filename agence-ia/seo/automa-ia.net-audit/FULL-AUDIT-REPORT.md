@@ -86,3 +86,26 @@ Deuxième frein, hors site : **la fiche Google n'a aucun avis**. Pour une agence
 - `public/llms.txt` : nouveau
 
 Build Next.js vérifié et sortie contrôlée en local (titres, og:title, JSON-LD, robots.txt, llms.txt).
+
+## Après corrections · 6 décembre 2026
+
+Recontrôle sur le site public après la correction Vercel et les PR #165 et #166 (7 pages, mêmes outils, même grille).
+
+**Score : 78/100** (contre 55), performance toujours non mesurée.
+
+| Catégorie | Poids | Avant | Après | Ce qui a changé |
+|---|---|---|---|---|
+| SEO technique | 22 | 60 | 90 | Hôte canonique cohérent, hreflang correct, Search Console + sitemap |
+| Qualité du contenu | 23 | 50 | 60 | FAQ de 7 questions (`/hotel-ristoranti` de 568 à 747 mots) |
+| On-page | 20 | 65 | 85 | Plus de marque en double, descriptions courtes, H1 de `/servizi` |
+| Données structurées | 10 | 35 | 80 | `ProfessionalService` complet, `WebSite`, `FAQPage` |
+| Visibilité IA | 10 | 45 | 75 | `llms.txt`, FAQ citable, entité mieux décrite |
+| Images | 5 | 80 | 85 | Photo de `/chi-sono` prioritaire |
+| Performance | 10 | n/m | n/m | Non mesurée (pas de clé PageSpeed) |
+
+Ce qui retient encore le score :
+- **Contenu (60)** : pas encore d'article local, aucun avis, pages de rendez-vous courtes. Levier principal après le lancement.
+- **Profils (`sameAs`)** : la page LinkedIn `linkedin.com/company/automa-ia` manque, et Facebook est déclaré avec l'ancienne URL `profile.php?id=…` au lieu de `facebook.com/automa.ia.it` (sans doute la même Page, à vérifier). Le pied de page du site utilise les mêmes liens.
+- Points mineurs : titre de `/hotel-ristoranti` à 66 caractères, titre de `/contatti` jugé court, deux H2 identiques entre l'accueil et `/hotel-ristoranti`.
+
+Ce score mesure l'état du site, pas sa position dans Google : l'effet sur le classement prend plusieurs semaines et se lira dans Search Console au recontrôle de janvier.
