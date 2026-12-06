@@ -11,7 +11,7 @@ Une tâche à la fois, dans cet ordre. Cocher au fur et à mesure.
   Fusionner la branche `claude/serene-wozniak-0a60vr` dans `main`.
   Vérifier : `https://automa-ia.net/llms.txt` répond, le titre de `/audit` ne contient plus « AutomaIA | AutomaIA ».
 - [x] **3. Google Search Console** · Hors site · 15 min
-  Ajouter la propriété de domaine `automa-ia.net` (vérification DNS chez Wix), soumettre `https://automa-ia.net/sitemap.xml`, demander l'indexation de l'accueil et de `/hotel-ristoranti`.
+  Ajouter la propriété de domaine `automa-ia.net` (TXT ajouté à la main dans Cloudflare, ne jamais le supprimer), soumettre `https://automa-ia.net/sitemap.xml`, demander l'indexation de l'accueil et de `/hotel-ristoranti`.
 - [x] **4. Tester les données structurées** · JSON-LD contrôlé en ligne le 6 déc. (ProfessionalService + WebSite). Optionnel : validator.schema.org.
 
 ## Semaines 2 à 3 · Impact fort
