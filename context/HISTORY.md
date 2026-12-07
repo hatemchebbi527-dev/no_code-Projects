@@ -7,6 +7,19 @@
 
 ---
 
+## 2026-12-07
+
+### Deux nouvelles skills pour le Jarvis
+- Trois ressources reçues (newsletter Superproductif) analysées : Claude Academy (cours Anthropic, à suivre soi-même), la doc officielle des skills Claude Code, et le dépôt GitHub VoltAgent « awesome-claude-code-subagents » (100+ subagents). Seul le dernier est installable.
+- Constat : la plupart des subagents sont génériques, en anglais et pensés pour les grandes entreprises. **Décision : ne pas les installer tels quels, mais en tirer 2 skills en français adaptées à AutomaIA.**
+- **`conception-automatisation`** : cadrage, carte du processus, choix du quick win, spec complète (conditions, erreurs, validation humaine, RGPD, tests), coûts, guide d'audit de 20 minutes en italien et modèle de spec. Inspirée de business-analyst et workflow-orchestrator (licence MIT).
+- **`copywriting-site`** : textes de site et landing pages, mode AutomaIA (`messages/*.json`) et mode site client. Inspirée de landing-page-copywriter (licence MIT).
+
+### Essai gratuit de 14 jours réintroduit
+- **Décision d'Hatem : essai gratuit de 14 jours sur les 3 formules** (Bronze, Silver, Gold). Revient sur l'offre V1 du 22 novembre, qui l'avait retiré.
+- Fichiers alignés : `offers_cta.md`, `CONTEXT.md`, `kit-identite-climbo.md`, skill `automaia-voce` (et son zip, à recharger dans claude.ai).
+- Points de vigilance notés avant la décision : 14 jours, c'est court hors saison pour montrer des avis ; les coûts de l'essai sont prélevés sur le solde Climbo ; vérifier que Climbo et Stripe permettent l'essai dans les plans.
+
 ## 2026-12-06
 
 ### Audit SEO d'automa-ia.net : 55 → 78/100

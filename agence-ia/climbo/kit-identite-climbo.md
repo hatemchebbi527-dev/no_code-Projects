@@ -49,7 +49,7 @@ Limites constatées :
 
 > ⏸️ **En attente (constat du 17/11/2026)** : un « Piano a pagamento » exige de connecter Stripe. Décision : Stripe et les 3 plans payants seront créés **après l'ouverture de la P.IVA (4 janvier 2027)**, pour ouvrir le compte Stripe directement avec la bonne identité fiscale. D'ici là, seuls des plans gratuits (« Piano gratuito ») pour les démos.
 
-**Offre V1 du 22/11/2026** (référence complète : `AutomaIA-V1.pdf`, Google Drive > dossier Climbo). Prix **par établissement (Price per Location), par mois**. Essai gratuit et option annuelle : **non prévus dans la V1** (à décider).
+**Offre V1 du 22/11/2026** (référence complète : `AutomaIA-V1.pdf`, Google Drive > dossier Climbo). Prix **par établissement (Price per Location), par mois**. **Essai gratuit de 14 jours sur les 3 formules** (décision du 7 déc 2026), à configurer dans chaque plan ; ses coûts (SMS, WhatsApp, tokens) sont prélevés sur le solde agence. Option annuelle : **non prévue dans la V1** (à décider).
 
 | | **Bronze** | **Silver** | **Gold** |
 |---|---|---|---|
