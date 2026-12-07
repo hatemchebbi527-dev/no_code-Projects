@@ -12,6 +12,16 @@
 
 Prochaines étapes : `agence-ia/seo/automa-ia.net-audit/ACTION-PLAN.md` (recontrôle vers le 6 janvier 2027, avis, rubrique `/guide` avec un article local par mois, page Facebook à renommer « AutomaIA »).
 
+## Search Console : motifs de non-indexation attendus (vérifiés le 7 déc. 2026)
+
+La propriété de domaine couvre aussi les sous-domaines. Ces motifs sont normaux, ne rien corriger et ne pas cliquer sur « Valider la correction » :
+- **Page avec redirection** : `www.`, `http://`, `/cliniche`, `/it/…` (307 de next-intl), barre oblique finale. Toutes redirigent vers la bonne page.
+- **Autre page avec balise canonique correcte** : variantes d'une même page qui désignent la bonne version.
+- **Exclue par la balise « noindex »** : `portal.automa-ia.net/guides/…`, guides génériques de la plateforme Climbo en marque blanche. Voulu (contenu dupliqué chez toutes les agences, et ne doit pas révéler le fournisseur). Non modifiable.
+- **Détectée, actuellement non indexée** : site jeune, se résout avec le temps.
+
+À creuser seulement si une page de `automa-ia.net` (it, fr, en) apparaît dans « noindex », « Introuvable (404) » ou « Erreur serveur (5xx) ».
+
 ## Hébergement et domaines
 
 - Next.js (App Router, next-intl) dans `agence-ia/site/automaia-web`, déployé par Vercel depuis `main`, projet Vercel « automaia ».
