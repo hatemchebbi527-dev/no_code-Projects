@@ -72,6 +72,11 @@ Liste des projets ou chantiers actifs :
   - Dix services, description de 743 caractères, logo, couverture `google-copertina.jpg` (1200 × 675) et captures des tableaux de bord Climbo en marque blanche depuis le compte de démo Manuvo. Photo du fondateur volontairement non publiée.
   - **Contraintes apprises** : Google refuse les liens et les mentions de gratuité dans la description ; le champ nom d'un service est plafonné à 120 caractères ; modifier nom, adresse ou catégorie sur une fiche validée peut déclencher une nouvelle vérification.
   - **À vérifier** : horaires réalistes compte tenu du travail de nuit, liens sociaux des quatre réseaux, lien de prise de rendez-vous vers `/report`.
+- **SEO automa-ia.net (6 déc 2026) : 55 → 78/100**, rapport et plan dans `agence-ia/seo/automa-ia.net-audit/`.
+  - Domaine principal `automa-ia.net` dans Vercel (`www` redirige en 308). DNS chez **Cloudflare**.
+  - **Google Search Console validée** (TXT Cloudflare à ne jamais supprimer), sitemap envoyé (7 pages).
+  - En ligne : titres et descriptions corrigés, JSON-LD enrichi, `llms.txt`, FAQ sur `/hotel-ristoranti`, H1 de `/servizi`.
+  - **SEO en pause jusqu'au lancement.** À reprendre : avis Google des premiers clients après le 4 janvier, recontrôle vers le 6 janvier, rubrique `/guide` (un article local par mois), nom de la Page Facebook vers le 24 janvier, `sameAs` à compléter (page LinkedIn `company/automa-ia`, URL `facebook.com/automa.ia.it`).
 - **Site automa-ia.net, correctif de partage (25 nov 2026)** : l'image `og:image` annonçait encore l'ancienne niche, et quatre pages n'avaient aucune image de partage parce que Next.js remplace le bloc `openGraph` du gabarit au lieu de le compléter. Helper `buildOpenGraph` dans `lib/seo.js` utilisé par toutes les pages, image dédiée pour `/report`, caches LinkedIn et Meta vidés.
 - Premier post "build in public" publié sur LinkedIn (profil cohérent : bannière + titre + post). Priorité actuelle : construire le réseau LinkedIn pour la diffusion. Posts d'avance dans agence-ia/contenuti/.
 - Workflows n8n opérationnels : veille RSS vers Google Sheet, publication Instagram automatisée (API Meta), et assistant de réponse aux emails (Gmail Trigger vers API Claude vers brouillon Gmail, filtrage des vrais mails clients via node IF, threading du brouillon dans la conversation d'origine, parsing JSON robuste avec try/catch, et notification Telegram en temps réel à chaque mail client). **Workflow complet, testé et validé de bout en bout. Premier actif démontrable en prospection.**
@@ -116,6 +121,8 @@ Liste des projets ou chantiers actifs :
 - Notion (organisation et gestion de l'information, dont le CRM Artigiani Manuvo et le calendrier marketing)
 - Google Sheets (stockage de données pour les workflows)
 - API Meta / Instagram (publication automatisée)
+- Skill Claude Code **audit-seo** (`.claude/skills/audit-seo/`) : audit SEO complet ou recontrôle d'automa-ia.net, et report di visibilità en italien pour un prospect.
+- Google Search Console (propriété de domaine automa-ia.net)
 - Skill Claude Code **brand-motion-design** (HyperFrames + Three.js) : produit des vidéos motion design pro à partir de la marque. Installée dans `.claude/skills/brand-motion-design/`.
 
 ### Style de communication préféré

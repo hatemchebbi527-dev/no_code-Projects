@@ -7,6 +7,17 @@
 
 ---
 
+## 2026-12-06
+
+### Audit SEO d'automa-ia.net : 55 → 78/100
+- Audit avec la méthode du plugin open source **claude-seo** (lancé depuis un clone : les commandes `/plugin` ne sont pas utilisables dans le conteneur cloud). Score de départ **55/100**. Rapport et plan d'action dans `agence-ia/seo/automa-ia.net-audit/`.
+- Problème critique trouvé : `automa-ia.net` redirigeait vers `www`, alors que toutes les balises (canonical, sitemap, JSON-LD) annonçaient `automa-ia.net`. **Corrigé dans Vercel** : `automa-ia.net` est le domaine principal, `www` redirige en 308.
+- Corrections du code en ligne (PR #165 et #166) : titres sans marque en double, descriptions raccourcies, données structurées enrichies (zones, logo, profils), `llms.txt`, FAQ de 7 questions sur `/hotel-ristoranti` (prix, mensuel sans engagement, démarrage immédiat, sans site web les contenus vont sur les réseaux), H1 de `/servizi`.
+- **Google Search Console validée** (propriété de domaine). Le DNS est chez **Cloudflare**, pas Wix : la validation automatique a renvoyé une erreur 401, enregistrement TXT ajouté à la main (ne jamais le supprimer). Sitemap envoyé, 7 pages découvertes.
+- **Score après corrections : 78/100**, même grille, performance non mesurée.
+- **Décision : SEO en pause jusqu'au lancement de janvier.** Pas d'avis Google avant d'avoir de vrais clients (après la P.IVA du 4 janvier 2027).
+- Nouvelle skill **`audit-seo`** (PR #167) : rejoue l'audit sur automa-ia.net ou prépare un « report di visibilità » en italien pour un hôtel ou un restaurant prospect.
+
 ## 2026-11-27
 
 ### Fiche Google : une fiche validée existait déjà

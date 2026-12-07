@@ -27,9 +27,9 @@ Une tâche à la fois, dans cet ordre. Cocher au fur et à mesure.
 
 - [ ] **8. Un article local par mois** (ex. « Come rispondere a una recensione negativa: guida per hotel di Rimini »).
 - [ ] **9. Aligner le nom « AutomaIA » partout** (page Facebook prévue vers le 24 janvier).
-- [ ] **10. Ajouter la page LinkedIn AutomaIA et l'URL publique de la fiche Google** dans `lib/brand.js` (`sameAs`) quand elles existent.
+- [ ] **10. Compléter les profils de la marque** dans `lib/brand.js` (`sameAs`) et `components/Footer.js` : ajouter `https://www.linkedin.com/company/automa-ia`, remplacer `profile.php?id=61590386292701` par `https://www.facebook.com/automa.ia.it` (vérifier que c'est la même Page), ajouter l'URL publique de la fiche Google.
 
 ## Recontrôle à 30 jours (vers le 6 janvier 2027)
 
 - Search Console : pages indexées = 7 (it) + versions fr/en, aucune « page avec redirection » ni « canonical différent ».
-- Relancer cet audit et comparer au score de 55/100.
+- Relancer cet audit (skill `audit-seo`) et comparer au score de 78/100 après corrections (55/100 avant).
