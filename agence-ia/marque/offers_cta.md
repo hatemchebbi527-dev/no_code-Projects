@@ -2,7 +2,7 @@
 
 > Ce que je vends aux hôtels et restaurants, à quel problème ça répond, et comment j'invite le client à passer à l'action.
 > Rédigé selon brand_voice.md (clair, concret, rassurant, zéro jargon).
-> Dernière mise à jour : 2026-11-22 (offre V1 : Bronze, Silver, Gold)
+> Dernière mise à jour : 2026-12-07 (essai gratuit de 14 jours réintroduit sur les 3 formules)
 
 ---
 
@@ -16,7 +16,7 @@
 
 **Logique :** pour un hôtel ou un restaurant, la douleur immédiate est la réputation en ligne (elle fait ou défait les réservations). On entre par l'offre Reputazione & Visibilità (plateforme Climbo en marque blanche AutomaIA), puis on étend avec l'automatisation des réservations.
 
-**Modèle économique :** abonnement mensuel par établissement (le récurrent est la priorité). Option annuelle à 10 × le mensuel (2 mois offerts). Essai gratuit de 14 jours. Mise en place offerte pendant la phase de lancement.
+**Modèle économique :** abonnement mensuel par établissement (le récurrent est la priorité). Option annuelle à 10 × le mensuel (2 mois offerts). **Essai gratuit de 14 jours sur les 3 formules (Bronze, Silver, Gold)**, réintroduit le 7 déc 2026. Mise en place offerte pendant la phase de lancement.
 
 ⚠️ **Pas d'encaissement avant l'ouverture de la P.IVA, le 4 janvier 2027.**
 
@@ -33,6 +33,8 @@
 - **Bronze, 149 €** : avis Google, Booking.com, Expedia et TripAdvisor ; collecte d'avis (demandes, suggestions) ; créateur de site et widget d'avis ; profil ; position sur les assistants IA (Classifica AI). Quotas : 50 SMS, 25 WhatsApp, 500 e-mails, 250 000 tokens.
 - **Silver, 299 €** (la plus conseillée) : tout le Bronze + **les 3 assistants IA** (réponse à chaque avis, partage social, articles GEO), Percezione IA, Sentimento, Chat AI, rappels, gestion d'équipe, performances Google, automatisations. Quotas : 150 SMS, 100 WhatsApp, 1 500 e-mails, 1 000 000 tokens.
 - **Gold, 499 €** : tout le Silver + témoignages vidéo, SMTP et Twilio du client (envoi depuis son numéro et son email). Quotas : 400 SMS, 300 WhatsApp, 3 000 e-mails, 3 000 000 tokens.
+
+**Essai gratuit :** 14 jours, sur chacune des 3 formules.
 
 Référence complète : `AutomaIA-V1.pdf` (Google Drive > Climbo), version du 22/11/2026.
 
