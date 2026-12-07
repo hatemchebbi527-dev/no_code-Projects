@@ -78,7 +78,9 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 │   │   └── morning.md           # /morning pour démarrer la journée
 │   └── skills/
 │       ├── recherche-actualites/ # Skill veille personnalisée
-│       └── audit-seo/            # Skill audit SEO (méthode claude-seo)
+│       ├── audit-seo/            # Skill audit SEO (méthode claude-seo)
+│       ├── conception-automatisation/ # Skill cadrage et spec d'automatisation client
+│       └── copywriting-site/     # Skill textes de site et landing pages
 └── module-installs/
     └── jarvis-install/          # Module d'installation initial
 ```
@@ -129,6 +131,14 @@ L'avantage : pas de bruit. Seulement ce qui me concerne vraiment, vu mes objecti
 ### audit-seo
 
 Audit SEO complet avec la méthode du plugin claude-seo, adaptée au conteneur cloud : technique, on-page, données structurées, visibilité IA, SEO local, score sur 100, rapport et plan d'action. Deux modes : **site AutomaIA** (audit ou recontrôle d'automa-ia.net, avec corrections du code) et **prospect** (report di visibilità en italien pour un hôtel ou un restaurant, sans toucher au code). Activée quand je parle d'audit SEO, de référencement, de Search Console ou de report de visibilité.
+
+### conception-automatisation
+
+Conception d'une automatisation pour un hôtel, un restaurant ou un commerce de la Riviera, avant de la construire dans n8n : cadrage, carte du processus actuel, choix du quick win, spécification complète (conditions, erreurs, validation humaine, données personnelles, tests), coûts et résumé client en italien. Contient le guide d'audit de 20 minutes en italien et le modèle de spec. Activée quand je veux automatiser un processus, préparer un audit d'automatisation ou planifier un workflow. La construction passe ensuite par la skill n8n-architect.
+
+### copywriting-site
+
+Textes de site et de landing pages qui convertissent : titres, sections, preuves, objections, FAQ, CTA, formulaires. Deux modes : **AutomaIA** (pages d'automa-ia.net en italien, voix automaia-voce, textes dans `messages/*.json`) et **client** (site d'un hôtel ou d'un restaurant, pour ses propres clients). Activée quand je parle de texte de site, de page d'accueil, de landing page, de hero, de CTA ou de FAQ.
 
 ---
 
