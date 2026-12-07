@@ -36,7 +36,7 @@ Le brief tient en 7 points. Demande ce qui manque, sans rien inventer :
 3. **L'action unique** : demander le report, réserver en direct, appeler, écrire sur WhatsApp.
 4. **La promesse** : le résultat concret pour le lecteur.
 5. **Les preuves disponibles** : vraies, avec leur source.
-6. **Les objections** : ce qui le fait hésiter. Pour AutomaIA, `agence-ia/offres/obiezioni-risposte.md` aide, mais il date de l'ancienne niche (cabinets) : adapte, ne recopie pas.
+6. **Les objections** : ce qui le fait hésiter. Pour AutomaIA, pars de `agence-ia/offres/obiezioni-risposte.md` (version hôtels, avec la liste des faits qu'on a le droit d'affirmer).
 7. **Les contraintes** : longueur, mots-clés à garder, mentions légales.
 
 ## Étape 2 · La structure
