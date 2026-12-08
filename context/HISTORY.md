@@ -17,6 +17,12 @@
 - Coût Zernio (non vérifié sur la page officielle) : 2 comptes gratuits puis environ 6 $ par compte et par mois, soit environ 12 $/mois pour 4 comptes.
 - **À reprendre avant le 7 mars 2027** : passer le connecteur Zernio sur la nouvelle adresse `https://mcp.zernio.com/v2/mcp` (l'API v1 s'arrête à cette date).
 
+### Zernio et Metricool : on garde les deux pour l'instant
+- Constat : Metricool était déjà branché (marque « Automa IA » : Instagram automa_ia.it, TikTok, Facebook, fiche Google Business ; pas de LinkedIn). Zernio et Metricool font le même travail de base (programmer, lire les stats), mais Zernio est pensé pour les assistants IA et fournit le lien d'envoi des vidéos dont la skill a besoin.
+- **Décision d'Hatem (option 1) : garder les deux, avec une règle.** Les vidéos de la skill `video-al-giorno` passent toujours et seulement par Zernio ; le reste (posts à la main, fiche Google, rapports, concurrents) passe par Metricool ; jamais le même contenu dans les deux. Règle écrite dans `brand.md`.
+- Facturation Zernio : formule à l'usage, première facture le 1er janvier 2027, dépense à 0 € au 8 décembre.
+- **Rappel dans Google Agenda le lundi 28 décembre 2026 à 18h** : décider de garder les deux outils ou de supprimer Zernio (dans ce cas, débrancher les 4 comptes avant le 1er janvier et adapter la skill pour Metricool).
+
 ## 2026-12-07
 
 ### Deux nouvelles skills pour le Jarvis
