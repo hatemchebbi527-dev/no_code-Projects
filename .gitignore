@@ -25,3 +25,8 @@ venv/
 # Systeme
 .DS_Store
 Thumbs.db
+
+# Video renderizzati (troppo pesanti per GitHub, i sorgenti restano versionati)
+video/**/*.mp4
+video/**/*.mov
+video/**/*.webm
