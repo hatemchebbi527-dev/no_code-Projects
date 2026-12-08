@@ -7,6 +7,16 @@
 
 ---
 
+## 2026-12-08
+
+### Skill video-al-giorno installée (vidéos quotidiennes sur les réseaux)
+- Nouvelle skill **`video-al-giorno`** : 7 vidéos verticales par semaine fabriquées avec HyperFrames, puis programmées une par jour avec **Zernio**, après trois validations d'Hatem (idées, vidéos, calendrier) et un « vai » final.
+- Installation : Node 22 et FFmpeg déjà présents ; 6 skills HyperFrames installées et copiées dans `.claude/skills/` pour survivre au conteneur cloud ; création de `video/` (fichiers vidéo exclus de GitHub), `registro.md` et `brand.md`.
+- **`brand.md` validé** : AutomaIA, offre Reputazione & Visibilità dès 149 €/mois avec 14 jours d'essai, cible hôtels et restaurants de Rimini et de la Riviera, ton clair et rassurant en italien avec le « Lei », invitation finale vers automa-ia.net/report.
+- **Connecteur Zernio ajouté dans claude.ai** avec des droits réduits (messages, contacts et calendriers désactivés). Comptes branchés : Instagram **automa_ia.it**, TikTok automaia.it, Facebook automa.ia.it, LinkedIn **profil personnel** (choix d'Hatem). L'Instagram perso hatem.chebbi, branché par erreur, a été débranché.
+- Coût Zernio (non vérifié sur la page officielle) : 2 comptes gratuits puis environ 6 $ par compte et par mois, soit environ 12 $/mois pour 4 comptes.
+- **À reprendre avant le 7 mars 2027** : passer le connecteur Zernio sur la nouvelle adresse `https://mcp.zernio.com/v2/mcp` (l'API v1 s'arrête à cette date).
+
 ## 2026-12-07
 
 ### Deux nouvelles skills pour le Jarvis

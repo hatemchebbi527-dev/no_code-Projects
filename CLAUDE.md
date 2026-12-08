@@ -67,6 +67,9 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 ```
 .
 ├── CLAUDE.md                    # Ce fichier, chargé à chaque session
+├── brand.md                     # Profil de marque pour les vidéos (skill video-al-giorno)
+├── registro.md                  # Journal des vidéos publiées, semaine par semaine
+├── video/                       # Vidéos de chaque semaine (les fichiers vidéo restent hors de GitHub)
 ├── context/
 │   ├── CONTEXT.md               # Qui je suis, ce que je fais, mes objectifs
 │   ├── HISTORY.md               # Journal évolutif de mes sessions
@@ -80,7 +83,9 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 │       ├── recherche-actualites/ # Skill veille personnalisée
 │       ├── audit-seo/            # Skill audit SEO (méthode claude-seo)
 │       ├── conception-automatisation/ # Skill cadrage et spec d'automatisation client
-│       └── copywriting-site/     # Skill textes de site et landing pages
+│       ├── copywriting-site/     # Skill textes de site et landing pages
+│       ├── video-al-giorno/      # Skill 7 vidéos par semaine, programmées avec Zernio
+│       └── hyperframes*/, media-use/, ... # Skills HyperFrames (fabrication des vidéos)
 └── module-installs/
     └── jarvis-install/          # Module d'installation initial
 ```
@@ -139,6 +144,10 @@ Conception d'une automatisation pour un hôtel, un restaurant ou un commerce de 
 ### copywriting-site
 
 Textes de site et de landing pages qui convertissent : titres, sections, preuves, objections, FAQ, CTA, formulaires. Deux modes : **AutomaIA** (pages d'automa-ia.net en italien, voix automaia-voce, textes dans `messages/*.json`) et **client** (site d'un hôtel ou d'un restaurant, pour ses propres clients). Activée quand je parle de texte de site, de page d'accueil, de landing page, de hero, de CTA ou de FAQ.
+
+### video-al-giorno
+
+Prépare les 7 vidéos verticales de la semaine pour AutomaIA avec HyperFrames, puis les programme une par jour sur Instagram (automa_ia.it), TikTok, Facebook et LinkedIn (profil personnel) avec le connecteur Zernio. Lit `brand.md` et `registro.md`, s'arrête trois fois pour mon accord (idées, vidéos, calendrier) et ne programme rien avant que j'écrive « vai ». Activée quand je demande « prepara i video della settimana » ou de programmer les vidéos. Les vidéos sont fabriquées avec les skills HyperFrames installées dans `.claude/skills/` (hyperframes, hyperframes-cli, hyperframes-registry, media-use, reverse-any-video, style-sampling).
 
 ---
 
