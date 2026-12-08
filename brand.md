@@ -37,7 +37,7 @@ Richiedere il report di visibilità gratuito su automa-ia.net/report.
 | Instagram | @automa_ia.it |
 | TikTok | @automaia.it |
 | Facebook | facebook.com/automa.ia.it |
-| LinkedIn | pagina azienda linkedin.com/company/automa-ia e profilo linkedin.com/in/hatem-chebbi-a28301294 (scegliere quale collegare in Zernio) |
+| LinkedIn | profilo personale linkedin.com/in/hatem-chebbi-a28301294 (collegato in Zernio; la pagina azienda non è collegata) |
 
 Su TikTok il link in bio non è cliccabile: l'invito finale dice "automa-ia.net/report" a voce e a schermo.
 
