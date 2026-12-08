@@ -43,6 +43,14 @@ In Zernio pubblicare solo su: Instagram automa_ia.it, TikTok automaia.it, Facebo
 
 Su TikTok il link in bio non è cliccabile: l'invito finale dice "automa-ia.net/report" a voce e a schermo.
 
+## Regola Zernio / Metricool (decisa l'8 dicembre 2026)
+
+- I video della skill video-al-giorno si caricano e si programmano **sempre e solo con Zernio**.
+- Tutto il resto passa da **Metricool**: post fatti a mano, scheda Google Business, report e concorrenti.
+- Mai programmare lo stesso contenuto con tutti e due gli strumenti.
+- Prima della FERMATA 3, guardare in Metricool i post già programmati nella stessa settimana e segnalare all'utente quelli che cadono lo stesso giorno sugli stessi profili.
+- Da rivedere a fine dicembre 2026, prima della prima fattura Zernio (1° gennaio 2027): tenere i due strumenti o togliere Zernio.
+
 ## Identità visiva
 
 - Colori: blu notte `#0F2A4A` (principale), teal `#16B8A6` (accento), grigio ardesia `#2D3748` (testi), grigio chiaro `#F4F6F8`, bianco.
