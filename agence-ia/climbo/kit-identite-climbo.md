@@ -262,8 +262,8 @@ Deux onglets séparés : **Notifiche** (emails aux clients : alertes d'avis, fee
 
 - **Notifiche : branché sur Brevo** (compte AutomaIA, domaine `automa-ia.net` authentifié, plan gratuit 300 emails/jour) : Host `smtp-relay.brevo.com`, port `587`, identifiant SMTP Brevo (`…@smtp-brevo.com`), mot de passe = clé SMTP Brevo « Climbo notifiche » (jamais dans le chat ni dans le dépôt), expéditeur `info@automa-ia.net` (les réponses des clients arrivent dans la boîte). **Testé** : alerte de feedback privé Manuvo reçue de « AutomaIA info@automa-ia.net », avec le logo.
 - **Richieste Recensione : laissé vide** (adresse Climbo par défaut). À décider avant le premier client : volume élevé et réputation du domaine. Option envisagée : Brevo sur un sous-domaine d'envoi dédié.
-- **Resend n'est pas utilisable ici** : son plan gratuit n'accepte qu'un domaine, déjà pris par `manuvo.automa-ia.net` (Manuvo).
-- **À savoir** : les notifications sortent en **anglais** (« New Private Feedback Received »). À vérifier pour un client italien (langue du compte client ou de l'agence).
+- **Resend reste réservé à Manuvo** (`manuvo.automa-ia.net`, choix voulu) : son plan gratuit n'accepte qu'un domaine, d'où Brevo pour Climbo.
+- **Langue** : le test est sorti en anglais parce que le téléphone d'Hatem est en anglais (même logique que la page d'avis). Un client dont l'appareil est en italien recevra ses notifications en italien : à confirmer au premier client.
 - Un onglet rempli avec de mauvais identifiants bloque l'envoi de ces emails : toujours tester après modification.
 
 ## Feedback privé et notifications (testé le 18/11/2026)
