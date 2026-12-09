@@ -34,12 +34,13 @@ Pas de « Agente » ni de « IA » face au client (voix de marque : zéro jargon
 |---|---|---|
 | Nom de l'assistant (`ai_name`) | `Automa IA` | non réglable dans le dashboard |
 | Phrase d'invite (`prompt_sentence`) | `Ha una domanda? Mi chieda pure.` | |
-| Assistant réponses aux avis (`reply_agent`) | `Automa Risposte` | `logo-automaia-avatar.png` |
-| Assistant partage (`share_agent`) | `Automa Social` | `logo-automaia-avatar.png` |
-| Assistant visibilité (`geo_agent`) | `Automa Ricerca` | `logo-automaia-avatar.png` |
+| Assistant réponses aux avis (`reply_agent`) | `Automa Risposte` | `avatars/automa-risposte.png` (robot 3D) |
+| Assistant partage (`share_agent`) | `Automa Social` | `avatars/automa-social.png` (robot 3D) |
+| Assistant visibilité (`geo_agent`) | `Automa Ricerca` | `avatars/automa-ricerca.png` (robot 3D) |
 
 Limites constatées :
 - Noms limités à environ 15 caractères (« Assistente Recensioni » refusé).
+- **Avatars : 500 Ko maximum par image** (refus « ne respecte pas les critères » au-delà, constaté le 09/12/2026). Les robots 3D (`agence-ia/climbo/avatars/`, 512 × 512 px, moins de 180 Ko) sont en place sur les 3 assistants depuis le 09/12/2026. Source 3D modifiable : `avatars/3d-scene.html`.
 - Pas de champ couleur par assistant ni de logo pour le nom principal dans le dashboard (champs présents dans l'API, en lecture seule).
 - Le placeholder du chat (« Ask anything to Automa IA... ») reste en anglais même avec l'interface en italien. Généré par Climbo, non modifiable : à signaler au support.
 
