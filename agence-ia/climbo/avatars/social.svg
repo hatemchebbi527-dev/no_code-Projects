@@ -1,8 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs><clipPath id="c"><circle cx="400" cy="400" r="400"/></clipPath></defs>
   <circle cx="400" cy="400" r="400" fill="#0F2A4A"/>
-  <!-- cœur (avis apprécié) -->
-  <path d="M345 585 C 255 520, 200 470, 200 405 C 200 355, 238 318, 285 318 C 314 318, 335 333, 345 355 C 355 333, 376 318, 405 318 C 452 318, 490 355, 490 405 C 490 470, 435 520, 345 585 Z" fill="#FFFFFF"/>
-  <!-- flèche de partage -->
-  <path d="M430 300 C 470 230, 535 205, 585 210" fill="none" stroke="#16B8A6" stroke-width="40" stroke-linecap="round"/>
-  <path d="M555 150 L 625 212 L 548 262" fill="none" stroke="#16B8A6" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#c)">
+    <!-- épaules -->
+    <rect x="215" y="650" width="370" height="220" rx="90" fill="#FFFFFF"/>
+    <rect x="365" y="585" width="70" height="80" fill="#16B8A6"/>
+    <!-- antenne avec cœur -->
+    <rect x="390" y="185" width="20" height="80" fill="#16B8A6"/>
+    <path d="M400 200 C 360 172, 335 150, 335 124 C 335 104, 351 90, 370 90 C 384 90, 395 98, 400 110 C 405 98, 416 90, 430 90 C 449 90, 465 104, 465 124 C 465 150, 440 172, 400 200 Z" fill="#FFFFFF"/>
+    <!-- tête ronde -->
+    <circle cx="400" cy="420" r="185" fill="#16B8A6"/>
+    <!-- écran visage -->
+    <rect x="265" y="335" width="270" height="180" rx="90" fill="#0F2A4A"/>
+    <!-- yeux en cœur -->
+    <path d="M345 432 C 318 414, 305 402, 305 386 C 305 374, 314 365, 326 365 C 335 365, 341 370, 345 378 C 349 370, 355 365, 364 365 C 376 365, 385 374, 385 386 C 385 402, 372 414, 345 432 Z" fill="#FFFFFF"/>
+    <path d="M455 432 C 428 414, 415 402, 415 386 C 415 374, 424 365, 436 365 C 445 365, 451 370, 455 378 C 459 370, 465 365, 474 365 C 486 365, 495 374, 495 386 C 495 402, 482 414, 455 432 Z" fill="#FFFFFF"/>
+    <path d="M370 468 q30 22 60 0" fill="none" stroke="#16B8A6" stroke-width="14" stroke-linecap="round"/>
+  </g>
 </svg>
