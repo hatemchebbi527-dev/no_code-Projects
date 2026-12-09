@@ -329,14 +329,20 @@ Formulation neutre : même invitation pour tous, pas de filtrage. Ne jamais ajou
 
 *Test du 22/11/2026* : envoi réel vers Hatem, rendu parfait, **coût 0 €**. Le 23/11/2026, « positiva o negativa » / « positive or negative » retiré des deux modèles (phrase plus courte, toujours neutre).
 
-*SMS italien (créé sur Manuvo le 09/12/2026)* : Nome `Richiesta recensione - SMS`, canal SMS, Link brevi coché. **Toujours rester à 1 crédit SMS** (160 caractères, compteur affiché par Climbo) : les quotas SMS des formules sont serrés.
+*SMS italien (créé sur Manuvo le 09/12/2026)* : Nome `Richiesta recensione - SMS`, canal SMS, Link brevi coché.
+
+**Coût réel des SMS en Italie (test du 09/12/2026)** : **0,08 € par segment** (et non 0,01 $ comme affiché dans le dashboard, tarif américain). Le **compteur de Climbo sous-estime la longueur** : les variables sont remplacées par les vraies valeurs à l'envoi, et le lien STOP n'est pas raccourci (environ 50 caractères). Une demande d'avis par SMS fait donc **2 segments = 0,16 €**. Conséquences :
+- Les quotas V1 (en segments : 50 / 150 / 400) donnent 25 / 75 / 200 demandes par SMS, pour un coût réel de 4 / 12 / 32 € par mois. La V1 comptait 0,08 $ par segment : léger dépassement (≈ 0,35 $ en Bronze, 2,80 $ en Gold). **Ne pas augmenter les quotas SMS.**
+- **Rappel SMS désactivé** (il doublerait le coût à 0,32 € par client qui ne clique pas). Garder le rappel par email, gratuit.
+- Email et QR code restent les canaux principaux, le SMS un complément.
+- **Heures de silence** : un SMS envoyé le soir est reporté automatiquement au lendemain matin (statut « Pianificato », motif « quiethours »).
 
 ```
 [Nome della località]: Buongiorno [Nome], grazie per averci scelto. Le andrebbe di lasciarci la Sua opinione? Bastano due minuti: [Link Recensione]
 STOP: [Link di disiscrizione]
 ```
 
-Rappel (promemoria) activé, 1 jour après, 141 caractères (1 crédit). Le rappel raccourcit le lien automatiquement, quel que soit « Link brevi ».
+Rappel (promemoria) : texte prêt ci-dessous, mais **désactivé** depuis le 09/12/2026 (coût). S'il est réactivé : 1 jour après, il raccourcit le lien automatiquement, quel que soit « Link brevi ».
 
 ```
 Buongiorno [Nome], un promemoria: la Sua opinione su [Nome della località] ci aiuta molto. [Link Recensione]
@@ -344,7 +350,7 @@ STOP: [Link di disiscrizione]
 ```
 
 Le modèle SMS par défaut tutoie (« Ciao », « Puoi ») : toujours le remplacer. **Expéditeur « LeaveReview »** : les SMS standard partent d'un pool de numéros partagé, l'expéditeur n'est pas modifiable (assistant de la documentation Climbo, 09/12/2026). Seule solution : connecter un compte **Twilio** (Settings > Integrations > Text Channels > Connect Twilio), avec une phrase de désinscription à écrire soi-même. **Décision du 09/12/2026 : options A + C** : le nom de l'établissement en tête du SMS (modèle ci-dessus, 1 crédit) et priorité à l'email, au QR code et à WhatsApp pour les demandes d'avis. Twilio plus tard, réservé aux clients **Gold** (« envoi depuis le numéro de l'établissement »).
-**Point ouvert avec le support** : lien STOP collé à un lien court `brd1.eu/…`, probablement cassé.
+**À vérifier** : dans le premier SMS reçu, le lien STOP était collé à un lien court `brd1.eu/…`, alors que le contenu enregistré dans Climbo est propre. Contrôler à la réception des prochains SMS avant d'écrire au support.
 
 ---
 
