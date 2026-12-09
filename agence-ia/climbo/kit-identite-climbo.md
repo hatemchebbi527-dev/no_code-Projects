@@ -332,7 +332,7 @@ Formulation neutre : même invitation pour tous, pas de filtrage. Ne jamais ajou
 *SMS italien (créé sur Manuvo le 09/12/2026)* : Nome `Richiesta recensione - SMS`, canal SMS, Link brevi coché. **Toujours rester à 1 crédit SMS** (160 caractères, compteur affiché par Climbo) : les quotas SMS des formules sont serrés.
 
 ```
-Buongiorno [Nome], grazie per aver scelto [Nome della località]. Le andrebbe di lasciarci la Sua opinione? Bastano due minuti: [Link Recensione]
+[Nome della località]: Buongiorno [Nome], grazie per averci scelto. Le andrebbe di lasciarci la Sua opinione? Bastano due minuti: [Link Recensione]
 STOP: [Link di disiscrizione]
 ```
 
@@ -343,7 +343,8 @@ Buongiorno [Nome], un promemoria: la Sua opinione su [Nome della località] ci a
 STOP: [Link di disiscrizione]
 ```
 
-Le modèle SMS par défaut tutoie (« Ciao », « Puoi ») : toujours le remplacer. **Points ouverts avec le support** : expéditeur affiché « LeaveReview » (anglais, générique, peu rassurant ; noms d'expéditeur soumis à l'enregistrement AGCOM en Italie) et lien STOP collé à un lien court `brd1.eu/…`, probablement cassé.
+Le modèle SMS par défaut tutoie (« Ciao », « Puoi ») : toujours le remplacer. **Expéditeur « LeaveReview »** : les SMS standard partent d'un pool de numéros partagé, l'expéditeur n'est pas modifiable (assistant de la documentation Climbo, 09/12/2026). Seule solution : connecter un compte **Twilio** (Settings > Integrations > Text Channels > Connect Twilio), avec une phrase de désinscription à écrire soi-même. **Décision du 09/12/2026 : options A + C** : le nom de l'établissement en tête du SMS (modèle ci-dessus, 1 crédit) et priorité à l'email, au QR code et à WhatsApp pour les demandes d'avis. Twilio plus tard, réservé aux clients **Gold** (« envoi depuis le numéro de l'établissement »).
+**Point ouvert avec le support** : lien STOP collé à un lien court `brd1.eu/…`, probablement cassé.
 
 ---
 
