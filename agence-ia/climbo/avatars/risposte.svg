@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs><clipPath id="c"><circle cx="400" cy="400" r="400"/></clipPath></defs>
+  <circle cx="400" cy="400" r="400" fill="#0F2A4A"/>
+  <g clip-path="url(#c)">
+    <!-- épaules -->
+    <rect x="215" y="640" width="370" height="220" rx="90" fill="#16B8A6"/>
+    <rect x="365" y="575" width="70" height="80" fill="#FFFFFF"/>
+    <!-- antenne avec bulle étoilée -->
+    <rect x="390" y="190" width="20" height="80" fill="#FFFFFF"/>
+    <path d="M330 95 h140 a30 30 0 0 1 30 30 v55 a30 30 0 0 1 -30 30 h-55 l-30 28 v-28 h-55 a30 30 0 0 1 -30 -30 v-55 a30 30 0 0 1 30 -30 z" fill="#16B8A6"/>
+    <path d="M400 112 l13 26 29 4 -21 20 5 29 -26 -14 -26 14 5 -29 -21 -20 29 -4 z" fill="#FFFFFF"/>
+    <!-- oreilles -->
+    <rect x="195" y="370" width="45" height="110" rx="18" fill="#16B8A6"/>
+    <rect x="560" y="370" width="45" height="110" rx="18" fill="#16B8A6"/>
+    <!-- tête -->
+    <rect x="225" y="265" width="350" height="320" rx="80" fill="#FFFFFF"/>
+    <!-- écran visage -->
+    <rect x="270" y="320" width="260" height="200" rx="55" fill="#0F2A4A"/>
+    <circle cx="345" cy="400" r="30" fill="#16B8A6"/>
+    <circle cx="455" cy="400" r="30" fill="#16B8A6"/>
+    <path d="M355 460 q45 35 90 0" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>
