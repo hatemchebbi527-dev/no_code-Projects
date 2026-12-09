@@ -329,6 +329,22 @@ Formulation neutre : même invitation pour tous, pas de filtrage. Ne jamais ajou
 
 *Test du 22/11/2026* : envoi réel vers Hatem, rendu parfait, **coût 0 €**. Le 23/11/2026, « positiva o negativa » / « positive or negative » retiré des deux modèles (phrase plus courte, toujours neutre).
 
+*SMS italien (créé sur Manuvo le 09/12/2026)* : Nome `Richiesta recensione - SMS`, canal SMS, Link brevi coché. **Toujours rester à 1 crédit SMS** (160 caractères, compteur affiché par Climbo) : les quotas SMS des formules sont serrés.
+
+```
+Buongiorno [Nome], grazie per aver scelto [Nome della località]. Le andrebbe di lasciarci la Sua opinione? Bastano due minuti: [Link Recensione]
+STOP: [Link di disiscrizione]
+```
+
+Rappel (promemoria) activé, 1 jour après, 141 caractères (1 crédit). Le rappel raccourcit le lien automatiquement, quel que soit « Link brevi ».
+
+```
+Buongiorno [Nome], un promemoria: la Sua opinione su [Nome della località] ci aiuta molto. [Link Recensione]
+STOP: [Link di disiscrizione]
+```
+
+Le modèle SMS par défaut tutoie (« Ciao », « Puoi ») : toujours le remplacer. **Points ouverts avec le support** : expéditeur affiché « LeaveReview » (anglais, générique, peu rassurant ; noms d'expéditeur soumis à l'enregistrement AGCOM en Italie) et lien STOP collé à un lien court `brd1.eu/…`, probablement cassé.
+
 ---
 
 ## Blog du client (option B, mise en place le 18/11/2026 sur Manuvo)
