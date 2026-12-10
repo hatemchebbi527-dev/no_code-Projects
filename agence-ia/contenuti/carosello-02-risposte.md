@@ -1,7 +1,7 @@
 # Carrousel n°2 : Recensione a 1 stella, 3 risposte pronte
 
 > Idée n°2 de `idee-caroselli-2026-12.md`, réorientée : **suite du carrousel du 14 décembre** (« Quattro passi per rispondere con calma »). Une seule slide de rappel des 4 passi, le cœur = 3 modèles prêts à copier + l'erreur à éviter.
-> Instagram @automa_ia.it + Page Facebook (Metricool), LinkedIn à la main. Publication : début janvier 2027 (date à choisir).
+> Publication : **jeudi 7 janvier 2027**. LinkedIn : programmé manuellement par Hatem à 10h (PDF en document). Instagram @automa_ia.it + Page Facebook : 15h30 via Metricool (à programmer).
 > Format 1080 x 1350 (4:5), 8 slides, même charte que les carrousels n°1 et n°3.
 > Visuels : `agence-ia/contenuti/carosello-02-risposte/` (01.jpg à 08.jpg + PDF), générés par `gen_carosello.py risposte`.
 > Mot-clé : **RISPOSTA**. Ce qu'il déclenche : Hatem envoie en privé les 3 réponses en texte à copier-coller.
@@ -72,6 +72,53 @@ Vuole le 3 risposte in testo da copiare? Scriva RISPOSTA nei commenti e Gliele m
 - **L'exemple de la slide 2 est marqué « Esempio »** : ce n'est pas une vraie réponse d'un établissement.
 - **Pas d'omaggio dans les réponses** : un cadeau proposé en public attire les plaintes opportunistes, et un avantage lié à l'avis est interdit par Google.
 - **RISPOSTA donne le texte**, pas un report : on ne peut pas copier le texte d'une image, c'est la vraie raison de commenter. Chaque commentaire reste un contact à suivre.
+
+---
+
+## Messages pour les commentaires RISPOSTA
+
+> Chaque commentaire RISPOSTA = un contact. Réponse publique et messages 1 à 4 en privé le jour même. Message 5 le lendemain, une seule fois, sans relance ensuite.
+> Les réponses 2 à 4 partent chacune dans un message séparé et sans titre : la personne copie le message entier, rien d'autre. C'est le message 1 qui annonce l'ordre.
+> Dans le message 1 et le message 5, [Nome] = le prénom de la personne qui a commenté. Dans les messages 2 à 4, les crochets restent tels quels : c'est à l'établissement de les remplir.
+> Si la personne répond au message 5 avec le nom et la ville : on passe au parcours CONTROLLO du carrousel n°1 (report sous 48 h avec la skill `audit-seo` en mode prospect, puis son message 2).
+> Noter chaque personne dans le CRM (nom, établissement si connu, ville, réseau, date).
+
+**Réponse publique au commentaire** (alterner les deux pour ne pas répéter le même texte partout)
+
+Grazie! Gliele mando subito in privato.
+
+Grazie [Nome], Le trova in privato tra un attimo.
+
+**Messaggio 1 (tout de suite, en privé)**
+
+Buongiorno [Nome], grazie per il commento! Le mando qui sotto le 3 risposte, una per messaggio, così le copia più facilmente:
+1. servizio lento
+2. camera non pulita
+3. prezzo
+
+Le parti tra parentesi quadre vanno sostituite con un dettaglio vero: il nome di chi ha scritto la recensione, il motivo, il Suo contatto.
+
+**Messaggio 2 (juste après)**
+
+Gentile [Nome], grazie per averci scritto. Ha ragione: l'attesa è stata troppo lunga, e ci dispiace. Quella sera [il motivo, in una frase], e abbiamo già [cosa è cambiato]. Ci farebbe piacere riaverLa a cena: ci scriva a [contatto].
+
+**Messaggio 3 (juste après)**
+
+Gentile [Nome], grazie per la segnalazione. Trovare la camera non in ordine non è l'accoglienza che vogliamo offrire, e ci scusiamo. Abbiamo condiviso la Sua recensione con il personale e rafforzato i controlli prima di ogni arrivo. Se tornerà a trovarci, ci contatti direttamente a [contatto].
+
+**Messaggio 4 (juste après)**
+
+Gentile [Nome], grazie per il Suo parere. Ci dispiace che il prezzo Le sia sembrato alto per l'esperienza vissuta. Il nostro prezzo tiene conto di [ingredienti locali, posizione, servizi inclusi], ma il valore si misura anche nell'accoglienza. Ci scriva a [contatto]: vorremmo capire cosa non L'ha convinta.
+
+**Messaggio 5 (le lendemain, une seule fois)**
+
+Buongiorno [Nome], spero che le risposte Le siano utili.
+
+Se vuole, preparo anche il report di visibilità della Sua scheda Google, gratuito e senza impegno: cosa funziona già e cosa conviene sistemare. Mi indica il nome del Suo hotel o ristorante e la città?
+
+**LinkedIn, si la personne n'est pas encore en relation** (note d'invitation, 200 caractères maximum)
+
+Buongiorno [Nome], grazie per il commento sul documento delle risposte alle recensioni. Se accetta l'invito, Le mando subito le 3 risposte in testo.
 
 ---
 
