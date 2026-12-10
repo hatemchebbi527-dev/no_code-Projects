@@ -1,0 +1,73 @@
+# Carrousel n°2 : Recensione a 1 stella, 3 risposte pronte
+
+> Idée n°2 de `idee-caroselli-2026-12.md`, réorientée : **suite du carrousel du 14 décembre** (« Quattro passi per rispondere con calma »). Une seule slide de rappel des 4 passi, le cœur = 3 modèles prêts à copier + l'erreur à éviter.
+> Instagram @automa_ia.it + Page Facebook (Metricool), LinkedIn à la main. Publication : début janvier 2027 (date à choisir).
+> Format 1080 x 1350 (4:5), 8 slides, même charte que les carrousels n°1 et n°3.
+> Mot-clé : **RISPOSTA**. Ce qu'il déclenche : Hatem envoie en privé les 3 réponses en texte à copier-coller.
+> Les 4 passi du 14 décembre (repris tels quels) : 1. Non risponda a caldo. 2. Ringrazi e riconosca. 3. Spieghi, senza giustificarsi. 4. Lasci la porta aperta.
+
+---
+
+## Slides
+
+**Slide 1 (copertina)**
+- Titre : Recensione a 1 stella? 3 risposte pronte da copiare.
+- Sous-titre : E l'errore che peggiora tutto.
+- Bas : Scorra →
+
+**Slide 2 : L'errore**
+- Titre : L'errore che peggiora tutto: rispondere sulla difensiva.
+- Exemple (encadré, marqué « Esempio ») : « Strano, nessun altro si è mai lamentato. Forse è arrivato all'ora di punta senza prenotare. »
+- Texte : Chi legge non vede un titolare che si difende. Vede un titolare che dà la colpa al cliente.
+
+**Slide 3 : I 4 passi, in breve**
+1. Non risponda a caldo.
+2. Ringrazi e riconosca.
+3. Spieghi, senza giustificarsi.
+4. Lasci la porta aperta.
+- Bas : Le 3 risposte che seguono li applicano tutti e quattro.
+
+**Slide 4 : Risposta 1, servizio lento (ristorante)**
+Gentile [Nome], grazie per averci scritto. Ha ragione: l'attesa è stata troppo lunga, e ci dispiace. Quella sera [il motivo, in una frase], e abbiamo già [cosa è cambiato]. Ci farebbe piacere riaverLa a cena: ci scriva a [contatto].
+
+**Slide 5 : Risposta 2, camera non pulita (hotel)**
+Gentile [Nome], grazie per la segnalazione. Trovare la camera non in ordine non è l'accoglienza che vogliamo offrire, e ci scusiamo. Abbiamo condiviso la Sua recensione con il personale e rafforzato i controlli prima di ogni arrivo. Se tornerà a trovarci, ci contatti direttamente a [contatto].
+
+**Slide 6 : Risposta 3, prezzo (hotel e ristorante)**
+Gentile [Nome], grazie per il Suo parere. Ci dispiace che il prezzo Le sia sembrato alto per l'esperienza vissuta. Il nostro prezzo tiene conto di [ingredienti locali, posizione, servizi inclusi], ma il valore si misura anche nell'accoglienza. Ci scriva a [contatto]: vorremmo capire cosa non L'ha convinta.
+
+**Slide 7 : Prima di pubblicare, 3 controlli**
+1. **Un dettaglio vero.** Il piatto, la camera, la sera. Una risposta identica per tutti si riconosce subito.
+2. **Nessun dato del soggiorno.** Niente numero di camera, date o importo del conto: la risposta è pubblica.
+3. **Nessuno sconto in cambio di una modifica.** Google vieta le recensioni legate a un incentivo.
+
+**Slide 8 : CTA**
+- Vuole le 3 risposte in testo, da copiare e incollare?
+- Scriva **RISPOSTA** nei commenti.
+- Gliele mando in privato.
+- Salvi il post per la prossima recensione difficile.
+
+---
+
+## Didascalia (légende Instagram et Facebook)
+
+Una recensione a 1 stella fa male. Una risposta sulla difensiva può pesare ancora di più.
+
+Chi sceglie dove cenare o dormire legge la recensione, ma soprattutto legge come risponde il titolare.
+
+Nel carosello: l'errore da evitare e 3 risposte pronte (servizio lento, camera non pulita, prezzo), da adattare con un dettaglio vero.
+
+Vuole le 3 risposte in testo da copiare? Scriva RISPOSTA nei commenti e Gliele mando in privato.
+
+#Ristoratori #Albergatori #RecensioniGoogle
+
+---
+
+## Choix de rédaction
+
+- **Suite du 14 décembre, pas une répétition** : les 4 passi tiennent sur une seule slide, mot pour mot, pour que les deux carrousels se répondent.
+- **Les modèles appliquent les 4 passi** : remercier et reconnaître, une phrase d'explication sans se justifier, porte ouverte vers un contact direct.
+- **Des crochets à remplir** ([Nome], [il motivo], [contatto]) : le modèle oblige à personnaliser, ce qui rejoint le contrôle 1 de la slide 7.
+- **L'exemple de la slide 2 est marqué « Esempio »** : ce n'est pas une vraie réponse d'un établissement.
+- **Pas d'omaggio dans les réponses** : un cadeau proposé en public attire les plaintes opportunistes, et un avantage lié à l'avis est interdit par Google.
+- **RISPOSTA donne le texte**, pas un report : on ne peut pas copier le texte d'une image, c'est la vraie raison de commenter. Chaque commentaire reste un contact à suivre.
