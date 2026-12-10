@@ -72,3 +72,25 @@ Vuole le 3 risposte in testo da copiare? Scriva RISPOSTA nei commenti e Gliele m
 - **L'exemple de la slide 2 est marqué « Esempio »** : ce n'est pas une vraie réponse d'un établissement.
 - **Pas d'omaggio dans les réponses** : un cadeau proposé en public attire les plaintes opportunistes, et un avantage lié à l'avis est interdit par Google.
 - **RISPOSTA donne le texte**, pas un report : on ne peut pas copier le texte d'une image, c'est la vraie raison de commenter. Chaque commentaire reste un contact à suivre.
+
+---
+
+## Légende LinkedIn (profil personnel, PDF en document)
+
+Titre du document : **Recensione a 1 stella: 3 risposte pronte**
+
+Una recensione a 1 stella fa male. Una risposta sulla difensiva può pesare ancora di più.
+
+Chi sceglie dove cenare o dormire legge la recensione, ma soprattutto legge come risponde il titolare.
+
+Nel documento ho raccolto:
+1. l'errore che peggiora tutto
+2. i 4 passi per rispondere con calma
+3. 3 risposte pronte: servizio lento, camera non pulita, prezzo
+4. 3 controlli prima di pubblicare
+
+Ogni risposta va adattata con un dettaglio vero: il piatto, la camera, la sera.
+
+Ha un hotel o un ristorante? Scriva RISPOSTA nei commenti e Le mando le 3 risposte in testo, pronte da copiare.
+
+#Ristorazione #Albergatori #RecensioniGoogle
