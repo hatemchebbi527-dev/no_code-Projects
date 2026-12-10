@@ -386,6 +386,28 @@ Dashboard d'agence > **Pipeline** : chercher l'établissement (catégorie + zone
 - **Le préparer avant le rendez-vous**, pas pendant la démo. Montrer sur tablette, laisser une copie imprimée.
 - Possible aussi via le MCP Climbo (`POST /prospecting/target/{id}/report`, puis lecture de `/prospecting/report/{id}`), toujours avec accord puisque payant.
 
+### Textes du report (Pipeline > Impostazioni > Testi del report), passés au Lei le 10/12/2026
+
+Les textes par défaut tutoient, et celui de la réputation décrivait un filtrage des avis (« chi è contento lascia la recensione, chi non lo è viene portato a scriverti in privato ») : corrigé. Limite : 220 caractères par champ. Langue du report : Italiano.
+
+**Reputazione**
+- Forte : `È nella parte alta della classifica. È un vantaggio fragile: si mantiene solo continuando a chiedere, perché chi La insegue cresce nei mesi in cui Lei sta fermo.`
+- Da migliorare : `È il fattore che pesa di più in entrambe le classifiche di questa pagina, ed è l'unico che dipende solo da Lei: si colma chiedendo, non aspettando.`
+- Critico : `Parte indietro sul segnale che pesa di più in entrambe le classifiche di questa pagina. Ed è l'unico che dipende solo da Lei: chi non chiede, cede terreno.`
+- Cosa facciamo : `Impostiamo la raccolta automatica: dopo ogni visita parte la stessa richiesta per tutti i clienti, e chi preferisce può scriverLe in privato. Recensioni nuove ogni settimana.`
+
+**Posizione su Maps**
+- Forte : `La copertura c'è: chi cerca nella zona La trova. Ora il risultato cambia salendo di posizione dove è già visibile.`
+- Da migliorare : `Chi cerca dal telefono chiama uno dei primi tre: sotto quella soglia la ricerca è finita. La zona in cui La trovano è più piccola di quella da cui La cercano.`
+- Critico : `Chi cerca dal telefono chiama uno dei primi tre nomi, e qui nessuno è il Suo. Non è una posizione bassa: è una ricerca che finisce senza di Lei.`
+- Cosa facciamo : `Agiamo su tutti i fattori, non solo sulle recensioni: completiamo e teniamo viva la scheda Google (categorie, servizi, foto, post) e sistemiamo il sito. Questi punti si rimisurano ogni mese.`
+
+**Posizione sulle AI**
+- Forte (inchangé) : `È il risultato migliore possibile oggi. Le liste però si rifanno a ogni domanda: resta vero finché restano vere le pagine da cui le costruiscono.`
+- Da migliorare (inchangé) : `Chi fa quella domanda riceve tre o quattro nomi, non una lista. Esserci qualche volta vuol dire perdere tutte le altre.`
+- Critico : `Chi fa quella domanda riceve tre o quattro nomi, non una lista, e il Suo non c'è. Non arriva secondo: non viene considerato.`
+- Cosa facciamo : `Pubblichiamo contenuti locali sul Suo sito e sui Suoi canali, scritti sui Suoi servizi e sulla Sua zona: è da lì che gli assistenti costruiscono le risposte, e imparano a citarLa.`
+
 ## Widget opt-in (rapport automatique depuis automa-ia.net)
 
 Le visiteur tape le nom de son établissement, laisse son email et reçoit son rapport de visibilité ; il arrive dans la Pipeline avec le rapport déjà généré. **0,35 $ par formulaire rempli**, sur le même solde que les assistants des clients : ne l'activer qu'avec un solde rechargé.
