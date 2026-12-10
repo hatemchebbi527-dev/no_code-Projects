@@ -2,7 +2,7 @@
 
 > Idée n°3 de `idee-caroselli-2026-12.md`. Instagram @automa_ia.it, **à publier avant le 15 décembre 2026**.
 > Format 1080 x 1350 (4:5), 8 slides. Fond bleu nuit #0F2A4A, accents teal #16B8A6, titres Montserrat, texte Inter, numéro de slide en haut, logo AutomaIA en bas.
-> Visuels : `agence-ia/contenuti/carosello-03-natale/` (01.jpg à 08.jpg + PDF pour LinkedIn et le CRM), générés par `gen_carosello_natale.py`.
+> Visuels : `agence-ia/contenuti/carosello-03-natale/` (01.jpg à 08.jpg + PDF pour LinkedIn et le CRM), générés par `gen_carosello.py natale`.
 > **Programmé dans Metricool** le vendredi 11 décembre 2026 à 15h30, Instagram + Page Facebook (post n°462675694). LinkedIn : programmé manuellement par Hatem pour le vendredi 11 décembre à 10h (PDF en document).
 > Mot-clé : **NATALE**. Ressource à envoyer en privé : texte du cartoncino + texte du message, à préparer avant la publication.
 

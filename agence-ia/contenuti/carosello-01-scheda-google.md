@@ -2,6 +2,7 @@
 
 > Idée n°1 de `idee-caroselli-2026-12.md`. Instagram @automa_ia.it + Page Facebook (Metricool), LinkedIn à la main.
 > Format 1080 x 1350 (4:5), 8 slides, même charte que le carrousel Natale.
+> Visuels : `agence-ia/contenuti/carosello-01-scheda-google/` (01.jpg à 08.jpg + PDF), générés par `gen_carosello.py scheda`.
 > Mot-clé : **CONTROLLO**. Ce qu'il déclenche : Hatem fait le report di visibilità gratuit de la fiche de la personne (il lui demande en privé le nom et la ville du locale).
 
 ---

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Carrousel Instagram n°3 « Natale » : 8 slides 1080x1350 (4:5) + PDF.
+"""Carrousels Instagram AutomaIA : slides 1080x1350 (4:5) + PDF.
 
+Usage : python3 gen_carosello.py natale|scheda
 Même charte que gen_instagram_posts.py (bleu nuit, teal, Montserrat, Inter).
 Montserrat : npm pack @fontsource/montserrat, puis extraire les .woff 600 et 700
 dans FONT_DIR (variable d'environnement, sinon /tmp/fonts).
@@ -8,6 +9,7 @@ dans FONT_DIR (variable d'environnement, sinon /tmp/fonts).
 import math
 import os
 import random
+import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 NAVY = (15, 42, 74)
@@ -23,10 +25,9 @@ MONT_B = f"{FONT_DIR}/montserrat-latin-700-normal.woff"
 MONT_SB = f"{FONT_DIR}/montserrat-latin-600-normal.woff"
 INTER_M = "/usr/share/fonts/opentype/inter/Inter-Medium.otf"
 INTER_SB = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
-OUT = "/home/user/no_code-Projects/agence-ia/contenuti/carosello-03-natale"
+BASE = "/home/user/no_code-Projects/agence-ia/contenuti"
 W, H = 1080, 1350
 PAD = 92
-TOTAL = 8
 
 
 def font(path, size):
@@ -85,7 +86,7 @@ def background(variant):
 
 
 def wrap(draw, text, f, maxw):
-    words, lines, cur = text.split(), [], ""
+    words, lines, cur = text.split(" "), [], ""
     for w in words:
         t = (cur + " " + w).strip()
         if draw.textlength(t, font=f) <= maxw:
@@ -114,7 +115,7 @@ def draw_bookmark(d, x, y, w, h, col):
     d.polygon([(x, y), (x + w, y), (x + w, y + h), (x + w / 2, y + h * 0.72), (x, y + h)], fill=col)
 
 
-def render(n, slide):
+def render(n, slide, total, out):
     variant = slide.get("variant", "navy")
     img = background(variant)
     # Grand chiffre en filigrane (moments 1 à 4), sur un calque transparent
@@ -155,7 +156,7 @@ def render(n, slide):
 
     # Compteur
     f_cnt = font(MONT_SB, 26)
-    cnt = f"{n}/{TOTAL}"
+    cnt = f"{n}/{total}"
     d.text((W - PAD - d.textlength(cnt, font=f_cnt), 125), cnt, font=f_cnt, fill=subc)
 
     # Contenu : liste de blocs, mesurés puis centrés verticalement
@@ -194,6 +195,17 @@ def render(n, slide):
         elif kind == "swipe":
             f = font(MONT_SB, 32)
             blocks.append((kind, b[1], f, 44, 0))
+        elif kind == "check":
+            ft = font(MONT_B, 52)
+            fb = font(INTER_M, 41)
+            lines = wrap(d, b[3], fb, maxw - 130)
+            lh = int(41 * 1.42)
+            blocks.append((kind, (b[1], b[2], lines, ft, fb), None, 74 + lh * len(lines), lh))
+        elif kind == "score":
+            fb = font(INTER_M, 40)
+            lines = wrap(d, b[2], fb, maxw - 300)
+            lh = int(40 * 1.42)
+            blocks.append((kind, (b[1], lines, fb, b[3]), None, max(76, lh * len(lines)), lh))
         elif kind == "gap":
             blocks.append((kind, None, None, b[1], 0))
 
@@ -233,6 +245,35 @@ def render(n, slide):
             draw_bookmark(d, PAD + 4, y + 6, 30, 40, fg)
             for i, ln in enumerate(content):
                 d.text((PAD + 62, y + i * lh), ln, font=f, fill=fg)
+        elif kind == "check":
+            num, title, lines, ft, fb = content
+            r = 42
+            d.ellipse([PAD, y, PAD + 2 * r, y + 2 * r], fill=(22, 184, 166, 30), outline=accent, width=4)
+            fn = font(MONT_B, 38)
+            nw = d.textlength(num, font=fn)
+            d.text((PAD + r - nw / 2, y + r - 25), num, font=fn, fill=accent)
+            x0 = PAD + 2 * r + 46
+            d.text((x0, y + 2), title, font=ft, fill=fg)
+            for i, ln in enumerate(lines):
+                d.text((x0, y + 74 + i * lh), ln, font=fb, fill=body_c)
+        elif kind == "score":
+            label, lines, fb, style = content
+            fl = font(MONT_B, 32)
+            pw, ph = 260, 76
+            if style == "full":
+                d.rounded_rectangle([PAD, y, PAD + pw, y + ph], radius=32, fill=TEAL)
+                lc = NAVY
+            elif style == "outline":
+                d.rounded_rectangle([PAD, y, PAD + pw, y + ph], radius=32, outline=TEAL, width=3)
+                lc = TEAL
+            else:
+                d.rounded_rectangle([PAD, y, PAD + pw, y + ph], radius=32, outline=GREY, width=3)
+                lc = GREY
+            lw = d.textlength(label, font=fl)
+            d.text((PAD + (pw - lw) / 2, y + 19), label, font=fl, fill=lc)
+            ty = y + (ph - lh * len(lines)) / 2 + 4 if len(lines) == 1 else y + 4
+            for i, ln in enumerate(lines):
+                d.text((PAD + pw + 40, ty + i * lh), ln, font=fb, fill=fg)
         elif kind == "swipe":
             d.text((PAD, y), content, font=f, fill=accent)
             draw_arrow(d, PAD + d.textlength(content, font=f) + 20, y + 22, 60, accent)
@@ -250,13 +291,13 @@ def render(n, slide):
     u = "automa-ia.net"
     d.text((W - PAD - d.textlength(u, font=f_url), H - 122), u, font=f_url, fill=subc)
 
-    p = f"{OUT}/{n:02d}.jpg"
+    p = f"{out}/{n:02d}.jpg"
     img.save(p, "JPEG", quality=94, optimize=True)
     print("saved", p)
     return img
 
 
-SLIDES = [
+NATALE = [
     {"badge": "RISTORANTI · DICEMBRE", "blocks": [
         ("title", [[("A dicembre si siedono", "n")], [("a tavola tanti", "n")],
                    [("clienti nuovi.", "n")]], 70),
@@ -323,12 +364,74 @@ SLIDES = [
     ]},
 ]
 
-os.makedirs(OUT, exist_ok=True)
-imgs = [render(i + 1, s) for i, s in enumerate(SLIDES)]
-imgs[0].save(f"{OUT}/carosello-03-natale.pdf", save_all=True, append_images=imgs[1:], resolution=150)
-print("pdf", f"{OUT}/carosello-03-natale.pdf")
+SCHEDA = [
+    {"badge": "HOTEL E RISTORANTI · CHECKLIST", "blocks": [
+        ("title", [[("La Sua scheda Google", "n")], [("è pronta per la", "n")],
+                   [("stagione 2027?", "a")]], 72),
+        ("gap", 20),
+        ("p", "10 controlli. Bastano 10 minuti, con il telefono in mano.", 40),
+        ("swipe", "Scorra"),
+    ]},
+    {"badge": "CONTROLLI 1 E 2 DI 10", "blocks": [
+        ("check", "1", "Nome e categoria", "Il nome vero del locale, senza parole aggiunte. E la categoria giusta: «\u00a0Hotel\u00a0», «\u00a0Ristorante\u00a0di\u00a0pesce\u00a0», «\u00a0Pizzeria\u00a0»."),
+        ("gap", 56),
+        ("check", "2", "Orari", "Aggiornati, con gli orari speciali delle feste e la chiusura di stagione."),
+    ]},
+    {"badge": "CONTROLLI 3 E 4 DI 10", "blocks": [
+        ("check", "3", "Foto", "Recenti, scattate nell'ultimo anno: facciata, camere o sala, piatti, vista."),
+        ("gap", 56),
+        ("check", "4", "Descrizione", "Dove si trova, cosa La distingue, per chi è pensato il locale. Niente frasi fatte."),
+    ]},
+    {"badge": "CONTROLLI 5 E 6 DI 10", "blocks": [
+        ("check", "5", "Servizi", "Parcheggio, animali ammessi, colazione, terrazza, accessibilità. Molti ospiti cercano proprio questi dettagli."),
+        ("gap", 56),
+        ("check", "6", "Telefono e link", "Un numero che risponde, e il link al Suo sito o alla prenotazione diretta."),
+    ]},
+    {"badge": "CONTROLLI 7 E 8 DI 10", "blocks": [
+        ("check", "7", "Recensioni recenti", "Ne arrivano ogni mese? Chi sceglie guarda soprattutto quelle recenti."),
+        ("gap", 56),
+        ("check", "8", "Risposte", "Una risposta a ogni recensione, anche alle vecchie rimaste senza risposta."),
+    ]},
+    {"badge": "CONTROLLI 9 E 10 DI 10", "blocks": [
+        ("check", "9", "Aggiornamenti", "Una novità recente: un'offerta, un evento, il menu delle feste. Mostra che il locale è vivo."),
+        ("gap", 56),
+        ("check", "10", "Stesse informazioni ovunque", "Stesso nome, indirizzo e telefono su Google, Booking, TripAdvisor e sul sito."),
+    ]},
+    {"badge": "IL RISULTATO", "blocks": [
+        ("title", [[("Quanti controlli", "n")], [("ha superato?", "a")]], 76),
+        ("gap", 20),
+        ("score", "9 o 10", "La Sua scheda lavora per Lei.", "full"),
+        ("score", "da 6 a 8", "Qualche ritocco, prima di marzo.", "outline"),
+        ("score", "meno di 6", "Chi La cerca oggi trova una scheda incompleta.", "grey"),
+    ]},
+    {"badge": "REPORT GRATUITO", "variant": "teal", "blocks": [
+        ("title", [[("Preferisce che", "n")], [("il controllo", "n")], [("lo faccia io?", "n")]], 72),
+        ("gap", 10),
+        ("p", "Scriva nei commenti:", 38),
+        ("keyword", "CONTROLLO"),
+        ("strong", "Le mando il report di visibilità gratuito della Sua scheda.", 38),
+        ("gap", 20),
+        ("save", "Salvi il post per fare il controllo con calma."),
+    ]},
+]
 
-sheet = Image.new("RGB", (4 * 276, 2 * 342), (255, 255, 255))
-for i, im in enumerate(imgs):
-    sheet.paste(im.resize((264, 330), Image.LANCZOS), ((i % 4) * 276 + 6, (i // 4) * 342 + 6))
-sheet.save(os.environ.get("SHEET", "/tmp/planche-natale.jpg"), "JPEG", quality=92)
+CAROUSELS = {
+    "natale": ("carosello-03-natale", NATALE),
+    "scheda": ("carosello-01-scheda-google", SCHEDA),
+}
+
+if __name__ == "__main__":
+    name = sys.argv[1] if len(sys.argv) > 1 else "scheda"
+    folder, slides = CAROUSELS[name]
+    out = os.environ.get("OUT_DIR", f"{BASE}/{folder}")
+    os.makedirs(out, exist_ok=True)
+    imgs = [render(i + 1, s, len(slides), out) for i, s in enumerate(slides)]
+    imgs[0].save(f"{out}/{folder}.pdf", save_all=True, append_images=imgs[1:], resolution=150)
+    print("pdf", f"{out}/{folder}.pdf")
+    n = len(imgs)
+    cols = 4
+    rows = (n + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * 276, rows * 342), (255, 255, 255))
+    for i, im in enumerate(imgs):
+        sheet.paste(im.resize((264, 330), Image.LANCZOS), ((i % cols) * 276 + 6, (i // cols) * 342 + 6))
+    sheet.save(os.environ.get("SHEET", "/tmp/planche.jpg"), "JPEG", quality=92)
