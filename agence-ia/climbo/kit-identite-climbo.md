@@ -269,7 +269,7 @@ Deux onglets séparés : **Notifiche** (emails aux clients : alertes d'avis, fee
 
 ## Feedback privé et notifications (testé le 18/11/2026)
 
-> 🐞 **Bug signalé au support le 09/12/2026** : sur ordinateur (Chrome, y compris en navigation privée, et Edge), le bouton d'envoi du formulaire « Feedback privato » reste inactif même avec la case de consentement cochée. Sur mobile, tout fonctionne. En attente de correction. Les textes italiens du formulaire sont bien enregistrés : Chrome (réglé en anglais) affiche la version anglaise, Edge garde l'italien.
+> ✅ **Faux bug (résolu le 10/12/2026)** : le formulaire « Feedback privato » fonctionne sur ordinateur. Le bouton reste inactif seulement dans l'**aperçu de l'éditeur** (dashboard), qui ne sert pas à envoyer. Pour tester, ouvrir la vraie page d'avis. Les textes italiens du formulaire sont bien enregistrés (Chrome réglé en anglais affiche la version anglaise dans l'éditeur).
 
 **Circuit du feedback privé** : bouton « Feedback » de la page d'avis → formulaire privé (rien n'est publié) → email d'alerte au titulaire → message visible dans la section **Avis** de l'espace client → réponse possible depuis l'espace client, envoyée par email au client. Testé de bout en bout sur Manuvo : tout fonctionne.
 
