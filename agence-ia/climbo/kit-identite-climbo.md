@@ -350,7 +350,7 @@ STOP: [Link di disiscrizione]
 ```
 
 Le modèle SMS par défaut tutoie (« Ciao », « Puoi ») : toujours le remplacer. **Expéditeur « LeaveReview »** : les SMS standard partent d'un pool de numéros partagé, l'expéditeur n'est pas modifiable (assistant de la documentation Climbo, 09/12/2026). Seule solution : connecter un compte **Twilio** (Settings > Integrations > Text Channels > Connect Twilio), avec une phrase de désinscription à écrire soi-même. **Décision du 09/12/2026 : options A + C** : le nom de l'établissement en tête du SMS (modèle ci-dessus, 1 crédit) et priorité à l'email, au QR code et à WhatsApp pour les demandes d'avis. Twilio plus tard, réservé aux clients **Gold** (« envoi depuis le numéro de l'établissement »).
-**À vérifier** : dans le premier SMS reçu, le lien STOP était collé à un lien court `brd1.eu/…`, alors que le contenu enregistré dans Climbo est propre. Contrôler à la réception des prochains SMS avant d'écrire au support.
+**Liens dans le SMS (vérifié le 10/12/2026)** : le lien STOP fonctionne (page « Stop receiving messages »). Mais avec « Link brevi », le SMS contient **le lien d'avis long + un lien court `brd1.eu/…` ajouté à l'envoi** (absent du contenu enregistré), d'où 2 segments au lieu d'un. **Ticket envoyé au support le 10/12/2026** pour que le lien court remplace le long : si c'est corrigé, une demande d'avis par SMS pourrait tenir en 1 segment (0,08 €). Ne jamais tester le lien STOP sur son propre numéro (appui long pour voir l'adresse sans l'ouvrir).
 
 ---
 
