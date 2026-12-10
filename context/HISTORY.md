@@ -16,11 +16,12 @@
 - **Décision d'Hatem : le dépôt reste public, sans risque pour les déploiements.** Règle de prudence : ne plus ajouter dans le dépôt d'informations sensibles (nom de l'employeur, données de prospects ou de clients). Elles restent dans la conversation ou dans les outils privés (CRM, Notion).
 - Ne pas reposer la question, sauf changement (passage de Vercel en Pro, par exemple).
 
-### Carrousels n°3 et n°1 programmés
+### Carrousels n°3, n°1 et n°2 programmés
 - **Natale** (restaurants, mot-clé NATALE) : vendredi 11 décembre, LinkedIn à 10h (à la main par Hatem), Instagram + Facebook à 15h30 (Metricool).
 - **Scheda Google, 10 controlli** (mot-clé CONTROLLO, déclenche un report di visibilità gratuit) : mardi 15 décembre, LinkedIn à 10h (à la main), Instagram + Facebook à 15h30 (Metricool, post n°462834674).
-- Générateur commun : `gen_carosello.py natale|scheda`, charte AutomaIA (bleu nuit, teal, Montserrat, Inter).
-- À revoir : le carrousel déjà programmé le 21 décembre (« 3 momenti delle feste ») a presque le même sujet que Natale.
+- **Recensione a 1 stella, 3 risposte pronte** (suite du carrousel du 14 décembre, mot-clé RISPOSTA, déclenche l'envoi des 3 réponses en texte puis l'offre du report di visibilità) : jeudi 7 janvier 2027, LinkedIn à 10h (à la main), Instagram + Facebook à 15h30 (Metricool, post n°463020218).
+- Générateur commun : `gen_carosello.py natale|scheda|risposte`, charte AutomaIA (bleu nuit, teal, Montserrat, Inter).
+- À revoir : le carrousel déjà programmé le 21 décembre (« 3 momenti delle feste ») a presque le même sujet que Natale, et celui du 28 décembre (« 5 domande di fine anno sulla scheda Google ») recoupe le n°1.
 
 ### Analyse Instagram et 20 idées de carrousels
 - **Point de départ @automa_ia.it** (données Zernio) : 9 abonnés, 51 posts depuis juin, 0 enregistrement sur tous les posts, portée de 0 à 5 depuis le pivot. Seule vraie interaction : le carrousel du 26 juin avec un mot-clé à commenter. Grille encore mélangée avec les anciennes niches.
