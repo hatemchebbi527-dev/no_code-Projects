@@ -34,12 +34,13 @@ Pas de « Agente » ni de « IA » face au client (voix de marque : zéro jargon
 |---|---|---|
 | Nom de l'assistant (`ai_name`) | `Automa IA` | non réglable dans le dashboard |
 | Phrase d'invite (`prompt_sentence`) | `Ha una domanda? Mi chieda pure.` | |
-| Assistant réponses aux avis (`reply_agent`) | `Automa Risposte` | `logo-automaia-avatar.png` |
-| Assistant partage (`share_agent`) | `Automa Social` | `logo-automaia-avatar.png` |
-| Assistant visibilité (`geo_agent`) | `Automa Ricerca` | `logo-automaia-avatar.png` |
+| Assistant réponses aux avis (`reply_agent`) | `Automa Risposte` | `avatars/automa-risposte.png` (robot 3D) |
+| Assistant partage (`share_agent`) | `Automa Social` | `avatars/automa-social.png` (robot 3D) |
+| Assistant visibilité (`geo_agent`) | `Automa Ricerca` | `avatars/automa-ricerca.png` (robot 3D) |
 
 Limites constatées :
 - Noms limités à environ 15 caractères (« Assistente Recensioni » refusé).
+- **Avatars : 500 Ko maximum par image** (refus « ne respecte pas les critères » au-delà, constaté le 09/12/2026). Les robots 3D (`agence-ia/climbo/avatars/`, 512 × 512 px, moins de 180 Ko) sont en place sur les 3 assistants depuis le 09/12/2026. Source 3D modifiable : `avatars/3d-scene.html`.
 - Pas de champ couleur par assistant ni de logo pour le nom principal dans le dashboard (champs présents dans l'API, en lecture seule).
 - Le placeholder du chat (« Ask anything to Automa IA... ») reste en anglais même avec l'interface en italien. Généré par Climbo, non modifiable : à signaler au support.
 
@@ -268,7 +269,7 @@ Deux onglets séparés : **Notifiche** (emails aux clients : alertes d'avis, fee
 
 ## Feedback privé et notifications (testé le 18/11/2026)
 
-> 🐞 **Bug signalé au support le 09/12/2026** : sur ordinateur (Chrome, y compris en navigation privée, et Edge), le bouton d'envoi du formulaire « Feedback privato » reste inactif même avec la case de consentement cochée. Sur mobile, tout fonctionne. En attente de correction. Les textes italiens du formulaire sont bien enregistrés : Chrome (réglé en anglais) affiche la version anglaise, Edge garde l'italien.
+> ✅ **Faux bug (résolu le 10/12/2026)** : le formulaire « Feedback privato » fonctionne sur ordinateur. Le bouton reste inactif seulement dans l'**aperçu de l'éditeur** (dashboard), qui ne sert pas à envoyer. Pour tester, ouvrir la vraie page d'avis. Les textes italiens du formulaire sont bien enregistrés (Chrome réglé en anglais affiche la version anglaise dans l'éditeur).
 
 **Circuit du feedback privé** : bouton « Feedback » de la page d'avis → formulaire privé (rien n'est publié) → email d'alerte au titulaire → message visible dans la section **Avis** de l'espace client → réponse possible depuis l'espace client, envoyée par email au client. Testé de bout en bout sur Manuvo : tout fonctionne.
 
@@ -327,6 +328,29 @@ To stop receiving these emails: [Link di disiscrizione]
 Formulation neutre : même invitation pour tous, pas de filtrage. Ne jamais ajouter une formule qui oriente (« se è rimasto soddisfatto », « if you enjoyed your stay »). Toujours saisir le prénom des contacts (sinon « Buongiorno , »). Dans l'aperçu, Climbo affiche « Nome Posizione » pour le nom de l'établissement. Le canal se choisit à l'étape 2 (SMS et WhatsApp grisés tant qu'ils ne sont pas actifs sur le compte). Restent à créer : SMS / WhatsApp quand le client les a dans son plan.
 
 *Test du 22/11/2026* : envoi réel vers Hatem, rendu parfait, **coût 0 €**. Le 23/11/2026, « positiva o negativa » / « positive or negative » retiré des deux modèles (phrase plus courte, toujours neutre).
+
+*SMS italien (créé sur Manuvo le 09/12/2026)* : Nome `Richiesta recensione - SMS`, canal SMS, Link brevi coché.
+
+**Coût réel des SMS en Italie (test du 09/12/2026)** : **0,08 € par segment** (et non 0,01 $ comme affiché dans le dashboard, tarif américain). Le **compteur de Climbo sous-estime la longueur** : les variables sont remplacées par les vraies valeurs à l'envoi, et le lien STOP n'est pas raccourci (environ 50 caractères). Une demande d'avis par SMS fait donc **2 segments = 0,16 €**. Conséquences :
+- Les quotas V1 (en segments : 50 / 150 / 400) donnent 25 / 75 / 200 demandes par SMS, pour un coût réel de 4 / 12 / 32 € par mois. La V1 comptait 0,08 $ par segment : léger dépassement (≈ 0,35 $ en Bronze, 2,80 $ en Gold). **Ne pas augmenter les quotas SMS.**
+- **Rappel SMS désactivé** (il doublerait le coût à 0,32 € par client qui ne clique pas). Garder le rappel par email, gratuit.
+- Email et QR code restent les canaux principaux, le SMS un complément.
+- **Heures de silence** : un SMS envoyé le soir est reporté automatiquement au lendemain matin (statut « Pianificato », motif « quiethours »).
+
+```
+[Nome della località]: Buongiorno [Nome], grazie per averci scelto. Le andrebbe di lasciarci la Sua opinione? Bastano due minuti: [Link Recensione]
+STOP: [Link di disiscrizione]
+```
+
+Rappel (promemoria) : texte prêt ci-dessous, mais **désactivé** depuis le 09/12/2026 (coût). S'il est réactivé : 1 jour après, il raccourcit le lien automatiquement, quel que soit « Link brevi ».
+
+```
+Buongiorno [Nome], un promemoria: la Sua opinione su [Nome della località] ci aiuta molto. [Link Recensione]
+STOP: [Link di disiscrizione]
+```
+
+Le modèle SMS par défaut tutoie (« Ciao », « Puoi ») : toujours le remplacer. **Expéditeur « LeaveReview »** : les SMS standard partent d'un pool de numéros partagé, l'expéditeur n'est pas modifiable (assistant de la documentation Climbo, 09/12/2026). Seule solution : connecter un compte **Twilio** (Settings > Integrations > Text Channels > Connect Twilio), avec une phrase de désinscription à écrire soi-même. **Décision du 09/12/2026 : options A + C** : le nom de l'établissement en tête du SMS (modèle ci-dessus, 1 crédit) et priorité à l'email, au QR code et à WhatsApp pour les demandes d'avis. Twilio plus tard, réservé aux clients **Gold** (« envoi depuis le numéro de l'établissement »).
+**Liens dans le SMS (vérifié le 10/12/2026)** : le lien STOP fonctionne (page « Stop receiving messages »). Mais avec « Link brevi », le SMS contient **le lien d'avis long + un lien court `brd1.eu/…` ajouté à l'envoi** (absent du contenu enregistré), d'où 2 segments au lieu d'un. **Ticket envoyé au support le 10/12/2026** pour que le lien court remplace le long : si c'est corrigé, une demande d'avis par SMS pourrait tenir en 1 segment (0,08 €). Ne jamais tester le lien STOP sur son propre numéro (appui long pour voir l'adresse sans l'ouvrir).
 
 ---
 

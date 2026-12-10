@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}#w{width:800px;height:800px;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 38%,#1d4370 0%,#0F2A4A 62%,#0a1f38 100%)}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="w"></div>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const which = new URLSearchParams(location.search).get('r');
+const W=800;
+const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true, preserveDrawingBuffer:true});
+renderer.setSize(W,W); renderer.setPixelRatio(1);
+renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.getElementById('w').appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+camera.position.set(0, 0.3, 11.6); camera.lookAt(0, 0.05, 0);
+
+const TEAL=0x16B8A6, NAVY=0x0F2A4A, WHITE=0xf4f7fa;
+const glossy = (c)=> new THREE.MeshPhysicalMaterial({color:c, roughness:0.28, metalness:0.05, clearcoat:1, clearcoatRoughness:0.15});
+const visorMat = new THREE.MeshPhysicalMaterial({color:0x06182c, roughness:0.08, metalness:0.2, clearcoat:1, clearcoatRoughness:0.05});
+const glow = (c,i=1.6)=> new THREE.MeshStandardMaterial({color:c, emissive:c, emissiveIntensity:i, roughness:0.4});
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x0F2A4A, 0.9));
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(3,5,6); key.castShadow=true; scene.add(key);
+const rim = new THREE.DirectionalLight(0x7fe9dc, 1.4); rim.position.set(-5,2,-3); scene.add(rim);
+
+const robot = new THREE.Group(); scene.add(robot);
+function add(geo, mat, x=0,y=0,z=0, parent=robot){ const m=new THREE.Mesh(geo,mat); m.position.set(x,y,z); m.castShadow=true; m.receiveShadow=true; parent.add(m); return m; }
+function heartShape(s=1){ const h=new THREE.Shape(); h.moveTo(0,-0.9*s);
+  h.bezierCurveTo(-0.15*s,-0.75*s,-1*s,-0.3*s,-1*s,0.25*s); h.bezierCurveTo(-1*s,0.75*s,-0.45*s,0.95*s,0,0.5*s);
+  h.bezierCurveTo(0.45*s,0.95*s,1*s,0.75*s,1*s,0.25*s); h.bezierCurveTo(1*s,-0.3*s,0.15*s,-0.75*s,0,-0.9*s); return h; }
+function starShape(R=1,r=0.45){ const s=new THREE.Shape(); for(let i=0;i<10;i++){const a=Math.PI/2+i*Math.PI/5; const rr=i%2?r:R; const x=Math.cos(a)*rr,y=Math.sin(a)*rr; i?s.lineTo(x,y):s.moveTo(x,y);} s.closePath(); return s; }
+const ext=(shape,d=0.12)=> new THREE.ExtrudeGeometry(shape,{depth:d,bevelEnabled:true,bevelThickness:0.04,bevelSize:0.04,bevelSegments:4,curveSegments:24});
+function shoulders(color){ add(new RoundedBoxGeometry(3.6,1.6,1.6,6,0.5), glossy(color), 0,-2.85,-0.2); add(new THREE.CylinderGeometry(0.32,0.38,0.7,32), glossy(color===TEAL?WHITE:TEAL), 0,-1.75,0); }
+
+if(which==='risposte'){
+  shoulders(TEAL);
+  add(new RoundedBoxGeometry(2.9,2.5,2.2,8,0.55), glossy(WHITE), 0,0,0);
+  add(new RoundedBoxGeometry(2.25,1.55,0.3,8,0.3), visorMat, 0,0,1.02);
+  for(const x of [-0.5,0.5]) add(new THREE.SphereGeometry(0.22,32,32), glow(TEAL,2), x,0.15,1.2);
+  const smile = add(new THREE.TorusGeometry(0.33,0.06,16,48,Math.PI), glow(0xffffff,1.2), 0,-0.25,1.2); smile.rotation.z=Math.PI;
+  for(const x of [-1.55,1.55]){ const e=add(new THREE.CylinderGeometry(0.32,0.32,0.3,40), glossy(TEAL), x,0,0); e.rotation.z=Math.PI/2; }
+  add(new THREE.CylinderGeometry(0.07,0.07,0.75,16), glossy(WHITE), 0,1.6,0);
+  const bubble = new THREE.Group(); bubble.position.set(0,2.45,0.1); robot.add(bubble);
+  add(new RoundedBoxGeometry(1.5,1.0,0.45,6,0.2), glossy(TEAL), 0,0,0, bubble);
+  const tail=add(new THREE.ConeGeometry(0.18,0.35,24), glossy(TEAL), -0.15,-0.6,0, bubble); tail.rotation.z=Math.PI;
+  const st=add(ext(starShape(0.33,0.15),0.08), glow(0xffffff,0.6), 0,0,0.22, bubble);
+  robot.rotation.y=-0.32; robot.position.y=-0.35;
+}
+if(which==='social'){
+  shoulders(WHITE);
+  add(new THREE.SphereGeometry(1.55,64,64), glossy(TEAL), 0,0,0);
+  const v=add(new RoundedBoxGeometry(2.0,1.1,0.25,8,0.12), visorMat, 0,-0.05,1.6);
+  for(const x of [-0.45,0.45]){ const h=add(ext(heartShape(0.22),0.04), glow(0xffffff,1.1), x,0.05,1.72); }
+  const smile = add(new THREE.TorusGeometry(0.22,0.05,16,48,Math.PI), glow(TEAL,1.8), 0,-0.33,1.74); smile.rotation.z=Math.PI;
+  add(new THREE.CylinderGeometry(0.07,0.07,0.7,16), glossy(WHITE), 0,1.85,0);
+  const hh=add(ext(heartShape(0.42),0.18), glossy(WHITE), 0,2.55,-0.05);
+  robot.rotation.y=0.3; robot.position.y=-0.4;
+}
+if(which==='ricerca'){
+  shoulders(TEAL);
+  add(new RoundedBoxGeometry(3.4,2.35,2.1,8,0.45), glossy(WHITE), 0,0,0);
+  add(new RoundedBoxGeometry(2.75,1.45,0.3,8,0.3), visorMat, 0,0,0.97);
+  add(new THREE.SphereGeometry(0.2,32,32), glow(TEAL,2), -0.75,0.12,1.15);
+  // œil loupe
+  add(new THREE.TorusGeometry(0.45,0.11,24,64), glossy(TEAL), 0.55,0.1,1.2);
+  add(new THREE.CircleGeometry(0.38,48), new THREE.MeshPhysicalMaterial({color:0x9ff3ea, transmission:0.6, roughness:0.05, transparent:true, opacity:0.55}), 0.55,0.1,1.2);
+  add(new THREE.SphereGeometry(0.14,32,32), glow(0xffffff,1.2), 0.55,0.1,1.25);
+  const handle=add(new THREE.CylinderGeometry(0.09,0.09,0.6,24), glossy(TEAL), 1.03,-0.38,1.2); handle.rotation.z=Math.PI/4;
+  add(new RoundedBoxGeometry(0.55,0.12,0.08,4,0.04), glow(0xffffff,0.9), -0.55,-0.38,1.15);
+  for(const s of [-1,1]){ const a=add(new THREE.CylinderGeometry(0.06,0.06,0.9,16), glossy(WHITE), s*0.85,1.5,0); a.rotation.z=-s*0.35; add(new THREE.SphereGeometry(0.2,32,32), glossy(TEAL), s*1.02,1.95,0); }
+  robot.rotation.y=-0.28; robot.position.y=-0.3;
+}
+renderer.render(scene,camera);
+window.__done=true;
+</script></body></html>
