@@ -92,7 +92,7 @@ Buongiorno [Nome], grazie per il commento! Ecco i testi promessi. Li può copiar
 2) Per il cartoncino sul tavolo (con lo stesso QR)
 « La Sua opinione è preziosa per noi. Inquadri il codice e ci racconti la Sua serata su Google. Grazie, e buone feste! »
 
-Il link e il QR li trova nel profilo della Sua attività su Google, alla voce « Chiedi recensioni ».
+Il link e il QR li trova nel profilo della Sua attività su Google, alla voce « Richiedi recensioni ».
 
 **Messaggio 2**
 
