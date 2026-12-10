@@ -69,3 +69,36 @@ Preferisce che lo faccia io? Scriva CONTROLLO nei commenti e Le mando il report 
 - **CONTROLLO déclenche le report gratuit**, pas un PDF de la même check-list : chaque commentaire devient un prospect avec un nom de locale.
 - **Pas de « Domande e risposte »** : Google a annoncé des changements sur cette fonction (non vérifié pour l'Italie), je l'ai laissée de côté pour ne rien conseiller de périmé.
 - **Nom sans mots ajoutés (contrôle 1)** : Google interdit d'ajouter des mots-clés au nom de la fiche.
+
+---
+
+## Messages pour les commentaires CONTROLLO
+
+> Chaque commentaire CONTROLLO = un prospect. Réponse publique tout de suite, message 1 en privé, report sous 48 h, message 2 avec le report.
+> Le report se prépare avec la skill `audit-seo`, mode prospect (report di visibilità en italien). Aucun chiffre inventé dans le report.
+> Noter chaque personne (nom, établissement, ville) dans le CRM.
+
+**Réponse publique au commentaire**
+
+Grazie! Le scrivo subito in privato.
+
+**Messaggio 1 (tout de suite, en privé)**
+
+Buongiorno [Nome], grazie per il commento! Con piacere preparo il report di visibilità della Sua scheda Google, gratuito e senza impegno.
+
+Mi indica il nome esatto del Suo hotel o ristorante e la città?
+
+Glielo mando qui entro 48 ore.
+
+**Messaggio 2 (avec le report, sous 48 h)**
+
+Buongiorno [Nome], ecco il report di visibilità della scheda Google di [Nome del locale].
+
+In breve:
+1. [il punto forte]
+2. [il primo punto da migliorare]
+3. [il secondo punto da migliorare]
+
+I primi ritocchi li può fare anche in autonomia, con la checklist del carosello.
+
+Se preferisce, ne parliamo 20 minuti al telefono e Le mostro da dove partire. Quando Le farebbe comodo?
