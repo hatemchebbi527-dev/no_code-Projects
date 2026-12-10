@@ -3,6 +3,7 @@
 > Idée n°2 de `idee-caroselli-2026-12.md`, réorientée : **suite du carrousel du 14 décembre** (« Quattro passi per rispondere con calma »). Une seule slide de rappel des 4 passi, le cœur = 3 modèles prêts à copier + l'erreur à éviter.
 > Instagram @automa_ia.it + Page Facebook (Metricool), LinkedIn à la main. Publication : début janvier 2027 (date à choisir).
 > Format 1080 x 1350 (4:5), 8 slides, même charte que les carrousels n°1 et n°3.
+> Visuels : `agence-ia/contenuti/carosello-02-risposte/` (01.jpg à 08.jpg + PDF), générés par `gen_carosello.py risposte`.
 > Mot-clé : **RISPOSTA**. Ce qu'il déclenche : Hatem envoie en privé les 3 réponses en texte à copier-coller.
 > Les 4 passi du 14 décembre (repris tels quels) : 1. Non risponda a caldo. 2. Ringrazi e riconosca. 3. Spieghi, senza giustificarsi. 4. Lasci la porta aperta.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Carrousels Instagram AutomaIA : slides 1080x1350 (4:5) + PDF.
 
-Usage : python3 gen_carosello.py natale|scheda
+Usage : python3 gen_carosello.py natale|scheda|risposte
 Même charte que gen_instagram_posts.py (bleu nuit, teal, Montserrat, Inter).
 Montserrat : npm pack @fontsource/montserrat, puis extraire les .woff 600 et 700
 dans FONT_DIR (variable d'environnement, sinon /tmp/fonts).
@@ -115,6 +115,56 @@ def draw_bookmark(d, x, y, w, h, col):
     d.polygon([(x, y), (x + w, y), (x + w, y + h), (x + w / 2, y + h * 0.72), (x, y + h)], fill=col)
 
 
+def draw_star(d, cx, cy, r, fill=None, outline=None, width=3):
+    pts = []
+    for i in range(10):
+        ang = math.radians(-90 + i * 36)
+        rr = r if i % 2 == 0 else r * 0.42
+        pts.append((cx + rr * math.cos(ang), cy + rr * math.sin(ang)))
+    if fill:
+        d.polygon(pts, fill=fill)
+    else:
+        d.line(pts + [pts[0]], fill=outline, width=width, joint="curve")
+
+
+def rich_words(text):
+    """Découpe en mots ; chaque mot = liste de (texte, accent). Les [crochets] sont en accent."""
+    words, inside = [], False
+    for w in text.split(" "):
+        runs, cur = [], ""
+        for ch in w:
+            if ch == "[":
+                if cur:
+                    runs.append((cur, inside))
+                cur, inside = ch, True
+            elif ch == "]":
+                runs.append((cur + ch, True))
+                cur, inside = "", False
+            else:
+                cur += ch
+        if cur:
+            runs.append((cur, inside))
+        words.append(runs)
+    return words
+
+
+def wrap_rich(draw, text, f, maxw):
+    sp = draw.textlength(" ", font=f)
+    lines, cur, curw = [], [], 0
+    for runs in rich_words(text):
+        ww = sum(draw.textlength(t, font=f) for t, _ in runs)
+        add = ww if not cur else curw + sp + ww
+        if cur and add > maxw:
+            lines.append(cur)
+            cur, curw = [runs], ww
+        else:
+            cur.append(runs)
+            curw = add
+    if cur:
+        lines.append(cur)
+    return lines
+
+
 def render(n, slide, total, out):
     variant = slide.get("variant", "navy")
     img = background(variant)
@@ -196,11 +246,29 @@ def render(n, slide, total, out):
             f = font(MONT_SB, 32)
             blocks.append((kind, b[1], f, 44, 0))
         elif kind == "check":
-            ft = font(MONT_B, 52)
-            fb = font(INTER_M, 41)
+            st, sb = b[4] if len(b) > 4 else (52, 41)
+            ft = font(MONT_B, st)
+            fb = font(INTER_M, sb)
+            tl = wrap(d, b[2], ft, W - (PAD + 130) - 60)
             lines = wrap(d, b[3], fb, maxw - 130)
-            lh = int(41 * 1.42)
-            blocks.append((kind, (b[1], b[2], lines, ft, fb), None, 74 + lh * len(lines), lh))
+            lh = int(sb * 1.42)
+            off = 74 + (len(tl) - 1) * int(st * 1.2) - (52 - st)
+            blocks.append((kind, (b[1], tl, lines, ft, fb, off, int(st * 1.2)), None, off + lh * len(lines), lh))
+        elif kind == "stars":
+            blocks.append((kind, b[1], None, 64, 0))
+        elif kind == "step":
+            f = font(MONT_B, 46)
+            blocks.append((kind, (b[1], b[2]), f, 84, 0))
+        elif kind == "example":
+            f = font(INTER_SB, 38)
+            lines = wrap(d, b[2], f, maxw - 120)
+            lh = int(38 * 1.45)
+            blocks.append((kind, (b[1], lines), f, lh * len(lines) + 140, lh))
+        elif kind == "reply":
+            f = font(INTER_M, b[2] if len(b) > 2 else 40)
+            lines = wrap_rich(d, b[1], f, maxw - 112)
+            lh = int(f.size * 1.48)
+            blocks.append((kind, lines, f, lh * len(lines) + 150, lh))
         elif kind == "score":
             fb = font(INTER_M, 40)
             lines = wrap(d, b[2], fb, maxw - 300)
@@ -246,16 +314,56 @@ def render(n, slide, total, out):
             for i, ln in enumerate(content):
                 d.text((PAD + 62, y + i * lh), ln, font=f, fill=fg)
         elif kind == "check":
-            num, title, lines, ft, fb = content
+            num, tl, lines, ft, fb, off, tlh = content
             r = 42
             d.ellipse([PAD, y, PAD + 2 * r, y + 2 * r], fill=(22, 184, 166, 30), outline=accent, width=4)
             fn = font(MONT_B, 38)
             nw = d.textlength(num, font=fn)
             d.text((PAD + r - nw / 2, y + r - 25), num, font=fn, fill=accent)
             x0 = PAD + 2 * r + 46
-            d.text((x0, y + 2), title, font=ft, fill=fg)
+            for i, tln in enumerate(tl):
+                d.text((x0, y + 2 + i * tlh), tln, font=ft, fill=fg)
             for i, ln in enumerate(lines):
-                d.text((x0, y + 74 + i * lh), ln, font=fb, fill=body_c)
+                d.text((x0, y + off + i * lh), ln, font=fb, fill=body_c)
+        elif kind == "stars":
+            r = 30
+            for i in range(5):
+                cx = PAD + r + i * (2 * r + 18)
+                if i < content:
+                    draw_star(d, cx, y + r + 2, r, fill=accent)
+                else:
+                    draw_star(d, cx, y + r + 2, r, outline=GREY, width=3)
+        elif kind == "step":
+            num, txt = content
+            r = 38
+            d.ellipse([PAD, y, PAD + 2 * r, y + 2 * r], fill=(22, 184, 166, 30), outline=accent, width=4)
+            fn = font(MONT_B, 34)
+            nw = d.textlength(num, font=fn)
+            d.text((PAD + r - nw / 2, y + r - 22), num, font=fn, fill=accent)
+            d.text((PAD + 2 * r + 40, y + r - 30), txt, font=f, fill=fg)
+        elif kind == "example":
+            label, lines = content
+            d.rounded_rectangle([PAD, y, W - PAD, y + hgt], radius=26, fill=(255, 255, 255, 18),
+                                outline=(255, 255, 255, 40), width=2)
+            draw_x(d, PAD + 66, y + 66, 22, accent)
+            fl = font(MONT_SB, 24)
+            spaced(d, PAD + 106, y + 52, label, fl, GREY, 2.2)
+            for i, ln in enumerate(lines):
+                d.text((PAD + 56, y + 112 + i * lh), ln, font=f, fill=fg)
+        elif kind == "reply":
+            d.rounded_rectangle([PAD, y, W - PAD, y + hgt], radius=26, fill=(255, 255, 255, 20))
+            d.rounded_rectangle([PAD, y, PAD + 10, y + hgt], radius=5, fill=TEAL)
+            fl = font(MONT_SB, 24)
+            draw_mark(d, PAD + 70, y + 62, 16, ring=accent, hands=fg)
+            spaced(d, PAD + 102, y + 49, "RISPOSTA DEL TITOLARE", fl, GREY, 2.2)
+            sp = d.textlength(" ", font=f)
+            for i, line in enumerate(content):
+                x = PAD + 56
+                for runs in line:
+                    for t, acc in runs:
+                        d.text((x, y + 110 + i * lh), t, font=f, fill=accent if acc else fg)
+                        x += d.textlength(t, font=f)
+                    x += sp
         elif kind == "score":
             label, lines, fb, style = content
             fl = font(MONT_B, 32)
@@ -415,9 +523,74 @@ SCHEDA = [
     ]},
 ]
 
+RISPOSTE = [
+    {"badge": "RISPONDERE ALLE RECENSIONI", "blocks": [
+        ("stars", 1),
+        ("gap", 6),
+        ("title", [[("Recensione a 1 stella?", "n")], [("3 risposte pronte", "a")],
+                   [("da copiare.", "a")]], 72),
+        ("gap", 16),
+        ("p", "E l'errore che peggiora tutto.", 40),
+        ("swipe", "Scorra"),
+    ]},
+    {"badge": "L'ERRORE", "blocks": [
+        ("title", [[("L'errore che", "n")], [("peggiora tutto:", "n")],
+                   [("rispondere sulla", "a")], [("difensiva.", "a")]], 68),
+        ("gap", 6),
+        ("example", "ESEMPIO DA EVITARE", "« Strano, nessun altro si è mai lamentato. Forse è arrivato all'ora di punta senza prenotare. »"),
+        ("p", "Chi legge non vede un titolare che si difende."),
+        ("strong", "Vede un titolare che dà la colpa al cliente."),
+    ]},
+    {"badge": "I 4 PASSI, IN BREVE", "blocks": [
+        ("title", [[("I 4 passi,", "n")], [("in breve.", "a")]], 76),
+        ("gap", 16),
+        ("step", "1", "Non risponda a caldo."),
+        ("step", "2", "Ringrazi e riconosca."),
+        ("step", "3", "Spieghi, senza giustificarsi."),
+        ("step", "4", "Lasci la porta aperta."),
+        ("gap", 10),
+        ("p", "Le 3 risposte che seguono li applicano\u00a0tutti\u00a0e\u00a0quattro."),
+    ]},
+    {"badge": "RISPOSTA 1 DI 3 · RISTORANTE", "blocks": [
+        ("title", [[("Servizio ", "n"), ("lento.", "a")]], 80),
+        ("gap", 10),
+        ("reply", "Gentile [Nome], grazie per averci scritto. Ha ragione: l'attesa è stata troppo lunga, e ci dispiace. Quella sera [il motivo, in una frase], e abbiamo già [cosa è cambiato]. Ci farebbe piacere riaverLa a cena: ci scriva a [contatto]."),
+    ]},
+    {"badge": "RISPOSTA 2 DI 3 · HOTEL", "blocks": [
+        ("title", [[("Camera ", "n"), ("non pulita.", "a")]], 80),
+        ("gap", 10),
+        ("reply", "Gentile [Nome], grazie per la segnalazione. Trovare la camera non in ordine non è l'accoglienza che vogliamo offrire, e ci scusiamo. Abbiamo condiviso la Sua recensione con il personale e rafforzato i controlli prima di ogni arrivo. Se tornerà a trovarci, ci contatti direttamente a [contatto]."),
+    ]},
+    {"badge": "RISPOSTA 3 DI 3 · HOTEL E RISTORANTE", "blocks": [
+        ("title", [[("Il ", "n"), ("prezzo.", "a")]], 80),
+        ("gap", 10),
+        ("reply", "Gentile [Nome], grazie per il Suo parere. Ci dispiace che il prezzo Le sia sembrato alto per l'esperienza vissuta. Il nostro prezzo tiene conto di [ingredienti locali, posizione, servizi inclusi], ma il valore si misura anche nell'accoglienza. Ci scriva a [contatto]: vorremmo capire cosa non L'ha convinta."),
+    ]},
+    {"badge": "PRIMA DI PUBBLICARE", "blocks": [
+        ("title", [[("Prima di pubblicare,", "n")], [("3 controlli.", "a")]], 64),
+        ("gap", 10),
+        ("check", "1", "Un dettaglio vero.", "Il piatto, la camera, la sera. Una risposta identica per tutti si riconosce subito.", (44, 36)),
+        ("gap", 10),
+        ("check", "2", "Nessun dato del soggiorno.", "Niente numero di camera, date o importo del conto: la risposta è pubblica.", (44, 36)),
+        ("gap", 10),
+        ("check", "3", "Nessuno sconto in cambio di una modifica.", "Google vieta le recensioni legate\u00a0a\u00a0un\u00a0incentivo.", (44, 36)),
+    ]},
+    {"badge": "RISPOSTE PRONTE · GRATIS", "variant": "teal", "blocks": [
+        ("title", [[("Vuole le 3 risposte", "n")], [("in testo, da copiare", "n")],
+                   [("e incollare?", "n")]], 66),
+        ("gap", 10),
+        ("p", "Scriva nei commenti:", 38),
+        ("keyword", "RISPOSTA"),
+        ("strong", "Gliele mando in privato.", 40),
+        ("gap", 20),
+        ("save", "Salvi il post per la prossima recensione difficile."),
+    ]},
+]
+
 CAROUSELS = {
     "natale": ("carosello-03-natale", NATALE),
     "scheda": ("carosello-01-scheda-google", SCHEDA),
+    "risposte": ("carosello-02-risposte", RISPOSTE),
 }
 
 if __name__ == "__main__":
