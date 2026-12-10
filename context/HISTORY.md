@@ -9,6 +9,19 @@
 
 ## 2026-12-10
 
+### Dépôt GitHub : on reste public (décision d'Hatem)
+- Constat : le dépôt `no_code-Projects` est public. `context/` (CONTEXT.md, HISTORY.md), les scripts de prospection et le kit Climbo sont lisibles par tous, dans `main`, dans 79 autres branches et dans l'historique.
+- Options étudiées : A+ (dépôt privé + petit dépôt public pour les images Metricool) et B (sortir les fichiers personnels vers un dépôt privé, nettoyer les branches).
+- Risque d'A+ trouvé : avec Vercel en forfait gratuit (Hobby), un dépôt privé peut bloquer les déploiements des sites (automa-ia.net, Manuvo, my-hope-step), car les commits sont signés « Claude ».
+- **Décision d'Hatem : le dépôt reste public, sans risque pour les déploiements.** Règle de prudence : ne plus ajouter dans le dépôt d'informations sensibles (nom de l'employeur, données de prospects ou de clients). Elles restent dans la conversation ou dans les outils privés (CRM, Notion).
+- Ne pas reposer la question, sauf changement (passage de Vercel en Pro, par exemple).
+
+### Carrousels n°3 et n°1 programmés
+- **Natale** (restaurants, mot-clé NATALE) : vendredi 11 décembre, LinkedIn à 10h (à la main par Hatem), Instagram + Facebook à 15h30 (Metricool).
+- **Scheda Google, 10 controlli** (mot-clé CONTROLLO, déclenche un report di visibilità gratuit) : mardi 15 décembre, LinkedIn à 10h (à la main), Instagram + Facebook à 15h30 (Metricool, post n°462834674).
+- Générateur commun : `gen_carosello.py natale|scheda`, charte AutomaIA (bleu nuit, teal, Montserrat, Inter).
+- À revoir : le carrousel déjà programmé le 21 décembre (« 3 momenti delle feste ») a presque le même sujet que Natale.
+
 ### Analyse Instagram et 20 idées de carrousels
 - **Point de départ @automa_ia.it** (données Zernio) : 9 abonnés, 51 posts depuis juin, 0 enregistrement sur tous les posts, portée de 0 à 5 depuis le pivot. Seule vraie interaction : le carrousel du 26 juin avec un mot-clé à commenter. Grille encore mélangée avec les anciennes niches.
 - **Étude de la niche** : 270 posts publics italiens (10 hashtags hôtellerie et restauration, via Apify, environ 0,70 $). Ce qui marche : le calcul en euros, les avis faux ou négatifs, l'objet du quotidien qui vend, la recherche avec l'IA. Accroches : calcul, contre-pied, scène vécue, auto-test. Carrousels gagnants : listes, check-lists, modèles à copier, avec « commenti PAROLA » pour recevoir le modèle en privé.
