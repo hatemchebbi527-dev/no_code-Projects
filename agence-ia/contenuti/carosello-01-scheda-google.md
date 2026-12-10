@@ -1,0 +1,70 @@
+# Carrousel n°1 : Check-list scheda Google (hôtels et restaurants)
+
+> Idée n°1 de `idee-caroselli-2026-12.md`. Instagram @automa_ia.it + Page Facebook (Metricool), LinkedIn à la main.
+> Format 1080 x 1350 (4:5), 8 slides, même charte que le carrousel Natale.
+> Mot-clé : **CONTROLLO**. Ce qu'il déclenche : Hatem fait le report di visibilità gratuit de la fiche de la personne (il lui demande en privé le nom et la ville du locale).
+
+---
+
+## Slides
+
+**Slide 1 (copertina)**
+- Titre : La Sua scheda Google è pronta per la stagione 2027?
+- Sous-titre : 10 controlli. Bastano 10 minuti, con il telefono in mano.
+- Bas : Scorra →
+
+**Slide 2 : Controlli 1 e 2**
+1. **Nome e categoria.** Il nome vero del locale, senza parole aggiunte. E la categoria giusta: « Hotel », « Ristorante di pesce », « Pizzeria ».
+2. **Orari.** Aggiornati, con gli orari speciali delle feste e la chiusura di stagione.
+
+**Slide 3 : Controlli 3 e 4**
+3. **Foto.** Recenti, scattate nell'ultimo anno: facciata, camere o sala, piatti, vista.
+4. **Descrizione.** Dove si trova, cosa La distingue, per chi è pensato il locale. Niente frasi fatte.
+
+**Slide 4 : Controlli 5 e 6**
+5. **Servizi.** Parcheggio, animali ammessi, colazione, terrazza, accessibilità. Molti ospiti cercano proprio questi dettagli.
+6. **Telefono e link.** Un numero che risponde, e il link al Suo sito o alla prenotazione diretta.
+
+**Slide 5 : Controlli 7 e 8**
+7. **Recensioni recenti.** Ne arrivano ogni mese? Chi sceglie guarda soprattutto quelle recenti.
+8. **Risposte.** Una risposta a ogni recensione, anche alle vecchie rimaste senza risposta.
+
+**Slide 6 : Controlli 9 e 10**
+9. **Aggiornamenti.** Una novità recente: un'offerta, un evento, il menu delle feste. Mostra che il locale è vivo.
+10. **Stesse informazioni ovunque.** Stesso nome, indirizzo e telefono su Google, Booking, TripAdvisor e sul sito.
+
+**Slide 7 : Il risultato**
+- Titre : Quanti controlli ha superato?
+- 9 o 10 : la Sua scheda lavora per Lei.
+- Da 6 a 8 : qualche ritocco, prima di marzo.
+- Meno di 6 : chi La cerca oggi trova una scheda incompleta.
+
+**Slide 8 : CTA**
+- Preferisce che il controllo lo faccia io?
+- Scriva **CONTROLLO** nei commenti.
+- Le mando il report di visibilità gratuito della Sua scheda.
+- Salvi il post per fare il controllo con calma.
+
+---
+
+## Didascalia (légende Instagram et Facebook)
+
+Per molti ospiti la Sua scheda Google è il primo contatto con il Suo hotel o ristorante, prima ancora del sito.
+
+In inverno c'è il tempo per sistemarla. A marzo, con la stagione alle porte, molto meno.
+
+Nel carosello: 10 controlli da fare con il telefono in mano. Li spunti uno per uno.
+
+Preferisce che lo faccia io? Scriva CONTROLLO nei commenti e Le mando il report di visibilità gratuito della Sua scheda.
+
+#Albergatori #Ristoratori #RivieraRomagnola
+
+---
+
+## Choix de rédaction
+
+- **8 slides, 2 contrôles par slide** : les 10 contrôles tiennent dans la règle des 7 à 10 slides.
+- **Slide 7, l'auto-évaluation** : le format « test » fait commenter et enregistrer. Ce n'est pas un résultat chiffré, c'est une grille.
+- **CONTROLLO déclenche le report gratuit**, pas un PDF de la même check-list : chaque commentaire devient un prospect avec un nom de locale.
+- **Pas de « Domande e risposte »** : Google a annoncé des changements sur cette fonction (non vérifié pour l'Italie), je l'ai laissée de côté pour ne rien conseiller de périmé.
+- **Nom sans mots ajoutés (contrôle 1)** : Google interdit d'ajouter des mots-clés au nom de la fiche.
