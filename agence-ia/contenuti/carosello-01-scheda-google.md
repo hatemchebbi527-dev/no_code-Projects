@@ -3,7 +3,7 @@
 > Idée n°1 de `idee-caroselli-2026-12.md`. Instagram @automa_ia.it + Page Facebook (Metricool), LinkedIn à la main.
 > Format 1080 x 1350 (4:5), 8 slides, même charte que le carrousel Natale.
 > Visuels : `agence-ia/contenuti/carosello-01-scheda-google/` (01.jpg à 08.jpg + PDF), générés par `gen_carosello.py scheda`.
-> **Programmé dans Metricool** le mardi 15 décembre 2026 à 15h30, Instagram + Page Facebook (post n°462834674). LinkedIn : à programmer manuellement par Hatem pour le mardi 15 décembre à 10h (PDF en document).
+> **Programmé dans Metricool** le mardi 15 décembre 2026 à 15h30, Instagram + Page Facebook (post n°462834674). LinkedIn : programmé manuellement par Hatem pour le mardi 15 décembre à 10h (PDF en document).
 > Mot-clé : **CONTROLLO**. Ce qu'il déclenche : Hatem fait le report di visibilità gratuit de la fiche de la personne (il lui demande en privé le nom et la ville du locale).
 
 ---
