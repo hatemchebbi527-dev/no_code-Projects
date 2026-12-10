@@ -22,7 +22,7 @@
 - **Recensione a 1 stella, 3 risposte pronte** (suite du carrousel du 14 décembre, mot-clé RISPOSTA, déclenche l'envoi des 3 réponses en texte puis l'offre du report di visibilità) : jeudi 7 janvier 2027, LinkedIn à 10h (à la main), Instagram + Facebook à 15h30 (Metricool, post n°463020218).
 - Générateur commun : `gen_carosello.py natale|scheda|risposte`, charte AutomaIA (bleu nuit, teal, Montserrat, Inter).
 - **Carrousel du 21 décembre (« 3 momenti delle feste ») passé en brouillon** dans Metricool, Instagram et Facebook (décision d'Hatem) : 3 slides sur 6 répétaient le Natale du 11, et le reel du 16 dit déjà la même chose. Rien n'est supprimé, on peut le reprogrammer. L'angle hôtel (« alla partenza ») pourra revenir en janvier dans un carrousel dédié aux hôtels.
-- À revoir : le carrousel du 28 décembre (« 5 domande di fine anno sulla scheda Google ») recoupe le n°1.
+- **Carrousel du 28 décembre (« 5 domande di fine anno sulla scheda Google ») passé en brouillon** aussi (décision d'Hatem) : 4 questions sur 5 reprenaient le n°1 du 15, la 5e (ChatGPT) le reel du 19. Le feed reste calme entre Noël et le 6 janvier (vœux du 24 et du 31, stories), le n°2 du 7 janvier relance avec un sujet neuf.
 
 ### Analyse Instagram et 20 idées de carrousels
 - **Point de départ @automa_ia.it** (données Zernio) : 9 abonnés, 51 posts depuis juin, 0 enregistrement sur tous les posts, portée de 0 à 5 depuis le pivot. Seule vraie interaction : le carrousel du 26 juin avec un mot-clé à commenter. Grille encore mélangée avec les anciennes niches.
