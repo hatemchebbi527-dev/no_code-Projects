@@ -3,6 +3,7 @@
 > Idée n°3 de `idee-caroselli-2026-12.md`. Instagram @automa_ia.it, **à publier avant le 15 décembre 2026**.
 > Format 1080 x 1350 (4:5), 8 slides. Fond bleu nuit #0F2A4A, accents teal #16B8A6, titres Montserrat, texte Inter, numéro de slide en haut, logo AutomaIA en bas.
 > Visuels : `agence-ia/contenuti/carosello-03-natale/` (01.jpg à 08.jpg + PDF pour LinkedIn et le CRM), générés par `gen_carosello_natale.py`.
+> **Programmé dans Metricool** le vendredi 11 décembre 2026 à 15h30, Instagram + Page Facebook (post n°462675694). LinkedIn : publication manuelle par Hatem (PDF en document).
 > Mot-clé : **NATALE**. Ressource à envoyer en privé : texte du cartoncino + texte du message, à préparer avant la publication.
 
 ---
@@ -102,3 +103,27 @@ Il link e il QR li trova nel profilo della Sua attività su Google, alla voce «
 Un consiglio: lo stesso invito a tutti i clienti, mai sconti o omaggi in cambio. È la regola di Google, e protegge la Sua scheda.
 
 Se Le fa piacere, Le preparo anche un report gratuito su come appare oggi il Suo locale su Google. Mi basta il nome del locale.
+
+---
+
+## Légende LinkedIn (profil personnel, PDF en document)
+
+Titre du document : **Recensioni a dicembre: 4 momenti**
+
+A dicembre si siedono a tavola tanti clienti nuovi. Quanti lasceranno una recensione al ristorante?
+
+Cene aziendali, pranzi di famiglia, amici tornati per le feste.
+
+Il cliente soddisfatto raramente pensa a lasciare una recensione. Paga, saluta, esce, e la serata finisce lì. Eppure a gennaio, chi cerca dove mangiare leggerà proprio quelle recensioni.
+
+Nel documento ho raccolto 4 momenti per chiederla senza disturbare:
+1. il conto, con un QR sul piattino
+2. il cartoncino sul tavolo
+3. un messaggio il giorno dopo, solo a chi ha accettato di essere ricontattato
+4. una risposta entro 48 ore a ogni recensione delle feste
+
+E l'errore da non fare: sconti o omaggi in cambio di una recensione. Google lo vieta.
+
+Ha un ristorante, o lavora con dei ristoratori? Scriva NATALE nei commenti e Le mando i testi pronti da copiare.
+
+#Ristorazione #RecensioniGoogle #RivieraRomagnola
