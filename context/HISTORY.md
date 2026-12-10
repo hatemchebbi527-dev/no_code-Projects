@@ -7,6 +7,14 @@
 
 ---
 
+## 2026-12-10
+
+### Analyse Instagram et 20 idées de carrousels
+- **Point de départ @automa_ia.it** (données Zernio) : 9 abonnés, 51 posts depuis juin, 0 enregistrement sur tous les posts, portée de 0 à 5 depuis le pivot. Seule vraie interaction : le carrousel du 26 juin avec un mot-clé à commenter. Grille encore mélangée avec les anciennes niches.
+- **Étude de la niche** : 270 posts publics italiens (10 hashtags hôtellerie et restauration, via Apify, environ 0,70 $). Ce qui marche : le calcul en euros, les avis faux ou négatifs, l'objet du quotidien qui vend, la recherche avec l'IA. Accroches : calcul, contre-pied, scène vécue, auto-test. Carrousels gagnants : listes, check-lists, modèles à copier, avec « commenti PAROLA » pour recevoir le modèle en privé.
+- **20 idées de carrousels classées**, avec accroche italienne, mot-clé et justification, dans `agence-ia/contenuti/idee-caroselli-2026-12.md`. Priorité : n°3 (Natale, à publier avant le 15 décembre), puis n°1 (check-list scheda Google) et n°2 (avis à 1 étoile).
+- Le compte nosy.aicha apparaît aussi dans Windsor.ai : statut (perso, client ou référence) non précisé.
+
 ## 2026-12-08
 
 ### Skill video-al-giorno installée (vidéos quotidiennes sur les réseaux)

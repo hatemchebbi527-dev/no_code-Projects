@@ -63,6 +63,7 @@ Liste des projets ou chantiers actifs :
   - **LinkedIn** : profil (titolo, Informazioni, bannière, section Servizi à 8 catégories, vignette du lien vers le site), trois expériences passées réécrites (AutomaIA depuis janv. 2025, Apparel Group Dubaï 2013-2019, UDC Qatar 2008-2013 ; Azadea / Massimo Dutti 2001-2008 rédigée, à insérer). **Page entreprise créée : linkedin.com/company/automa-ia**
   - **Facebook** : Page de type Entreprise, **facebook.com/automa.ia.it**, bio, couverture, zone de service (Rimini, Riccione, Bellaria, Cattolica), 8 spécialités, publication épinglée, bouton *Appeler*
   - **Instagram** : @automa_ia.it, nom indexé « AutomaIA · Hotel e Ristoranti », bio, lien vers /report
+    - **Point de départ au 10 déc 2026** : 9 abonnés, 51 posts depuis juin, **0 enregistrement sur tous les posts**, portée de 0 à 5 par post depuis le pivot hôtels et restaurants. Grille encore mélangée avec les anciennes niches. Analyse complète et 20 idées de carrousels classées dans `agence-ia/contenuti/idee-caroselli-2026-12.md`.
   - **TikTok** : @automaia.it, nom, bio, avatar
   - Avatar unique sur les quatre : `agence-ia/marque/logo-automaia-avatar-white.png`
   - **Limites rencontrées, à ne pas redécouvrir** : Facebook refuse les marques (tierces et Meta) dans le champ Spécialités, limite les publications avec lien à 2 par mois hors abonnement Meta One, et bloque 60 jours tout changement de nom de Page ; TikTok a supprimé la bascule simple en compte professionnel, le lien cliquable en bio exige désormais une entreprise vérifiée par documents.
