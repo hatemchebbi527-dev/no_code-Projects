@@ -14,3 +14,12 @@ Supports pour collecter les avis via NFC + QR, à revendre dans l'offre AutomaIA
 - Toujours garder le **QR en complément** du NFC (compatibilité 100%).
 - Programmation : appli **NFC Tools** → Écrire → URL → coller le lien d'avis Climbo → approcher la puce.
 - Coller la puce au dos du chevalet, derrière la zone « Tocca qui ». Éviter le métal (ou puce on-metal).
+
+## Kit démo Manuvo (11/12/2026)
+
+- **Chevalet** : `Climbo_chevalet_manuvo.pdf` (source `chevalet-manuvo.html`), QR vers `https://portal.automa-ia.net/review/#/manuvo`, vérifié au téléphone.
+- **Règle** : fixer l'URL personnalisée du client dans Climbo (Richieste > Link > URL personalizzato) **avant** d'imprimer le QR ou de programmer la puce.
+- **Achats (Amazon.it, prix relevés le 11/12/2026)** :
+  - Présentoirs : QWORK 6 porta menu A6 acrylique, 13,98 € (https://www.amazon.it/dp/B0D1C3FF75)
+  - Puces : 30 adesivi NFC NTAG215 504 byte, 9,99 € (https://www.amazon.it/dp/B0CSD48NKG)
+  - Variante pour un comptoir métallique : puces anti-métal NTAG215 (ex. https://www.amazon.it/dp/B0G6KNFVKH, 10 pcs 8,99 €)
