@@ -1,6 +1,7 @@
 """Met 2 chevalets A6 sur une feuille A4 paysage, avec fond perdu 3 mm et traits de coupe.
 
-Usage : python3 impose_a4.py Climbo_chevalet_<client>.pdf Climbo_chevalet_<client>_stampa_A4.pdf "<Nom client>"
+Usage : python3 impose_a4.py Climbo_chevalet_<client>.pdf Climbo_chevalet_<client>_stampa_A4.pdf "<Nom client>" [Climbo_chevalet_<client>_en.pdf]
+Avec un 4e argument, la carte de droite est la version anglaise (stand double face IT / EN).
 Le PDF A6 vient du rendu Chromium du fichier chevalet-<client>.html (fond crème, bandeau corail en bas).
 """
 import io
@@ -12,6 +13,7 @@ from reportlab.pdfgen import canvas
 
 src, out = sys.argv[1], sys.argv[2]
 nom = sys.argv[3] if len(sys.argv) > 3 else "Chevalet"
+src2 = sys.argv[4] if len(sys.argv) > 4 else src
 
 W, H = 297 * mm, 210 * mm          # A4 paysage
 TW, TH = 105 * mm, 148 * mm        # format fini A6
@@ -23,6 +25,7 @@ x0, y0 = (W - (2 * TW + G)) / 2, (H - TH) / 2
 xs = [x0, x0 + TW + G]
 
 a6 = PdfReader(src).pages[0]
+a6b = PdfReader(src2).pages[0]
 # Chromium arrondit la page (148,17 mm) et ancre le contenu en haut : on aligne le haut du contenu sur la coupe.
 dy = float(a6.mediabox.height) - TH
 
@@ -51,13 +54,13 @@ for i, x in enumerate(xs):
 c.setFont("Helvetica", 7)
 c.setFillColorRGB(0.45, 0.45, 0.45)
 c.drawString(x0 - B, H - 10 * mm,
-             f"{nom} - chevalet A6 (105 x 148 mm) x2 - stampare al 100% (dimensione reale), "
+             f"{nom} - chevalet A6 (105 x 148 mm) x2{' (IT + EN)' if src2 != src else ''} - stampare al 100% (dimensione reale), "
              "carta 250-300 g - tagliare sui segni")
 c.save()
 
 page = PageObject.create_blank_page(width=W, height=H)
-for x in xs:
-    page.merge_transformed_page(a6, Transformation().translate(x, y0 - dy))
+for x, pg in zip(xs, (a6, a6b)):
+    page.merge_transformed_page(pg, Transformation().translate(x, y0 - (float(pg.mediabox.height) - TH)))
 page.merge_page(PdfReader(io.BytesIO(buf.getvalue())).pages[0])
 w = PdfWriter()
 w.add_page(page)
