@@ -7,6 +7,16 @@
 
 ---
 
+## 2026-12-11
+
+### Kit démo QR + NFC Manuvo prêt (option A, fait maison)
+- **Lien d'avis définitif** : URL personnalisée Climbo `manuvo` (Richieste > Link > URL personalizzato), soit `https://portal.automa-ia.net/review/#/manuvo`. QR téléchargé depuis Climbo, vérifié par décodage et scanné au téléphone par Hatem : la page d'avis s'ouvre.
+- **Règle pour chaque client** : choisir son URL personnalisée **avant** d'imprimer le QR ou de programmer la puce (sinon les stands posés deviennent inutilisables).
+- **Chevalet A6 aux couleurs de Manuvo, validé par Hatem** : logo officiel (`manuvo/public/logo.svg`), crème, encre et corail, polices Bricolage Grotesque et Geist, zone NFC en hexagone, textes en Lei. Fichiers : `agence-ia/nfc/chevalet-manuvo.html`, `Climbo_chevalet_manuvo.pdf`. Le modèle générique reste intact.
+- **Fichier d'impression** : `Climbo_chevalet_manuvo_stampa_A4.pdf`, 2 chevalets par A4 paysage, fond perdu 3 mm et traits de coupe (une feuille = un stand double face). Script réutilisable `agence-ia/nfc/impose_a4.py` pour les futurs clients.
+- **Liste d'achat (Amazon.it, environ 25 €)** : 6 présentoirs acryliques A6 QWORK (13,98 €) et 30 puces NTAG215 (9,99 €). Procédure de programmation avec NFC Tools notée dans `agence-ia/nfc/README.md` (ne pas verrouiller la puce démo ; verrouiller les stands clients après test).
+- **À faire** : commander, imprimer en copisterie (100 %, carton opaque 250-300 g), programmer et tester la puce de démo.
+
 ## 2026-12-08
 
 ### Skill video-al-giorno installée (vidéos quotidiennes sur les réseaux)
