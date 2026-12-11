@@ -23,3 +23,4 @@ Supports pour collecter les avis via NFC + QR, à revendre dans l'offre AutomaIA
   - Présentoirs : QWORK 6 porta menu A6 acrylique, 13,98 € (https://www.amazon.it/dp/B0D1C3FF75)
   - Puces : 30 adesivi NFC NTAG215 504 byte, 9,99 € (https://www.amazon.it/dp/B0CSD48NKG)
   - Variante pour un comptoir métallique : puces anti-métal NTAG215 (ex. https://www.amazon.it/dp/B0G6KNFVKH, 10 pcs 8,99 €)
+- **Impression** : `Climbo_chevalet_manuvo_stampa_A4.pdf` = 2 chevalets par A4 paysage, fond perdu 3 mm + traits de coupe (aperçu `apercu-stampa-A4.png`). Régénérer pour un client : `python3 impose_a4.py Climbo_chevalet_<client>.pdf Climbo_chevalet_<client>_stampa_A4.pdf "<Nom>"`. Imprimer à 100 % (dimensione reale), carta 250-300 g opaca, couper sur les traits.
