@@ -85,7 +85,9 @@ Une fois que je confirme, Claude met à jour le fichier en question et ajoute un
 │       ├── conception-automatisation/ # Skill cadrage et spec d'automatisation client
 │       ├── copywriting-site/     # Skill textes de site et landing pages
 │       ├── video-al-giorno/      # Skill 7 vidéos par semaine, programmées avec Zernio
-│       └── hyperframes*/, media-use/, ... # Skills HyperFrames (fabrication des vidéos)
+│       ├── hyperframes*/, media-use/, ... # Skills HyperFrames (fabrication des vidéos)
+│       ├── remotion-best-practices/ # Skill officielle Remotion (vidéos en React)
+│       └── ffmpeg/, whisper/, yt-dlp/ # Boîte à outils vidéo (traitement, transcription, téléchargement)
 └── module-installs/
     └── jarvis-install/          # Module d'installation initial
 ```
@@ -148,6 +150,15 @@ Textes de site et de landing pages qui convertissent : titres, sections, preuves
 ### video-al-giorno
 
 Prépare les 7 vidéos verticales de la semaine pour AutomaIA avec HyperFrames, puis les programme une par jour sur Instagram (automa_ia.it), TikTok, Facebook et LinkedIn (profil personnel) avec le connecteur Zernio. Lit `brand.md` et `registro.md`, s'arrête trois fois pour mon accord (idées, vidéos, calendrier) et ne programme rien avant que j'écrive « vai ». Activée quand je demande « prepara i video della settimana » ou de programmer les vidéos. Les vidéos sont fabriquées avec les skills HyperFrames installées dans `.claude/skills/` (hyperframes, hyperframes-cli, hyperframes-registry, media-use, reverse-any-video, style-sampling).
+
+### Boîte à outils vidéo : remotion-best-practices, ffmpeg, whisper, yt-dlp
+
+- **remotion-best-practices** : skill officielle de Remotion (dépôt remotion-dev/skills, version 4.0.550), pour créer des vidéos en code React. Alternative à HyperFrames quand on la demande. Gratuit pour une personne seule ou une structure jusqu'à 3 personnes.
+- **ffmpeg** : traiter une vidéo existante. Export vertical 1080x1920 pour les réseaux, découpe, assemblage, volume, musique sous la voix, sous-titres incrustés, logo AutomaIA, miniatures, vérification avant Zernio.
+- **whisper** : transcrire une vidéo ou un enregistrement en texte ou en sous-titres SRT, en local, avec le script `whisper/scripts/transcribe.py` (faster-whisper). Toujours fixer la langue (`it` pour AutomaIA).
+- **yt-dlp** : télécharger une vidéo, son audio ou ses sous-titres depuis un lien, seulement pour mes propres vidéos ou pour analyser une référence en interne, jamais pour republier.
+
+Whisper et yt-dlp ont besoin d'un accès réseau que la session cloud bloque (modèles Whisper, YouTube, Instagram, TikTok) : ils s'utilisent dans une session Claude Desktop sur mon ordinateur.
 
 ---
 

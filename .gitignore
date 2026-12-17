@@ -30,3 +30,7 @@ Thumbs.db
 video/**/*.mp4
 video/**/*.mov
 video/**/*.webm
+video/**/*.mkv
+video/**/*.mp3
+video/**/*.m4a
+video/**/*.wav
