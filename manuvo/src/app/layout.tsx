@@ -8,6 +8,7 @@ import { PWARegister } from "@/components/PWARegister";
 import { InstallBanner } from "@/components/InstallBanner";
 import { MetaPixel } from "@/components/MetaPixel";
 import { UtmCapture } from "@/components/UtmCapture";
+import { CookieBanner } from "@/components/CookieBanner";
 import Script from "next/script";
 
 // Suivi des visites Metricool (marque « Manuvo »), sans cookies.
@@ -65,6 +66,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <NextIntlClientProvider>
           {children}
           <InstallBanner />
+          <CookieBanner />
         </NextIntlClientProvider>
         <PWARegister />
         <MetaPixel />

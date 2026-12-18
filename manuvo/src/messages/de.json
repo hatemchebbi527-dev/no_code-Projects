@@ -484,5 +484,14 @@
     "err_not_found": "Ungültiger Link.",
     "err_already": "Bewertung bereits gesendet.",
     "err_generic": "Fehler. Bitte erneut versuchen."
+  },
+  "cookieBanner": {
+    "text": "Manuvo verwendet notwendige technische Cookies. Nur wenn du zustimmst, nutzen wir auch das Meta-Pixel, das Cookies von Meta setzt, um die Wirkung unserer Werbung auf Facebook und Instagram zu messen.",
+    "policy": "Cookie-Richtlinie",
+    "accept": "Akzeptieren",
+    "reject": "Ablehnen",
+    "close": "Schließen und ablehnen",
+    "manage": "Cookie-Einstellungen ändern",
+    "label": "Cookie-Einstellungen"
   }
 }

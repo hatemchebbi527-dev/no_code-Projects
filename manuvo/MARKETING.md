@@ -29,6 +29,8 @@ L'ID de Pixel est une donnée publique, exposée au navigateur. Ce n'est pas un 
 
 Le Pixel est piloté par `NEXT_PUBLIC_META_PIXEL_ID`. Tant que la variable n'est pas définie, le Pixel ne charge pas du tout (zéro impact).
 
+**Consentement (depuis le 18 déc 2026).** Le Pixel ne charge qu'après un clic sur « Accetta » dans le bandeau cookies (`src/components/CookieBanner.tsx`, choix gardé 6 mois par `src/lib/consent.ts`). Sans consentement, `loadPixel` et `trackPixel` ne font rien. La X du bandeau vaut refus, et le bouton en bas de `/legal/cookie` permet de changer d'avis. Conséquence pour les campagnes : Meta ne voit que les visiteurs qui acceptent, les volumes d'événements seront donc plus bas que le trafic réel.
+
 | Événement | Quand | Public | Code |
 |-----------|-------|--------|------|
 | `PageView` | chaque page, navigation interne incluse | tous | `src/components/MetaPixel.tsx` |
@@ -48,14 +50,14 @@ Ces deux événements se vérifient donc le jour du lancement, pas avant. Voir l
 
 ### Vérifier le Pixel sans extension
 
-La méthode la plus fiable, et la seule qui ne dépende d'aucun outil tiers. Sur `https://manuvo.automa-ia.net`, ouvrir la console (F12) :
+La méthode la plus fiable, et la seule qui ne dépende d'aucun outil tiers. Sur `https://manuvo.automa-ia.net`, cliquer d'abord sur « Accetta » dans le bandeau cookies, puis ouvrir la console (F12) :
 
 ```js
 fbq                                  // doit renvoyer une fonction
 fbq.getState().pixels.map(p => p.id) // doit renvoyer ["1481208763866288"]
 ```
 
-Si `fbq` est `undefined`, la variable n'est pas dans le build : vérifier Vercel, puis **redéployer**.
+Si `fbq` est `undefined`, vérifier d'abord le consentement (bandeau accepté ?), puis que la variable est dans le build : vérifier Vercel, puis **redéployer**.
 Si `getState` n'existe pas, `fbevents.js` n'a pas fini de charger : vérifier l'onglet Network, filtre `fbevents`.
 
 ### Vérifier avec l'extension Meta
