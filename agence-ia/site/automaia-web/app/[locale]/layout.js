@@ -24,6 +24,10 @@ const inter = Inter({
   display: "swap",
 });
 
+// Code de suivi Metricool, copié depuis Metricool > Connexions > Web.
+const METRICOOL_TRACKER =
+  'function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"32bca087a82818a2f35a004773fd963b"})});';
+
 // Pré-génère toutes les langues au build.
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -123,6 +127,10 @@ export default async function LocaleLayout({ children, params }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {/* Suivi des visites Metricool (marque « Automa IA »), sans cookies.
+            Code fourni par Metricool, laissé tel quel pour que leur bouton
+            « Verify » le retrouve dans le HTML de chaque page. */}
+        <script dangerouslySetInnerHTML={{ __html: METRICOOL_TRACKER }} />
       </head>
       <body>
         <NextIntlClientProvider>
