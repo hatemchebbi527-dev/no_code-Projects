@@ -8,6 +8,12 @@ import { PWARegister } from "@/components/PWARegister";
 import { InstallBanner } from "@/components/InstallBanner";
 import { MetaPixel } from "@/components/MetaPixel";
 import { UtmCapture } from "@/components/UtmCapture";
+import Script from "next/script";
+
+// Suivi des visites Metricool (marque « Manuvo »), sans cookies.
+// Code fourni par Metricool > Connexions > Web, laisse tel quel.
+const METRICOOL_TRACKER =
+  'function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"c122b4942966c0eed402d29a892e8a08"})});';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -63,6 +69,10 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <PWARegister />
         <MetaPixel />
         <UtmCapture />
+        <Script
+          id="metricool-tracker"
+          dangerouslySetInnerHTML={{ __html: METRICOOL_TRACKER }}
+        />
       </body>
     </html>
   );
