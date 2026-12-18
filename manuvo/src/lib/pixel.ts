@@ -1,6 +1,9 @@
 // Manuvo - helper Meta Pixel (cote client).
-// Le Pixel n'est actif que si NEXT_PUBLIC_META_PIXEL_ID est defini.
+// Le Pixel n'est actif que si NEXT_PUBLIC_META_PIXEL_ID est defini ET que le
+// visiteur a accepte les cookies de marketing (bandeau CookieBanner). Sans
+// consentement, rien n'est charge et les evenements sont ignores.
 // Un ID de Pixel est une donnee publique (expose au navigateur) : pas un secret.
+import { getConsent } from "@/lib/consent";
 
 export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 
@@ -21,6 +24,7 @@ let initialized = false;
 export function loadPixel(): void {
   if (typeof window === "undefined") return;
   if (!META_PIXEL_ID || initialized) return;
+  if (getConsent() !== "granted") return;
   initialized = true;
 
   /* Snippet Meta standard (fbevents.js). */
@@ -48,11 +52,12 @@ export function loadPixel(): void {
 }
 
 // Declenche un evenement standard Meta (Lead, CompleteRegistration, Purchase...).
-// No-op si le Pixel n'est pas configure. Le snippet met l'appel en file d'attente
-// tant que fbevents.js n'est pas charge : rien n'est perdu.
+// No-op si le Pixel n'est pas configure ou sans consentement. Le snippet met l'appel
+// en file d'attente tant que fbevents.js n'est pas charge : rien n'est perdu.
 export function trackPixel(event: string, params?: Record<string, unknown>): void {
   if (typeof window === "undefined") return;
   if (!META_PIXEL_ID) return;
+  if (getConsent() !== "granted") return;
   loadPixel();
   window.fbq?.("track", event, params);
 }

@@ -8,6 +8,8 @@ export type LegalDoc = { title: string; updated: string; sections: LegalSection[
 export type LegalSlug = "privacy" | "termini" | "cookie" | "note";
 
 export const LEGAL_UPDATED = "2026-09-14";
+// Cookie policy et privacy : bandeau de consentement Meta Pixel + Metricool.
+export const TRACKING_UPDATED = "2026-12-18";
 
 // Identite du titulaire. P.IVA a ajouter plus tard (rappel a faire).
 const HOLDER = "AutomaIA";
@@ -17,7 +19,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
   privacy: {
     it: {
       title: "Informativa sulla privacy",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
         { h: "Titolare del trattamento", p: [`Il titolare del trattamento dei dati e ${HOLDER}, contattabile all'indirizzo ${EMAIL}.`] },
         { h: "Dati raccolti", p: [
@@ -33,6 +35,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
         ] },
         { h: "Fornitori e terze parti", p: [
           "Per erogare il servizio utilizziamo fornitori che trattano i dati per nostro conto: hosting dell'applicazione (Vercel), database (Neon) e invio email (Resend). Alcuni fornitori possono trattare dati al di fuori dell'Unione Europea, con adeguate garanzie.",
+          "Statistiche di visita: contiamo le visite in forma anonima e aggregata con Metricool, senza cookie. Solo con il tuo consenso usiamo il Meta Pixel di Meta Platforms Ireland Ltd per misurare l'efficacia delle nostre pubblicità: dettagli nella Cookie policy.",
         ] },
         { h: "Conservazione", p: ["I dati sono conservati per il tempo necessario a fornire il servizio e ad adempiere agli obblighi di legge, dopodiche vengono cancellati o resi anonimi."] },
         { h: "Diritti dell'interessato", p: [
@@ -43,7 +46,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
     },
     en: {
       title: "Privacy Policy",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
         { h: "Data controller", p: [`The data controller is ${HOLDER}, reachable at ${EMAIL}.`] },
         { h: "Data collected", p: [
@@ -59,6 +62,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
         ] },
         { h: "Providers and third parties", p: [
           "We use providers that process data on our behalf: application hosting (Vercel), database (Neon) and email delivery (Resend). Some providers may process data outside the European Union, under appropriate safeguards.",
+          "Visit statistics: we count visits anonymously and in aggregate with Metricool, without cookies. Only with your consent do we use the Meta Pixel by Meta Platforms Ireland Ltd to measure how well our ads work: details in the Cookie Policy.",
         ] },
         { h: "Retention", p: ["Data is kept for as long as needed to provide the service and meet legal obligations, then deleted or anonymised."] },
         { h: "Your rights", p: [
@@ -69,7 +73,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
     },
     fr: {
       title: "Politique de confidentialité",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
         { h: "Responsable du traitement", p: [`Le responsable du traitement des données est ${HOLDER}, joignable à ${EMAIL}.`] },
         { h: "Données collectées", p: [
@@ -85,6 +89,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
         ] },
         { h: "Prestataires et tiers", p: [
           "Nous utilisons des prestataires qui traitent les données pour notre compte : hébergement de l'application (Vercel), base de données (Neon) et envoi d'emails (Resend). Certains prestataires peuvent traiter des données hors Union européenne, avec des garanties appropriées.",
+          "Statistiques de visite : nous comptons les visites de façon anonyme et agrégée avec Metricool, sans cookies. Uniquement avec votre consentement, nous utilisons le Meta Pixel de Meta Platforms Ireland Ltd pour mesurer l'efficacité de nos publicités : détails dans la Politique de cookies.",
         ] },
         { h: "Conservation", p: ["Les données sont conservées le temps nécessaire pour fournir le service et respecter les obligations légales, puis supprimées ou anonymisées."] },
         { h: "Vos droits", p: [
@@ -95,7 +100,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
     },
     de: {
       title: "Datenschutzerklärung",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
         { h: "Verantwortlicher", p: [`Verantwortlich für die Datenverarbeitung ist ${HOLDER}, erreichbar unter ${EMAIL}.`] },
         { h: "Erhobene Daten", p: [
@@ -111,6 +116,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
         ] },
         { h: "Dienstleister und Dritte", p: [
           "Wir nutzen Dienstleister, die Daten in unserem Auftrag verarbeiten: Anwendungs-Hosting (Vercel), Datenbank (Neon) und E-Mail-Versand (Resend). Einige Dienstleister können Daten außerhalb der Europäischen Union verarbeiten, mit angemessenen Garantien.",
+          "Besuchsstatistiken: Wir zählen Besuche anonym und zusammengefasst mit Metricool, ohne Cookies. Nur mit Ihrer Einwilligung verwenden wir das Meta-Pixel der Meta Platforms Ireland Ltd, um die Wirkung unserer Werbung zu messen: Details in der Cookie-Richtlinie.",
         ] },
         { h: "Speicherdauer", p: ["Die Daten werden so lange gespeichert, wie es zur Bereitstellung des Dienstes und zur Erfüllung gesetzlicher Pflichten erforderlich ist, danach gelöscht oder anonymisiert."] },
         { h: "Ihre Rechte", p: [
@@ -121,7 +127,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
     },
     ar: {
       title: "سياسة الخصوصية",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
         { h: "المسؤول عن المعالجة", p: [`المسؤول عن معالجة البيانات هو ${HOLDER}، ويمكن التواصل معه عبر ${EMAIL}.`] },
         { h: "البيانات المجمّعة", p: [
@@ -137,6 +143,7 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
         ] },
         { h: "المزوّدون والأطراف الثالثة", p: [
           "نستعين بمزوّدين يعالجون البيانات نيابة عنّا: استضافة التطبيق (Vercel)، قاعدة البيانات (Neon)، وإرسال البريد (Resend). قد يعالج بعض المزوّدين البيانات خارج الاتحاد الأوروبي مع ضمانات مناسبة.",
+          "إحصاءات الزيارات: نحصي الزيارات بشكل مجهول ومجمّع باستخدام Metricool، دون ملفات تعريف الارتباط. ولا نستخدم Meta Pixel التابع لشركة Meta Platforms Ireland Ltd لقياس فعالية إعلاناتنا إلا بموافقتك: التفاصيل في سياسة ملفات تعريف الارتباط.",
         ] },
         { h: "مدة الحفظ", p: ["تُحفَظ البيانات للمدة اللازمة لتقديم الخدمة والامتثال للالتزامات القانونية، ثم تُحذَف أو يُزال ما يعرّف عنها."] },
         { h: "حقوقك", p: [
@@ -233,67 +240,107 @@ export const LEGAL: Record<LegalSlug, Record<Locale, LegalDoc>> = {
   cookie: {
     it: {
       title: "Cookie policy",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
-        { h: "Cosa sono i cookie", p: ["I cookie sono piccoli file salvati sul tuo dispositivo dal browser per far funzionare correttamente il sito."] },
-        { h: "Cookie utilizzati", p: [
-          "Manuvo utilizza esclusivamente cookie tecnici necessari: un cookie di sessione per l'autenticazione degli artigiani e un cookie per ricordare la lingua scelta.",
-          "Non utilizziamo cookie di profilazione, pubblicitari o di analisi di terze parti.",
+        { h: "Cosa sono i cookie", p: ["I cookie sono piccoli file salvati sul tuo dispositivo dal browser. Alcuni servono a far funzionare il sito, altri a misurare l'efficacia della pubblicità."] },
+        { h: "Cookie tecnici necessari", p: [
+          "Manuvo usa un cookie di sessione per l'autenticazione degli artigiani e un cookie per ricordare la lingua scelta. La tua scelta sui cookie di marketing viene salvata nella memoria del browser.",
+          "Questi strumenti sono necessari al funzionamento del sito e non richiedono il tuo consenso.",
         ] },
-        { h: "Consenso", p: ["Poiche vengono usati solo cookie tecnici necessari, non e richiesto il tuo consenso preventivo."] },
-        { h: "Gestione dei cookie", p: ["Puoi eliminare o bloccare i cookie dalle impostazioni del tuo browser; alcune funzioni del sito potrebbero pero non funzionare correttamente."] },
+        { h: "Cookie di marketing: Meta Pixel", p: [
+          "Solo se lo accetti, usiamo il Meta Pixel di Meta Platforms Ireland Ltd. Ci permette di misurare l'efficacia delle nostre pubblicità su Facebook e Instagram, ad esempio quante persone pubblicano una richiesta dopo aver visto un annuncio.",
+          "Il Pixel installa cookie di Meta, come _fbp (durata fino a 90 giorni), e trasmette a Meta dati sulla tua visita (pagine viste, azioni compiute, indirizzo IP, informazioni sul browser). Meta tratta questi dati anche per finalità proprie, secondo la sua informativa: facebook.com/privacy/policy.",
+        ] },
+        { h: "Statistiche di visita", p: ["Contiamo le visite al sito con Metricool, in forma anonima e aggregata. Questo strumento non usa cookie e non richiede il tuo consenso."] },
+        { h: "Consenso", p: [
+          "Alla prima visita un banner ti chiede se accetti i cookie di marketing. Finché non accetti, il Meta Pixel non viene caricato. Chiudere il banner con la X equivale a rifiutare.",
+          "La tua scelta resta valida 6 mesi. Puoi cambiarla in qualsiasi momento con il pulsante in fondo a questa pagina.",
+        ] },
+        { h: "Gestione dei cookie dal browser", p: ["Puoi anche eliminare o bloccare i cookie dalle impostazioni del tuo browser; alcune funzioni del sito potrebbero però non funzionare correttamente."] },
       ],
     },
     en: {
       title: "Cookie Policy",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
-        { h: "What cookies are", p: ["Cookies are small files saved on your device by the browser to make the site work correctly."] },
-        { h: "Cookies we use", p: [
-          "Manuvo uses only strictly necessary technical cookies: a session cookie for artisan authentication and a cookie to remember the chosen language.",
-          "We do not use profiling, advertising or third-party analytics cookies.",
+        { h: "What cookies are", p: ["Cookies are small files saved on your device by the browser. Some make the site work, others measure how well advertising performs."] },
+        { h: "Necessary technical cookies", p: [
+          "Manuvo uses a session cookie for artisan authentication and a cookie to remember the chosen language. Your choice about marketing cookies is saved in your browser's storage.",
+          "These tools are needed for the site to work and do not require your consent.",
         ] },
-        { h: "Consent", p: ["Because only strictly necessary technical cookies are used, your prior consent is not required."] },
-        { h: "Managing cookies", p: ["You can delete or block cookies in your browser settings; however, some site features may not work correctly."] },
+        { h: "Marketing cookies: Meta Pixel", p: [
+          "Only if you accept, we use the Meta Pixel by Meta Platforms Ireland Ltd. It lets us measure how well our ads on Facebook and Instagram work, for example how many people post a request after seeing an ad.",
+          "The Pixel sets Meta cookies, such as _fbp (lasting up to 90 days), and sends Meta data about your visit (pages viewed, actions taken, IP address, browser information). Meta also processes this data for its own purposes, under its own policy: facebook.com/privacy/policy.",
+        ] },
+        { h: "Visit statistics", p: ["We count visits to the site with Metricool, anonymously and in aggregate. This tool uses no cookies and does not require your consent."] },
+        { h: "Consent", p: [
+          "On your first visit, a banner asks whether you accept marketing cookies. Until you accept, the Meta Pixel is not loaded. Closing the banner with the X means you reject them.",
+          "Your choice remains valid for 6 months. You can change it at any time with the button at the bottom of this page.",
+        ] },
+        { h: "Managing cookies in your browser", p: ["You can also delete or block cookies in your browser settings; however, some site features may not work correctly."] },
       ],
     },
     fr: {
       title: "Politique de cookies",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
-        { h: "Ce que sont les cookies", p: ["Les cookies sont de petits fichiers enregistrés sur votre appareil par le navigateur pour faire fonctionner correctement le site."] },
-        { h: "Cookies utilisés", p: [
-          "Manuvo n'utilise que des cookies techniques strictement nécessaires : un cookie de session pour l'authentification des artisans et un cookie pour mémoriser la langue choisie.",
-          "Nous n'utilisons pas de cookies de profilage, publicitaires ou d'analyse tiers.",
+        { h: "Ce que sont les cookies", p: ["Les cookies sont de petits fichiers enregistrés sur votre appareil par le navigateur. Certains font fonctionner le site, d'autres mesurent l'efficacité de la publicité."] },
+        { h: "Cookies techniques nécessaires", p: [
+          "Manuvo utilise un cookie de session pour l'authentification des artisans et un cookie pour mémoriser la langue choisie. Votre choix concernant les cookies de marketing est enregistré dans la mémoire du navigateur.",
+          "Ces outils sont nécessaires au fonctionnement du site et ne demandent pas votre consentement.",
         ] },
-        { h: "Consentement", p: ["Comme seuls des cookies techniques strictement nécessaires sont utilisés, votre consentement préalable n'est pas requis."] },
-        { h: "Gestion des cookies", p: ["Vous pouvez supprimer ou bloquer les cookies dans les réglages de votre navigateur ; certaines fonctions du site pourraient toutefois ne plus fonctionner correctement."] },
+        { h: "Cookies de marketing : Meta Pixel", p: [
+          "Uniquement si vous l'acceptez, nous utilisons le Meta Pixel de Meta Platforms Ireland Ltd. Il nous permet de mesurer l'efficacité de nos publicités sur Facebook et Instagram, par exemple combien de personnes publient une demande après avoir vu une annonce.",
+          "Le Pixel dépose des cookies de Meta, comme _fbp (durée jusqu'à 90 jours), et transmet à Meta des données sur votre visite (pages vues, actions effectuées, adresse IP, informations sur le navigateur). Meta traite aussi ces données pour ses propres finalités, selon sa politique : facebook.com/privacy/policy.",
+        ] },
+        { h: "Statistiques de visite", p: ["Nous comptons les visites du site avec Metricool, de façon anonyme et agrégée. Cet outil n'utilise pas de cookies et ne demande pas votre consentement."] },
+        { h: "Consentement", p: [
+          "Lors de votre première visite, un bandeau vous demande si vous acceptez les cookies de marketing. Tant que vous n'acceptez pas, le Meta Pixel n'est pas chargé. Fermer le bandeau avec la croix revient à refuser.",
+          "Votre choix reste valable 6 mois. Vous pouvez le modifier à tout moment avec le bouton en bas de cette page.",
+        ] },
+        { h: "Gestion des cookies dans le navigateur", p: ["Vous pouvez aussi supprimer ou bloquer les cookies dans les réglages de votre navigateur ; certaines fonctions du site pourraient toutefois ne plus fonctionner correctement."] },
       ],
     },
     de: {
       title: "Cookie-Richtlinie",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
-        { h: "Was Cookies sind", p: ["Cookies sind kleine Dateien, die der Browser auf Ihrem Gerät speichert, damit die Website korrekt funktioniert."] },
-        { h: "Verwendete Cookies", p: [
-          "Manuvo verwendet ausschließlich unbedingt erforderliche technische Cookies: ein Sitzungs-Cookie für die Handwerker-Anmeldung und ein Cookie, um die gewählte Sprache zu speichern.",
-          "Wir verwenden keine Profiling-, Werbe- oder Drittanbieter-Analyse-Cookies.",
+        { h: "Was Cookies sind", p: ["Cookies sind kleine Dateien, die der Browser auf Ihrem Gerät speichert. Manche sorgen dafür, dass die Website funktioniert, andere messen die Wirkung von Werbung."] },
+        { h: "Notwendige technische Cookies", p: [
+          "Manuvo verwendet ein Sitzungs-Cookie für die Handwerker-Anmeldung und ein Cookie, um die gewählte Sprache zu speichern. Ihre Entscheidung zu Marketing-Cookies wird im Speicher Ihres Browsers abgelegt.",
+          "Diese Werkzeuge sind für den Betrieb der Website erforderlich und benötigen keine Einwilligung.",
         ] },
-        { h: "Einwilligung", p: ["Da nur unbedingt erforderliche technische Cookies verwendet werden, ist Ihre vorherige Einwilligung nicht erforderlich."] },
-        { h: "Cookies verwalten", p: ["Sie können Cookies in den Einstellungen Ihres Browsers löschen oder blockieren; einige Funktionen der Website könnten dann jedoch nicht korrekt funktionieren."] },
+        { h: "Marketing-Cookies: Meta-Pixel", p: [
+          "Nur wenn Sie zustimmen, verwenden wir das Meta-Pixel der Meta Platforms Ireland Ltd. Damit messen wir die Wirkung unserer Werbung auf Facebook und Instagram, zum Beispiel wie viele Personen nach dem Sehen einer Anzeige eine Anfrage veröffentlichen.",
+          "Das Pixel setzt Cookies von Meta, etwa _fbp (Laufzeit bis zu 90 Tage), und übermittelt Meta Daten über Ihren Besuch (aufgerufene Seiten, ausgeführte Aktionen, IP-Adresse, Browserinformationen). Meta verarbeitet diese Daten auch für eigene Zwecke, gemäß seiner Datenrichtlinie: facebook.com/privacy/policy.",
+        ] },
+        { h: "Besuchsstatistiken", p: ["Wir zählen die Besuche der Website mit Metricool, anonym und zusammengefasst. Dieses Werkzeug verwendet keine Cookies und benötigt keine Einwilligung."] },
+        { h: "Einwilligung", p: [
+          "Bei Ihrem ersten Besuch fragt ein Banner, ob Sie Marketing-Cookies akzeptieren. Solange Sie nicht zustimmen, wird das Meta-Pixel nicht geladen. Das Schließen des Banners mit dem X gilt als Ablehnung.",
+          "Ihre Entscheidung gilt 6 Monate. Sie können sie jederzeit über die Schaltfläche am Ende dieser Seite ändern.",
+        ] },
+        { h: "Cookies im Browser verwalten", p: ["Sie können Cookies auch in den Einstellungen Ihres Browsers löschen oder blockieren; einige Funktionen der Website könnten dann jedoch nicht korrekt funktionieren."] },
       ],
     },
     ar: {
       title: "سياسة ملفات تعريف الارتباط",
-      updated: LEGAL_UPDATED,
+      updated: TRACKING_UPDATED,
       sections: [
-        { h: "ما هي ملفات تعريف الارتباط", p: ["ملفات تعريف الارتباط ملفات صغيرة يحفظها المتصفح على جهازك لتشغيل الموقع بشكل صحيح."] },
-        { h: "الملفات المستخدمة", p: [
-          "تستخدم Manuvo فقط ملفات تقنية ضرورية: ملف جلسة لتسجيل دخول الحرفيين، وملف لتذكّر اللغة المختارة.",
-          "لا نستخدم ملفات تتبّع أو إعلانات أو تحليلات من أطراف ثالثة.",
+        { h: "ما هي ملفات تعريف الارتباط", p: ["ملفات تعريف الارتباط ملفات صغيرة يحفظها المتصفح على جهازك. بعضها يُشغّل الموقع، وبعضها يقيس فعالية الإعلانات."] },
+        { h: "الملفات التقنية الضرورية", p: [
+          "تستخدم Manuvo ملف جلسة لتسجيل دخول الحرفيين، وملفًا لتذكّر اللغة المختارة. ويُحفظ اختيارك بشأن ملفات التسويق في ذاكرة المتصفح.",
+          "هذه الأدوات ضرورية لعمل الموقع ولا تتطلب موافقتك.",
         ] },
-        { h: "الموافقة", p: ["بما أنه لا تُستخدم سوى ملفات تقنية ضرورية، فإن موافقتك المسبقة ليست مطلوبة."] },
-        { h: "إدارة الملفات", p: ["يمكنك حذف أو حظر ملفات تعريف الارتباط من إعدادات متصفحك؛ لكن بعض وظائف الموقع قد لا تعمل بشكل صحيح."] },
+        { h: "ملفات التسويق: Meta Pixel", p: [
+          "فقط إذا وافقت، نستخدم Meta Pixel التابع لشركة Meta Platforms Ireland Ltd. يتيح لنا قياس فعالية إعلاناتنا على فيسبوك وإنستغرام، مثل عدد الأشخاص الذين ينشرون طلبًا بعد مشاهدة إعلان.",
+          "يضع Pixel ملفات تعريف ارتباط تابعة لـ Meta، مثل _fbp (تصل مدتها إلى 90 يومًا)، ويرسل إلى Meta بيانات عن زيارتك (الصفحات التي شاهدتها، والإجراءات التي قمت بها، وعنوان IP، ومعلومات المتصفح). وتعالج Meta هذه البيانات أيضًا لأغراضها الخاصة وفق سياستها: facebook.com/privacy/policy.",
+        ] },
+        { h: "إحصاءات الزيارات", p: ["نحصي زيارات الموقع باستخدام Metricool بشكل مجهول ومجمّع. لا تستخدم هذه الأداة ملفات تعريف الارتباط ولا تتطلب موافقتك."] },
+        { h: "الموافقة", p: [
+          "عند زيارتك الأولى، يسألك شريط ما إذا كنت تقبل ملفات التسويق. ولا يُحمَّل Meta Pixel ما لم توافق. وإغلاق الشريط بعلامة X يعني الرفض.",
+          "يبقى اختيارك صالحًا لمدة 6 أشهر، ويمكنك تغييره في أي وقت عبر الزر في أسفل هذه الصفحة.",
+        ] },
+        { h: "إدارة الملفات من المتصفح", p: ["يمكنك أيضًا حذف ملفات تعريف الارتباط أو حظرها من إعدادات متصفحك؛ لكن بعض وظائف الموقع قد لا تعمل بشكل صحيح."] },
       ],
     },
   },

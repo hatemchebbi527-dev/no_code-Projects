@@ -4,6 +4,7 @@ import Link from "next/link";
 import { getLocale } from "next-intl/server";
 import { LEGAL, type LegalSlug } from "@/lib/legal";
 import { LOCALES, type Locale } from "@/lib/constants";
+import { CookiePreferencesButton } from "@/components/CookiePreferencesButton";
 
 const SLUGS: LegalSlug[] = ["privacy", "termini", "cookie", "note"];
 
@@ -60,6 +61,8 @@ export default async function LegalPage({
           </section>
         ))}
       </div>
+
+      {slug === "cookie" && <CookiePreferencesButton />}
 
       <nav className="mt-12 flex flex-wrap gap-x-5 gap-y-2 border-t border-neutral-200 pt-6 text-sm">
         {SLUGS.filter((s) => s !== slug).map((s) => (

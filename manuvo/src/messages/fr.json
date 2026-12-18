@@ -484,5 +484,14 @@
     "err_not_found": "Lien invalide.",
     "err_already": "Avis déjà envoyé.",
     "err_generic": "Erreur. Réessaie."
+  },
+  "cookieBanner": {
+    "text": "Manuvo utilise les cookies techniques nécessaires. Seulement si vous acceptez, nous utilisons aussi le Meta Pixel, qui dépose des cookies de Meta pour mesurer l'efficacité de nos publicités sur Facebook et Instagram.",
+    "policy": "Politique de cookies",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "close": "Fermer et refuser",
+    "manage": "Modifier vos préférences de cookies",
+    "label": "Préférences de cookies"
   }
 }

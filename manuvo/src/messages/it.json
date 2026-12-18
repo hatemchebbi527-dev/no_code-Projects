@@ -484,5 +484,14 @@
     "err_not_found": "Link non valido.",
     "err_already": "Recensione gia inviata.",
     "err_generic": "Errore. Riprova."
+  },
+  "cookieBanner": {
+    "text": "Manuvo usa i cookie tecnici necessari. Solo se accetti, usiamo anche il Meta Pixel, che installa cookie di Meta per misurare l'efficacia delle nostre pubblicità su Facebook e Instagram.",
+    "policy": "Cookie policy",
+    "accept": "Accetta",
+    "reject": "Rifiuta",
+    "close": "Chiudi e rifiuta",
+    "manage": "Modifica le preferenze sui cookie",
+    "label": "Preferenze sui cookie"
   }
 }

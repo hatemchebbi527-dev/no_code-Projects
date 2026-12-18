@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { LogoMark } from "@/components/LogoMark";
+import { useCookieBannerOpen } from "@/components/CookieBanner";
 
 type BIPEvent = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
 
@@ -36,6 +37,8 @@ export function InstallBanner() {
   const t = useTranslations("install");
   const [mode, setMode] = useState<"android" | "ios" | null>(null);
   const [deferred, setDeferred] = useState<BIPEvent | null>(null);
+  // Le bandeau cookies occupe le meme emplacement : on attend qu'il soit ferme.
+  const cookieBannerOpen = useCookieBannerOpen();
 
   useEffect(() => {
     if (isStandalone() || recentlyDismissed()) return;
@@ -88,7 +91,7 @@ export function InstallBanner() {
     dismiss();
   }
 
-  if (!mode) return null;
+  if (!mode || cookieBannerOpen) return null;
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 px-3 pb-[calc(env(safe-area-inset-bottom)+12px)] pt-2">
